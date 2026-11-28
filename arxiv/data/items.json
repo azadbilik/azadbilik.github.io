@@ -1227,6 +1227,36 @@
    "ratio": 0.736
   },
   {
+   "id": "prokudin-mugan",
+   "c": "foto",
+   "az": "Sergey Prokudin-Qorskinin fotoşəkilləri: Muğan düzü və Bakı",
+   "ru": "Фотографии Сергея Прокудина-Горского: Муганская степь и Баку",
+   "en": "Sergei Prokudin-Gorskii's photographs: the Mugan steppe and Baku",
+   "date": "1912",
+   "place": {
+    "az": "Muğan, Bakı",
+    "ru": "Мугань, Баку",
+    "en": "Mugan, Baku"
+   },
+   "lang": "—",
+   "holder": "loc",
+   "url": "https://www.loc.gov/collections/prokudin-gorskii/",
+   "note": {
+    "az": "36 fotoşəkil: Petropavlovskoye (indiki Sabirabad), Saatlı, köçkün kəndləri Nikolayevka və Qrafovka, pambıq sahələri, Kür və Araz; sonda Bakıdan iki şəkil. Bir hissəsi üç şüşə neqativdən rəngli, bir hissəsi onun öz albomundan. İctimai mülkiyyət (Konqres Kitabxanası: «məhdudiyyət yoxdur»).",
+    "ru": "36 фотографий: Петропавловское (ныне Сабирабад), Саатлы, переселенческие посёлки Николаевка и Графовка, хлопковые поля, Кура и Аракс; в конце — два снимка Баку. Часть — цветные, сведённые из трёх стеклянных негативов, часть — отпечатки из его собственного альбома. Общественное достояние (Библиотека Конгресса: «ограничений нет»).",
+    "en": "36 photographs: Petropavlovskoe (today Sabirabad), Saatlı, the settler villages Nikolaevka and Grafovka, cotton fields, the Kura and the Araz; two of Baku at the end. Some in colour, made from his three glass negatives, some prints from his own album. Public domain (Library of Congress: «no known restrictions»)."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada adları ilə",
+    "ru": "В галерее, с названиями",
+    "en": "In the gallery, with titles"
+   },
+   "n": 36,
+   "total": 36,
+   "ratio": 1.006
+  },
+  {
    "id": "molla-nesreddin-1906",
    "c": "dovri",
    "ia": true,
