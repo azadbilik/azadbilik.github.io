@@ -272,5 +272,141 @@
   "title": "Пластовая карта Биби-Эйбатской нефтеносной площади, листы D–E (Д. В. Голубятников, 1912; изд. 1914), 1:4200",
   "source": "https://www.loc.gov/resource/g7142am.gct00388/",
   "fit": "frame coordinates of sheets D–E (east of Ferro), joined"
+ },
+ "lankaran-1830": {
+  "title": "Ленкорань (Атлас крепостей Российской империи, ок. 1830)",
+  "source": "https://istmat.org/node/45273",
+  "fit": "thin-plate spline",
+  "points": 16,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    48.83924,
+    38.76714
+   ],
+   [
+    48.86578,
+    38.76714
+   ],
+   [
+    48.86578,
+    38.74184
+   ],
+   [
+    48.83924,
+    38.74184
+   ]
+  ],
+  "tiles": "data/tiles/lankaran-1830/{z}/{x}/{y}.webp?v=121589eb",
+  "bounds": [
+   48.83924,
+   38.74184,
+   48.86578,
+   38.76714
+  ],
+  "minzoom": 12,
+  "maxzoom": 17
+ },
+ "zaqatala-1830": {
+  "title": "Новые Закаталы (Атлас крепостей Российской империи, ок. 1830)",
+  "source": "https://istmat.org/node/45273",
+  "fit": "thin-plate spline",
+  "points": 16,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    46.64044,
+    41.64941
+   ],
+   [
+    46.65982,
+    41.64941
+   ],
+   [
+    46.65982,
+    41.63027
+   ],
+   [
+    46.64044,
+    41.63027
+   ]
+  ],
+  "tiles": "data/tiles/zaqatala-1830/{z}/{x}/{y}.webp?v=70eb9895",
+  "bounds": [
+   46.64044,
+   41.63027,
+   46.65982,
+   41.64941
+  ],
+  "minzoom": 12,
+  "maxzoom": 17
+ },
+ "derbent-1830": {
+  "title": "Дербент (Атлас крепостей Российской империи, ок. 1830)",
+  "source": "https://istmat.org/node/45273",
+  "fit": "thin-plate spline",
+  "points": 16,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    48.26939,
+    42.07016
+   ],
+   [
+    48.31051,
+    42.07016
+   ],
+   [
+    48.31051,
+    42.04361
+   ],
+   [
+    48.26939,
+    42.04361
+   ]
+  ],
+  "tiles": "data/tiles/derbent-1830/{z}/{x}/{y}.webp?v=575ac84c",
+  "bounds": [
+   48.26939,
+   42.04361,
+   48.31051,
+   42.07016
+  ],
+  "minzoom": 12,
+  "maxzoom": 16
+ },
+ "shusha-1830": {
+  "title": "Шуша (Атлас крепостей Российской империи, ок. 1830)",
+  "source": "https://istmat.org/node/45273",
+  "fit": "thin-plate spline",
+  "points": 16,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    46.72884,
+    39.77088
+   ],
+   [
+    46.76764,
+    39.77088
+   ],
+   [
+    46.76764,
+    39.74527
+   ],
+   [
+    46.72884,
+    39.74527
+   ]
+  ],
+  "tiles": "data/tiles/shusha-1830/{z}/{x}/{y}.webp?v=b484a48e",
+  "bounds": [
+   46.72885,
+   39.74527,
+   46.76764,
+   39.77088
+  ],
+  "minzoom": 12,
+  "maxzoom": 17
  }
 }
