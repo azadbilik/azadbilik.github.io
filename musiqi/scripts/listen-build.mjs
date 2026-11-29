@@ -140,6 +140,8 @@ const chOwner = new Map(), ownerOf = (v) => { if (!chOwner.has(v.cid)) chOwner.s
 // (Bəhram Mansurov's «Alim Qasımov, Bəhram Mansurov, Tələt Bakıxanov — Şur» counts for Tələt Bakıxanov and Alim Qasımov; his channel's radio portrait of Tələt does not,
 // nor his talks «… haqqında»: the channel's musician speaking about another is not that one's music)
 const TALK = /haqq?ında|haqda|danışır|\babout\b|рассказ|о себе/i;
+// videos added by hand where the title names the musician with a case ending the name matching does not take (ATV Music's «Şəfiqə Eyvazovadan gözəl ifa»)
+const PLUS_V = { nmj9dZBRRXU: 'Q12849700' };
 const official = (v, o) => (CHANNELS[v.cid] ?? null) || (/ - Topic$/.test(v.ch) ? v.ch : null)
   || (v.badges.includes('BADGE_STYLE_TYPE_VERIFIED_ARTIST') && o && (chFits(v, o) || (ownerOf(v) && names(ownerOf(v), v.t) && !TALK.test(v.t))) ? v.ch : null);
 // Namesakes: Bülbül is not his son Polad Bülbüloğlu, nor the song «Bülbül» (Mələkxanım Əyyubova on «Nanəli»); Səttar is not the painter Səttar Bəhlulzadə; Müslüm Maqomayev the composer (1885–1937) is not his grandson the singer, so only his operas
@@ -158,7 +160,7 @@ const ytFor = (kind, key, fits, max = 8, owner = null) => {
     if (seen.has(v.id) || SKIP_V.has(v.id) || NOT_CH[owner?.q]?.includes(v.cid) || !v.len || secs(v.len) < 60) continue; const ch = official(v, owner); if (!ch) continue;
     // on the musician's own channel (their Topic channel, their official artist channel, or OWN) the channel says who it is
     const own = owner && (OWN[v.cid] === owner.q || (/ - Topic$/.test(v.ch) || v.badges.includes('BADGE_STYLE_TYPE_VERIFIED_ARTIST')) && [owner.az, owner.ru && ruName(owner.ru), owner.en].filter(Boolean).some((n) => nameFits(v.ch.replace(/\s+(- Topic|official|rəsmi)$/i, ''), n)));
-    if (!own && !fits(v)) continue;
+    if (!own && PLUS_V[v.id] !== owner?.q && !fits(v)) continue;
     seen.add(v.id); out.push([v.id, v.t, ch, secs(v.len)]);
     if (owner && !own && !CHANNELS[v.cid] && !/ - Topic$/.test(v.ch) && !chFits(v, owner)) co.add(v.id);
   }
