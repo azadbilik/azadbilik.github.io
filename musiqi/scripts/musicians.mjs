@@ -48,6 +48,10 @@ for (const b of rows) {
   if (b.other?.value === 'true') p.other = true;
   people.set(qid, p);
 }
+// Roles fixed by hand where Wikidata's occupation is wrong: Ağasəlim Abdullayev is a tar player (Wikidata's own description «Azərbaycan tarzəni»,
+// instrument tar; his channel's «tar Ağasəlim Abdullayev»), but his only occupation there is khanende
+const ROLES = { Q16365229: ['tar'] };
+for (const [q, r] of Object.entries(ROLES)) if (people.has(q)) people.get(q).roles = r;
 // Azerbaijani musicians only: Turkish âşıks and Armenian ashughs share the word but not this map.
 // Kept: a tie to Azerbaijan on Wikidata; or born in the region (the Caucasus, Iranian Azerbaijan,
 // eastern Anatolia) with no mark of another tradition (19th-century singers carry only the
