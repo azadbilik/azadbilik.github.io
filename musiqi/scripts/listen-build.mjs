@@ -129,9 +129,10 @@ const CHANNELS = {
 const OWN = { 'UChmn_-dt0yEykjiZTMTnYjA': 'Q117750849', 'UCtcZLsPgLJNS91fH_pQXymg': 'Q135210316' };
 // channels that are a namesake's, not this musician's: «Səxavət Məmmədov - Topic» carries the xanəndə (1953–1991), not the tar player (b. 1993, «Sakhavat Mammadov» on Apple)
 const NOT_CH = { Q140127954: ['UCYi9_7Pem4-Xq9zdWPvAg3g'], Q12846316: ['UCpuRoVWWbUaZHHsAPuqX71g'] }; // …and the other way round: the tar player's verified channel is not the singer's
-// videos left out by hand: a pickup sound test on an own channel; two whose subject could not be confirmed (Azərbaycanfilm's «Bülbül (1968)», İctimai Radio's «Tanış olun - Mirzə Muxtar»)
-// …and news clips that are not music (Ceyran Haşımova keeping to the quarantine, Faiq Sadıqov's obituary), and İctimai Radio's «Tanış olun - Əhsən Dadaşov» like the other two
-const SKIP_V = new Set(['PLuC4sZwZog', '8IcRwDE0zRM', 'uRxSZSbQIRc', 'ksrLWU2tv40', '_ytNsG9Lofc', 'qzxc7_mZCzc']);
+// videos left out by hand: a pickup sound test on an own channel; Azərbaycanfilm's «Bülbül (1968)», whose subject could not be confirmed;
+// news clips that are not music (Ceyran Haşımova keeping to the quarantine, Faiq Sadıqov's obituary). İctimai Radio's «Tanış olun - …» is a portrait series
+// (Fərəc Qarayev, Əşrəf Abbasov, Məşədi Məmməd Fərzəliyev…): its clips count (restored 2026-11-29 for Mirzə Muxtar, Əhsən Dadaşov, Cahan Talışinskaya)
+const SKIP_V = new Set(['PLuC4sZwZog', '8IcRwDE0zRM', 'ksrLWU2tv40', '_ytNsG9Lofc']);
 const chFits = (v, o) => [o.az, o.ru && ruName(o.ru), o.en].filter(Boolean).some((n) => nameFits(v.ch.replace(/\s+(official|rəsmi)$/i, ''), n));
 // whose official artist channel it is (a catalogue musician), by channel id
 const chOwner = new Map(), ownerOf = (v) => { if (!chOwner.has(v.cid)) chOwner.set(v.cid, [...P.values()].find((m) => chFits(v, m)) ?? null); return chOwner.get(v.cid); };
@@ -145,8 +146,8 @@ const official = (v, o) => (CHANNELS[v.cid] ?? null) || (/ - Topic$/.test(v.ch) 
 const NOT = { Q1131312: /pola[dt]|полад|o[gğ]l[uı]|огл|nanəli/i, Q16374758: /bəhlulzadə|bahlulzade/i }, ONLY = { Q2499809: /şah ismay|shah ismay|шах[- ]исмаил|nərgiz|nargiz|наргиз/i };
 // musicians whose name on YouTube finds only others (checked 2026-11-28): the three older Aşıq Əlis get the living Aşıq Əli's Topic channel and ATV shows;
 // Aşıq Murad Ulduz gets Aşıq Ulduz Sönməz, Aşıq Ağayar the writer Şərif Ağayar, Aşıq Abbasəli Abbasəli Qafarov, Aşıq Novruz the Novruz holiday,
-// Aşıq Tural Bağırov a pop namesake's Topic channel; Cahan Talışinskaya only a radio clip whose subject could not be confirmed
-const NO_YT = new Set(['Q135457772', 'Q16365360', 'Q16365363', 'Q16365278', 'Q124043162', 'Q12837106', 'Q12837127', 'Q97216783', 'Q6123065']);
+// Aşıq Tural Bağırov a pop namesake's Topic channel
+const NO_YT = new Set(['Q135457772', 'Q16365360', 'Q16365363', 'Q16365278', 'Q124043162', 'Q12837106', 'Q12837127', 'Q97216783']);
 const secs = (l) => l.split(':').reduce((s, x) => s * 60 + +x, 0);
 const nameToks = (o) => [o.az, o.ru && ruName(o.ru), o.en].filter(Boolean).map((n) => toks(n.replace(/\(.*?\)/g, ' ')));
 // the title names the musician: their surname, and their first name too unless they go by one name
