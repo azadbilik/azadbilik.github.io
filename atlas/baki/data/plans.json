@@ -408,5 +408,39 @@
   ],
   "minzoom": 12,
   "maxzoom": 17
+ },
+ "shusha-genplan": {
+  "title": "Генеральный план Шушинской крепости с означением имеющагося внутри оной города (XIX в.)",
+  "source": "https://commons.wikimedia.org/wiki/File:Shusha-genplan.jpg",
+  "fit": "thin-plate spline",
+  "points": 9,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    49.79,
+    40.41
+   ],
+   [
+    49.93,
+    40.41
+   ],
+   [
+    49.93,
+    40.335
+   ],
+   [
+    49.79,
+    40.335
+   ]
+  ],
+  "tiles": "data/tiles/shusha-genplan/{z}/{x}/{y}.webp?v=1976e845",
+  "bounds": [
+   46.73576,
+   39.75545,
+   46.76032,
+   39.76823
+  ],
+  "minzoom": 12,
+  "maxzoom": 17
  }
 }

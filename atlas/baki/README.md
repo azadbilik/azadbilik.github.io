@@ -52,6 +52,8 @@ You look at a plan in one of four ways:
 - **a scratch-off;**
 - **a fade.**
 
+A city with plans of different kinds gets a second row: Baku's three town plans (1806, 1894, 1898) sit apart from the oil, land and relief maps (Absheron 1899, Bibi-Heybat 1912).
+
 Eight *then and now* places fly to their plan and open the lens on them. The camera leaves room for the side panel, which folds away.
 
 ## Ganja and Tabriz
@@ -111,3 +113,11 @@ Eight *then and now* places fly to their plan and open the lens on them. The cam
   - **Derbent:** where both walls meet the Naryn-Kala citadel and the north wall's end at the sea (2–23 m). Check: both walls lie on the plan's along their whole length. 1.35 m a pixel; the plan's north arrow points right.
   - The printed scale bars read about 1.44 m a pixel on every sheet, which the landmarks confirm for Shusha, Lankaran and Derbent but not for Zaqatala (1.14): its sheet was evidently drawn at a larger scale than its bar says.
 - **Left out:** the atlas's Baku sheet (p-010): OSM doesn't map the Old City's walls and the plan doesn't mark the Maiden Tower or the palace clearly enough to pin it. The 18th-century Swedish «Derbent mit der Situation» on Commons is a map of the surroundings with the town as a sliver, not a town plan.
+
+## Shusha, general plan (19th c.)
+
+«Генеральный план Шушинской крепости с означением имеющагося внутри оной города», undated, original in RGVIA; the scan is the reproduction in Sh. Mkrtchyan's 1988 book, from Wikimedia Commons (File:Shusha-genplan.jpg, 3807×1572). Title and legend are cropped off (crop x < 2980).
+
+- **Placed through the 1830 plan,** not OSM directly: nine points read on both plans (the Ganja gate where the gully meets the wall, the north-east wall corner and the bend of the east wall, the north end and the corner of the bazaar rows, the north-west salient's three corners, the south end of the western cliff), each 1830 pixel taken to lat/lon by that plan's landmark fit.
+- **Thin-plate spline,** because the reproduction is a two-page spread: an affine fit on the east half alone puts the western cliff ~340 m too far west, so the left page is stretched ~1.3× across.
+- **Check:** today's OSM drawn over the warped tiles — the bazaar rows lie on today's straight street, the wall on the 1830 wall, the west cliff within ~90 m of the road along today's plateau edge. Stated accuracy ~60 m.
