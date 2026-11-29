@@ -87,10 +87,13 @@ const alb = (id, name, date, url) => { if (!id) return -1; if (!ALB.has(id)) ALB
 // track: [title, by, albumIndex, previewUrl | fullUrl, page, seconds, kind] kind 0 = Apple preview, 1 = public domain full length
 // label-made remixes of old recordings are not the musician's («Azad Bir Quşdum (Slowed & Reverb)»)
 const REMIX = /slowed|reverb|sped up|nightcore/i;
+// tracks of another artist's release that Apple also credits to the musician: Şəhriyar Musayev's instrumental covers credit «Habil Əliyev»
+// beside Elnur Əliyev (2020s), which is not the kamança master's own playing
+const NOT_BY = { Q2063373: /shahriyar|şəhriyar/i };
 const appleTracks = (q, max) => {
   const m = MATCH[q]; if (!m) return [];
   const seen = new Set(), out = [];
-  const pool = [...(m.songs ?? []), ...(m.extra ?? [])].filter((x) => x.preview && x.url && (x.ms ?? 99999) > 40000 && !REMIX.test(x.name));
+  const pool = [...(m.songs ?? []), ...(m.extra ?? [])].filter((x) => x.preview && x.url && (x.ms ?? 99999) > 40000 && !REMIX.test(x.name) && !NOT_BY[q]?.test(x.by ?? ''));
   const used = new Set();
   for (const pass of [0, 1]) for (const x of pool) {
     if (out.length >= max) break; const k = norm(x.name); if (!k || seen.has(k)) continue;
@@ -163,7 +166,7 @@ for (const o of P.values()) {
   const g = genresOf(o); if (!g.length) continue;
   const tracks = [...pd.map((r) => pdTrack(r, o.az)), ...(ap ? appleTracks(o.q, 10) : [])];
   // albums only of a match apple.mjs kept: the raw cache also holds the namesakes it dropped (Bülbül's «Bulbul» of the 2020s)
-  const albums = (ap ? MATCH[o.q]?.albums ?? [] : []).filter((a) => a.url && a.date && !REMIX.test(a.name)).sort((x, y) => x.date.localeCompare(y.date));
+  const albums = (ap ? MATCH[o.q]?.albums ?? [] : []).filter((a) => a.url && a.date && !REMIX.test(a.name) && !NOT_BY[o.q]?.test(a.by ?? '')).sort((x, y) => x.date.localeCompare(y.date));
   const seenA = new Set(), al = [];
   for (const a of albums) { const k = norm(a.name); if (!k || seenA.has(k)) continue; seenA.add(k); al.push(alb(a.id, a.name, a.date, a.url)); }
   if (!tracks.length && !al.length && !yv.length) continue;
