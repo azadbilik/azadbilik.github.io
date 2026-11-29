@@ -130,9 +130,9 @@ const OWN = { 'UChmn_-dt0yEykjiZTMTnYjA': 'Q117750849', 'UCtcZLsPgLJNS91fH_pQXym
 // channels that are a namesake's, not this musician's: «Səxavət Məmmədov - Topic» carries the xanəndə (1953–1991), not the tar player (b. 1993, «Sakhavat Mammadov» on Apple)
 const NOT_CH = { Q140127954: ['UCYi9_7Pem4-Xq9zdWPvAg3g'], Q12846316: ['UCpuRoVWWbUaZHHsAPuqX71g'] }; // …and the other way round: the tar player's verified channel is not the singer's
 // videos left out by hand: a pickup sound test on an own channel; Azərbaycanfilm's «Bülbül (1968)», whose subject could not be confirmed;
-// news clips that are not music (Ceyran Haşımova keeping to the quarantine, Faiq Sadıqov's obituary). İctimai Radio's «Tanış olun - …» is a portrait series
+// news clips that are not music (Ceyran Haşımova keeping to the quarantine, Faiq Sadıqov's obituary); Alim Qasımov's «Say It Right (GTA 6 Version)», a novelty. İctimai Radio's «Tanış olun - …» is a portrait series
 // (Fərəc Qarayev, Əşrəf Abbasov, Məşədi Məmməd Fərzəliyev…): its clips count (restored 2026-11-29 for Mirzə Muxtar, Əhsən Dadaşov, Cahan Talışinskaya)
-const SKIP_V = new Set(['PLuC4sZwZog', '8IcRwDE0zRM', 'ksrLWU2tv40', '_ytNsG9Lofc']);
+const SKIP_V = new Set(['PLuC4sZwZog', '8IcRwDE0zRM', 'ksrLWU2tv40', '_ytNsG9Lofc', 'ss_V3JD8LDg']);
 const chFits = (v, o) => [o.az, o.ru && ruName(o.ru), o.en].filter(Boolean).some((n) => nameFits(v.ch.replace(/\s+(official|rəsmi)$/i, ''), n));
 // whose official artist channel it is (a catalogue musician), by channel id
 const chOwner = new Map(), ownerOf = (v) => { if (!chOwner.has(v.cid)) chOwner.set(v.cid, [...P.values()].find((m) => chFits(v, m)) ?? null); return chOwner.get(v.cid); };
