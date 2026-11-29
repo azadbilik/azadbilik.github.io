@@ -614,7 +614,7 @@
   {
    "id": "tezkire-1594",
    "c": "elyazma",
-   "ia": true,
+   "ia": "azadbilik-tezkire-1594",
    "src": "kp/tthkra-alshaaraaa-biografii-persidskih-poetov-i-pisatelej-s-",
    "az": "Təzkirətüş-şüəra: fars şairləri və yazıçılarının tərcümeyi-halları",
    "ru": "Тазкират аш-шуара: биографии персидских поэтов и писателей",
@@ -628,7 +628,7 @@
   {
    "id": "xemse-tehran-1845",
    "c": "kitab",
-   "ia": true,
+   "ia": "azadbilik-xemse-tehran-1845",
    "src": "kp/khmsh-nzmy-khtybh-nsrllh-tfrshy",
    "thumb": 106,
    "az": "Nizami Gəncəvi, «Xəmsə» (daşbasma, əl ilə rənglənmiş miniatürlərlə)",
@@ -648,7 +648,7 @@
   {
    "id": "xemse-tehran-1848",
    "c": "kitab",
-   "ia": true,
+   "ia": "azadbilik-xemse-tehran-1848",
    "src": "kp/khmsh-nzmy",
    "az": "Nizami Gəncəvi, «Xəmsə» (daşbasma)",
    "ru": "Низами Гянджеви, «Хамсе» (литография)",
@@ -667,7 +667,7 @@
   {
    "id": "sahname-tebriz-1858",
    "c": "kitab",
-   "ia": true,
+   "ia": "azadbilik-sahname-tebriz-1858",
    "src": "kp/shahnamh-hkim-aboalkasm-frdosi-tosi-ahnameh-hakim-abu-ol-qas",
    "az": "Firdovsi, «Şahnamə» (daşbasma)",
    "ru": "Фирдоуси, «Шахнаме» (литография)",
@@ -686,7 +686,7 @@
   {
    "id": "svod-1886",
    "c": "statistika",
-   "ia": true,
+   "ia": "azadbilik-svod-1886",
    "src": "svod-1886",
    "az": "Zaqafqaziya diyarı əhalisinin 1886-cı il ailə siyahılarından çıxarılmış statistik məlumatları",
    "ru": "Свод статистических данных о населении Закавказского края, извлечённых из посемейных списков 1886 г.",
