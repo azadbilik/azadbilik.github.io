@@ -805,6 +805,36 @@
    "ratio": 0.686
   },
   {
+   "id": "derbend-quberniyasi-1856",
+   "c": "xerite",
+   "az": "Dərbənd quberniyası: coğrafi kart",
+   "ru": "Губерния Дербентская: географическая карточка",
+   "en": "Derbent governorate: a geography card",
+   "date": "1856",
+   "place": {
+    "az": "Sankt-Peterburq",
+    "ru": "Санкт-Петербург",
+    "en": "St Petersburg"
+   },
+   "lang": "ru",
+   "holder": "loc",
+   "url": "https://www.loc.gov/item/2018689293/",
+   "note": {
+    "az": "Eyni dəstdən 80-ci kart. Üzündə: quberniyanın xəritəsi (Dərbənd, Quba, Samur və Gülgəri çayları), sakin təsviri, sahəsi (970 kv. mil) və əhalisi (116 500 nəfər). Arxasında: Dərbənd qalası və iç qalası, Xəzərdə Nizovaya körpüsü, «Böyük Pyotrun yaşadığı keçmiş xan sarayı», iki şəhər — Dərbənd və «Quba xanlarının keçmiş paytaxtı» Quba. Kartdakı xalq siyahısı o dövrün rəsmi təsnifatıdır. Əsli Rusiya Milli Kitabxanasındadır.",
+    "ru": "Карточка № 80 из того же набора. Лицо: карта губернии (Дербент, Куба, реки Самур и Гюльгери), фигура жителя, площадь (970 кв. миль) и население (116 500 душ). Оборот: крепость Дербентская и цитадель, Низовая пристань на Каспии, «бывший ханский дворец, где жил Пётр Великий», два города — Дербент и Куба, «прежняя столица Кубинских ханов». Перечень народов на карточке — официальная классификация того времени. Подлинник в Российской национальной библиотеке.",
+    "en": "Card No. 80 of the same set. Front: a map of the governorate (Derbent, Quba, the Samur and Gülgəri rivers), a figure of an inhabitant, its area (970 sq. miles) and population (116,500 souls). Back: the Derbent fortress and citadel, the Nizovaya pier on the Caspian, «the former khan's palace where Peter the Great lived», and two towns, Derbent and Quba, «the former capital of the Quba khans». The list of peoples on the card is the official classification of its day. Original in the National Library of Russia."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada",
+    "ru": "В галерее",
+    "en": "In the gallery"
+   },
+   "n": 2,
+   "total": 2,
+   "ratio": 0.686
+  },
+  {
    "id": "geo-kartlar-kavkaz",
    "c": "xerite",
    "az": "Coğrafi kartlar: Qafqaz diyarı, Tiflis, İrəvan və Şamaxı quberniyaları (№ 75, 76, 78, 79)",
