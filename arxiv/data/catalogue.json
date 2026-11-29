@@ -93,6 +93,11 @@
    "az": "Milli Arxiv İdarəsi",
    "ru": "Национальное архивное управление Азербайджана",
    "en": "National Archive Department of Azerbaijan"
+  },
+  "bsb": {
+   "az": "Bavariya Dövlət Kitabxanası",
+   "ru": "Баварская государственная библиотека",
+   "en": "Bavarian State Library"
   }
  },
  "items": [
@@ -783,6 +788,64 @@
    }
   },
   {
+   "id": "gmelin-baki-1774",
+   "c": "xerite",
+   "src": "gmelin-1774/baku",
+   "pages": "all",
+   "az": "S. Q. Qmelin: Bakı, dənizdən (1774)",
+   "ru": "С. Г. Гмелин: Баку с моря (1774)",
+   "en": "S. G. Gmelin: Baku from the sea (1774)",
+   "date": "1774",
+   "place": {
+    "az": "Sankt-Peterburq",
+    "ru": "Санкт-Петербург",
+    "en": "St Petersburg"
+   },
+   "lang": "la",
+   "holder": "bsb",
+   "url": "https://www.digitale-sammlungen.de/view/bsb11450087?page=533",
+   "note": {
+    "az": "Samuel Qotlib Qmelinin «Reise durch Russland zur Untersuchung der drey Natur-Reiche» kitabının III cildindən qravüra (Tab. IX). Qmelin 1770-ci ildə Bakıda olub. Dənizdən baxış: divarlar, Qız qalası, yuxarıda saray və minarələr, sağda divardan kənar evlər. Bavariya Dövlət Kitabxanasının skanı, lövhə hissəsi kəsilib (4908×3163); ictimai mülkiyyət.",
+    "ru": "Гравюра из т. III «Reise durch Russland zur Untersuchung der drey Natur-Reiche» Самуэля Готлиба Гмелина (Tab. IX). Гмелин был в Баку в 1770 г. Вид с моря: стены, Девичья башня, наверху дворец и минареты, справа дома за стеной. Скан Баварской государственной библиотеки, лист вырезан (4908×3163); общественное достояние.",
+    "en": "An engraving from vol. III of Samuel Gottlieb Gmelin's «Reise durch Russland zur Untersuchung der drey Natur-Reiche» (Tab. IX). Gmelin was in Baku in 1770. Seen from the sea: the walls, the Maiden Tower, the palace and minarets above, houses outside the wall on the right. Bavarian State Library scan, cropped to the plate (4908×3163); public domain."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada",
+    "ru": "В галерее",
+    "en": "In the gallery"
+   }
+  },
+  {
+   "id": "gmelin-derbend-1774",
+   "c": "xerite",
+   "src": "gmelin-1774/derbent",
+   "pages": "all",
+   "az": "S. Q. Qmelin: Dərbənd (1774)",
+   "ru": "С. Г. Гмелин: Дербент (1774)",
+   "en": "S. G. Gmelin: Derbent (1774)",
+   "date": "1774",
+   "place": {
+    "az": "Sankt-Peterburq",
+    "ru": "Санкт-Петербург",
+    "en": "St Petersburg"
+   },
+   "lang": "la",
+   "holder": "bsb",
+   "url": "https://www.digitale-sammlungen.de/view/bsb11450087?page=525",
+   "note": {
+    "az": "Eyni cilddən (Tab. V): Dərbənd dağdan dənizə enən iki divarın arasında, yuxarıda Narınqala. Bavariya Dövlət Kitabxanasının skanı, lövhə hissəsi kəsilib (4891×3101); ictimai mülkiyyət.",
+    "ru": "Из того же тома (Tab. V): Дербент между двумя стенами, спускающимися с горы к морю, наверху Нарын-кала. Скан Баварской государственной библиотеки, лист вырезан (4891×3101); общественное достояние.",
+    "en": "From the same volume (Tab. V): Derbent between its two walls running down from the hill to the sea, Naryn-Kala at the top. Bavarian State Library scan, cropped to the plate (4891×3101); public domain."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada",
+    "ru": "В галерее",
+    "en": "In the gallery"
+   }
+  },
+  {
    "id": "semaxi-quberniyasi-1856",
    "c": "xerite",
    "src": "loc-maps/shemakha-card-1856",
@@ -832,6 +895,35 @@
     "az": "Eyni dəstdən 80-ci kart. Üzündə: quberniyanın xəritəsi (Dərbənd, Quba, Samur və Gülgəri çayları), sakin təsviri, sahəsi (970 kv. mil) və əhalisi (116 500 nəfər). Arxasında: Dərbənd qalası və iç qalası, Xəzərdə Nizovaya körpüsü, «Böyük Pyotrun yaşadığı keçmiş xan sarayı», iki şəhər — Dərbənd və «Quba xanlarının keçmiş paytaxtı» Quba. Kartdakı xalq siyahısı o dövrün rəsmi təsnifatıdır. Əsli Rusiya Milli Kitabxanasındadır.",
     "ru": "Карточка № 80 из того же набора. Лицо: карта губернии (Дербент, Куба, реки Самур и Гюльгери), фигура жителя, площадь (970 кв. миль) и население (116 500 душ). Оборот: крепость Дербентская и цитадель, Низовая пристань на Каспии, «бывший ханский дворец, где жил Пётр Великий», два города — Дербент и Куба, «прежняя столица Кубинских ханов». Перечень народов на карточке — официальная классификация того времени. Подлинник в Российской национальной библиотеке.",
     "en": "Card No. 80 of the same set. Front: a map of the governorate (Derbent, Quba, the Samur and Gülgəri rivers), a figure of an inhabitant, its area (970 sq. miles) and population (116,500 souls). Back: the Derbent fortress and citadel, the Nizovaya pier on the Caspian, «the former khan's palace where Peter the Great lived», and two towns, Derbent and Quba, «the former capital of the Quba khans». The list of peoples on the card is the official classification of its day. Original in the National Library of Russia."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada",
+    "ru": "В галерее",
+    "en": "In the gallery"
+   }
+  },
+  {
+   "id": "qafqaz-kartlari-1856",
+   "c": "xerite",
+   "src": "loc-maps/kavkaz-cards-1856",
+   "pages": "all",
+   "az": "Qafqaz diyarı, Tiflis və İrəvan quberniyaları: coğrafi kartlar",
+   "ru": "Кавказский край, губернии Тифлисская и Эриванская: географические карточки",
+   "en": "The Caucasus territory, Tiflis and Erivan governorates: geography cards",
+   "date": "1856",
+   "place": {
+    "az": "Sankt-Peterburq",
+    "ru": "Санкт-Петербург",
+    "en": "St Petersburg"
+   },
+   "lang": "ru",
+   "holder": "loc",
+   "url": "https://www.loc.gov/item/2018689288/",
+   "note": {
+    "az": "Şamaxı (79) və Dərbənd (80) kartlarının dəstindən daha üçü, hər birinin iki üzü: 75 — Qafqaz diyarı və onun beş quberniyası; 76 — Tiflis quberniyası, şəhərləri arasında Yelizavetpol (Gəncə), qalaları Tiflis və Yeni Zaqatala; 78 — İrəvan quberniyası, şəhərləri arasında Naxçıvan və Ordubad. Xəritələr, sakin təsvirləri, «xüsusiyyətlər». Kartlardakı xalq siyahıları o dövrün rəsmi təsnifatıdır. Əsli Rusiya Milli Kitabxanasındadır (Konqres Kitabxanası: 2018689292, 2018689288, 2018689290).",
+    "ru": "Ещё три карточки из набора, к которому принадлежат Шемаха (79) и Дербент (80), каждая с двух сторон: 75 — Кавказский край и его пять губерний; 76 — губерния Тифлисская, среди городов Елисаветполь (Гянджа), крепости Тифлисская и Новые Закаталы; 78 — Эриванская губерния, среди городов Нахичевань и Ордубад. Карты, фигуры жителей, «Особенности». Перечни народов на карточках — официальная классификация того времени. Подлинник в Российской национальной библиотеке (Библиотека Конгресса: 2018689292, 2018689288, 2018689290).",
+    "en": "Three more cards from the set of Shamakhi (79) and Derbent (80), each with both sides: 75, the Caucasus territory and its five governorates; 76, Tiflis governorate, with Elisavetpol (Ganja) among its towns and Tiflis and New Zaqatala as its fortresses; 78, Erivan governorate, with Nakhchivan and Ordubad among its towns. Maps, figures of inhabitants, «particulars». The lists of peoples on the cards are the official classification of their day. Originals in the National Library of Russia (Library of Congress: 2018689292, 2018689288, 2018689290)."
    },
    "also": {
     "href": "/qalereya/tarix/",
