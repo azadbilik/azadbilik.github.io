@@ -88,6 +88,11 @@
    "az": "Rusiya Dövlət Hərbi Tarix Arxivi",
    "ru": "Российский государственный военно-исторический архив",
    "en": "Russian State Military History Archive"
+  },
+  "amai": {
+   "az": "Milli Arxiv İdarəsi",
+   "ru": "Национальное архивное управление Азербайджана",
+   "en": "National Archive Department of Azerbaijan"
   }
  },
  "items": [
@@ -1283,6 +1288,35 @@
     "az": "Qalereyada adları ilə",
     "ru": "В галерее, с названиями",
     "en": "In the gallery, with titles"
+   }
+  },
+  {
+   "id": "susa-1900",
+   "c": "foto",
+   "src": "commons/shusha-1900/pages",
+   "pages": "all",
+   "az": "Şuşa şəhərinin görünüşü",
+   "ru": "Вид Шуши",
+   "en": "View of Shusha",
+   "date": "1900",
+   "place": {
+    "az": "Şuşa",
+    "ru": "Шуша",
+    "en": "Shusha"
+   },
+   "lang": "—",
+   "holder": "amai",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Shusha_in_1900.tif",
+   "note": {
+    "az": "Şəhərin damları üzərindən geniş görünüş: önündə eyvanlı iki mərtəbəli evlər, arxada məhəllələr yaylanın kənarına qədər. Fotoqrafı bilinmir. Milli Arxiv İdarəsinin faylı, Wikimedia Commons-da 5660×3306 (16 bit) TIFF; ictimai mülkiyyət.",
+    "ru": "Широкий вид поверх крыш: впереди двухэтажные дома с балконами, дальше кварталы до края плато. Фотограф неизвестен. Файл Национального архивного управления, на Wikimedia Commons — TIFF 5660×3306 (16 бит); общественное достояние.",
+    "en": "A wide view over the roofs: two-storey houses with balconies in front, the quarters behind reaching to the edge of the plateau. Photographer unknown. A file of the National Archive Department, on Wikimedia Commons as a 5660×3306 (16-bit) TIFF; public domain."
+   },
+   "also": {
+    "href": "/qalereya/tarix/",
+    "az": "Qalereyada",
+    "ru": "В галерее",
+    "en": "In the gallery"
    }
   },
   {
