@@ -124,6 +124,9 @@ const CHANNELS = {
   // added 2026-11-29: the tar player Vamiq Məmmədəliyev's own archive (not verified): his and his partners' concert, radio and toy recordings, dated;
   // not in OWN, since most of it is other musicians', so a video counts only for whom its title names; ranked after the other sources (ARCHIVE)
   'UCbYzqbtWB3islVoSsxz60kw': 'Vamiq Məmmədəliyevin arxivi',
+  // added 2026-11-29, musicians' own channels (not verified), checked by their content; not in OWN, a video counts for whom its title names:
+  // Ağasəlim Abdullayev's toy and concert recordings 1987–2016 (an archive, ranked last), Səbuhi Cəfərov's «rəsmi YouTube kanalı» (also his students)
+  'UCWh0I84uSPjHRLV5lOAa04Q': 'Ağasəlim Abdullayev (rəsmi)', 'UCaDf5J56HRaO8mwWbzJLeug': 'Səbuhi Cəfərov (rəsmi)',
   'UCe54DqT48ciGag8kQWSQBbA': null, // ARB TV: tried, left out: its clips with musicians are talk-show chatter and news, not music
 };
 // …plus YouTube's own «X - Topic» channels (generated from licensed releases). An official artist channel (the note badge) counts only
@@ -131,8 +134,8 @@ const CHANNELS = {
 // channels that are one musician's own: their videos need not carry the name (Arslan Növrəsli's «Mozalan Uçuşu»)
 const OWN = { 'UChmn_-dt0yEykjiZTMTnYjA': 'Q117750849', 'UCtcZLsPgLJNS91fH_pQXymg': 'Q135210316' };
 // channels that are a namesake's, not this musician's: «Səxavət Məmmədov - Topic» carries the xanəndə (1953–1991), not the tar player (b. 1993, «Sakhavat Mammadov» on Apple)
-const NOT_CH = { Q140127954: ['UCYi9_7Pem4-Xq9zdWPvAg3g'], Q12846316: ['UCpuRoVWWbUaZHHsAPuqX71g'], Q4062338: ['UCgUf_IX48GV9qUzNOyRYo4g'] }; // …and the other way round: the tar player's verified channel is not the singer's
-// …and «Akshin Alizadeh» (verified, blues-rock guitar) is not the composer Aqşin Əlizadə (1937–2014)
+const NOT_CH = { Q140127954: ['UCYi9_7Pem4-Xq9zdWPvAg3g'], Q12846316: ['UCpuRoVWWbUaZHHsAPuqX71g'], Q4062338: ['UCgUf_IX48GV9qUzNOyRYo4g'], Q12843516: ['UC6jr8fmmhwTmcnJ2wrfLhpw'] }; // …and the other way round: the tar player's verified channel is not the singer's
+// …and «Akshin Alizadeh» (verified, blues-rock guitar) is not the composer Aqşin Əlizadə (1937–2014); «Nariman Mamedov» (verified, synthwave) is not the tar player Nəriman Məmmədov (b. 1927)
 // videos left out by hand: a pickup sound test on an own channel; Azərbaycanfilm's «Bülbül (1968)», whose subject could not be confirmed;
 // news clips that are not music (Ceyran Haşımova keeping to the quarantine, Faiq Sadıqov's obituary); Alim Qasımov's «Say It Right (GTA 6 Version)», a novelty. İctimai Radio's «Tanış olun - …» is a portrait series
 // (Fərəc Qarayev, Əşrəf Abbasov, Məşədi Məmməd Fərzəliyev…): its clips count (restored 2026-11-29 for Mirzə Muxtar, Əhsən Dadaşov, Cahan Talışinskaya)
@@ -146,12 +149,12 @@ const chOwner = new Map(), ownerOf = (v) => { if (!chOwner.has(v.cid)) chOwner.s
 const TALK = /haqq?ında|haqda|danışır|\babout\b|рассказ|о себе/i;
 // videos added by hand where the title names the musician with a case ending the name matching does not take (ATV Music's «Şəfiqə Eyvazovadan gözəl ifa»)
 // archive channels: counted, but after broadcasters, Topic and artist channels, so they never push those past the limit
-const ARCHIVE = new Set(['UCbYzqbtWB3islVoSsxz60kw']);
+const ARCHIVE = new Set(['UCbYzqbtWB3islVoSsxz60kw', 'UCWh0I84uSPjHRLV5lOAa04Q']);
 const PLUS_V = { nmj9dZBRRXU: 'Q12849700' };
 const official = (v, o) => (CHANNELS[v.cid] ?? null) || (/ - Topic$/.test(v.ch) ? v.ch : null)
   || (v.badges.includes('BADGE_STYLE_TYPE_VERIFIED_ARTIST') && o && (chFits(v, o) || (ownerOf(v) && names(ownerOf(v), v.t) && !TALK.test(v.t))) ? v.ch : null);
-// Namesakes: Bülbül is not his son Polad Bülbüloğlu, nor the songs «Bülbül» (Mələkxanım Əyyubova on «Nanəli») and «A Bülbül» (Elnarə Abdullayeva); Səttar is not the painter Səttar Bəhlulzadə; Müslüm Maqomayev the composer (1885–1937) is not his grandson the singer, so only his operas
-const NOT = { Q1131312: /pola[dt]|полад|o[gğ]l[uı]|огл|nanəli|\ba bülbül/i, Q16374758: /bəhlulzadə|bahlulzade/i }, ONLY = { Q2499809: /şah ismay|shah ismay|шах[- ]исмаил|nərgiz|nargiz|наргиз/i };
+// Namesakes: the xanəndə Qasım Abdullayev (1873–1927) is not Ağasəlim Abdullayev singing the poet Qasım bəy Zakir; Bülbül is not his son Polad Bülbüloğlu, nor the songs «Bülbül» (Mələkxanım Əyyubova on «Nanəli») and «A Bülbül» (Elnarə Abdullayeva); Səttar is not the painter Səttar Bəhlulzadə; Müslüm Maqomayev the composer (1885–1937) is not his grandson the singer, so only his operas
+const NOT = { Q16372546: /zakir|ağasəlim|aqaselim/i, Q1131312: /pola[dt]|полад|o[gğ]l[uı]|огл|nanəli|\ba bülbül/i, Q16374758: /bəhlulzadə|bahlulzade/i }, ONLY = { Q2499809: /şah ismay|shah ismay|шах[- ]исмаил|nərgiz|nargiz|наргиз/i };
 // musicians whose name on YouTube finds only others (checked 2026-11-28): the three older Aşıq Əlis get the living Aşıq Əli's Topic channel and ATV shows;
 // Aşıq Murad Ulduz gets Aşıq Ulduz Sönməz, Aşıq Ağayar the writer Şərif Ağayar, Aşıq Abbasəli Abbasəli Qafarov, Aşıq Novruz the Novruz holiday,
 // Aşıq Tural Bağırov a pop namesake's Topic channel
