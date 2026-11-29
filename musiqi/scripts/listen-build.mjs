@@ -121,6 +121,9 @@ const CHANNELS = {
   // added 2026-11-28: a musician's own channel without YouTube's badge, checked by its content; a concert series filming its own concerts
   'UChmn_-dt0yEykjiZTMTnYjA': 'Arslan Növrəsli (rəsmi)', 'UCbeeHSjo4JTW-zcUSarPztA': 'Transcordancias · Global Music Live',
   'UCtcZLsPgLJNS91fH_pQXymg': 'Ali Arshi (rəsmi)',
+  // added 2026-11-29: the tar player Vamiq Məmmədəliyev's own archive (not verified): his and his partners' concert, radio and toy recordings, dated;
+  // not in OWN, since most of it is other musicians', so a video counts only for whom its title names; ranked after the other sources (ARCHIVE)
+  'UCbYzqbtWB3islVoSsxz60kw': 'Vamiq Məmmədəliyevin arxivi',
   'UCe54DqT48ciGag8kQWSQBbA': null, // ARB TV: tried, left out: its clips with musicians are talk-show chatter and news, not music
 };
 // …plus YouTube's own «X - Topic» channels (generated from licensed releases). An official artist channel (the note badge) counts only
@@ -142,6 +145,8 @@ const chOwner = new Map(), ownerOf = (v) => { if (!chOwner.has(v.cid)) chOwner.s
 // nor his talks «… haqqında»: the channel's musician speaking about another is not that one's music)
 const TALK = /haqq?ında|haqda|danışır|\babout\b|рассказ|о себе/i;
 // videos added by hand where the title names the musician with a case ending the name matching does not take (ATV Music's «Şəfiqə Eyvazovadan gözəl ifa»)
+// archive channels: counted, but after broadcasters, Topic and artist channels, so they never push those past the limit
+const ARCHIVE = new Set(['UCbYzqbtWB3islVoSsxz60kw']);
 const PLUS_V = { nmj9dZBRRXU: 'Q12849700' };
 const official = (v, o) => (CHANNELS[v.cid] ?? null) || (/ - Topic$/.test(v.ch) ? v.ch : null)
   || (v.badges.includes('BADGE_STYLE_TYPE_VERIFIED_ARTIST') && o && (chFits(v, o) || (ownerOf(v) && names(ownerOf(v), v.t) && !TALK.test(v.t))) ? v.ch : null);
@@ -156,17 +161,17 @@ const nameToks = (o) => [o.az, o.ru && ruName(o.ru), o.en].filter(Boolean).map((
 // the title names the musician: their surname, and their first name too unless they go by one name
 const names = (o, title) => { const T = toks(title); return nameToks(o).some((N) => N.length && (N.length <= 3 ? [N[0], N.at(-1)] : N).every((n) => T.some((t) => tokEq(t, n)))); };
 const ytFor = (kind, key, fits, max = 8, owner = null) => {
-  const seen = new Set(), out = [], co = new Set();
+  const seen = new Set(), out = [], tier = new Map();
   for (const r of Object.values(YTS)) if (r.kind === kind && r.key === key) for (const v of r.v) {
     if (seen.has(v.id) || SKIP_V.has(v.id) || NOT_CH[owner?.q]?.includes(v.cid) || !v.len || secs(v.len) < 60) continue; const ch = official(v, owner); if (!ch) continue;
     // on the musician's own channel (their Topic channel, their official artist channel, or OWN) the channel says who it is
     const own = owner && (OWN[v.cid] === owner.q || (/ - Topic$/.test(v.ch) || v.badges.includes('BADGE_STYLE_TYPE_VERIFIED_ARTIST')) && [owner.az, owner.ru && ruName(owner.ru), owner.en].filter(Boolean).some((n) => nameFits(v.ch.replace(/\s+(- Topic|official|rəsmi)$/i, ''), n)));
     if (!own && PLUS_V[v.id] !== owner?.q && !fits(v)) continue;
     seen.add(v.id); out.push([v.id, v.t, ch, secs(v.len)]);
-    if (owner && !own && !CHANNELS[v.cid] && !/ - Topic$/.test(v.ch) && !chFits(v, owner)) co.add(v.id);
+    tier.set(v.id, ARCHIVE.has(v.cid) ? 2 : owner && !own && !CHANNELS[v.cid] && !/ - Topic$/.test(v.ch) && !chFits(v, owner) ? 1 : 0);
   }
-  // a co-performer's channel last, so it does not push the musician's own videos past the limit
-  return [...out.filter((x) => !co.has(x[0])), ...out.filter((x) => co.has(x[0]))].slice(0, max);
+  // a co-performer's channel next, archives last, so they do not push the musician's own videos past the limit
+  return out.map((x, i) => [x, i]).sort((a, b) => tier.get(a[0][0]) - tier.get(b[0][0]) || a[1] - b[1]).map(([x]) => x).slice(0, max);
 };
 
 // ---- artists
