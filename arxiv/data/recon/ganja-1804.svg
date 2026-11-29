@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 120 760 620" width="2400" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+ <pattern id="orch" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.3" fill="none" stroke="#7d8f5a" stroke-width=".5"/><circle cx="7" cy="7" r="1.1" fill="none" stroke="#7d8f5a" stroke-width=".5"/></pattern>
+ <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#5b4630" stroke-width=".7"/></pattern>
+</defs>
+<rect x="190" y="120" width="760" height="620" fill="#f3ecdc"/>
+<!-- the river Ganjachay (two banks) -->
+<path d="M948,168 C905,212 862,262 812,322 C770,372 742,410 706,466 C668,524 626,572 586,640" fill="none" stroke="#5f8fb0" stroke-width="1.6"/>
+<path d="M948,190 C912,232 872,282 826,338 C786,388 758,428 722,484 C686,540 646,590 610,650" fill="none" stroke="#5f8fb0" stroke-width="1.6"/>
+<path d="M948,168 C905,212 862,262 812,322 C770,372 742,410 706,466 C668,524 626,572 586,640 L610,650 C646,590 686,540 722,484 C758,428 786,388 826,338 C872,282 912,232 948,190 Z" fill="#cfe0ea" opacity=".7"/>
+<!-- streams through the town -->
+<g fill="none" stroke="#5f8fb0" stroke-width=".9">
+ <path d="M647,176 C640,200 628,260 622,320 C618,360 616,400 612,440 C608,480 600,540 596,600"/>
+ <path d="M476,188 C478,220 470,290 455,350 C440,410 420,470 410,560"/>
+ <path d="M683,170 C676,190 664,240 656,300"/>
+</g>
+<!-- orchards inside the walls -->
+<path id="wall" d="M376,224 L432,222 L446,204 L472,190 L500,195 L526,184 L570,192 L620,183 L655,172 L705,180 L750,203 L800,222 L820,242 L828,262 L822,300 L800,330 L776,366 L742,404 L728,436 L700,468 L652,500 L604,532 L560,566 L515,602 L472,580 L420,540 L376,505 L367,462 L365,440 L302,412 L323,345 L347,330 L368,290 L377,268 Z" fill="url(#orch)" stroke="none"/>
+<!-- outer wall with towers -->
+<path d="M376,224 L432,222 L446,204 L472,190 L500,195 L526,184 L570,192 L620,183 L655,172 L705,180 L750,203 L800,222 L820,242 L828,262 L822,300 L800,330 L776,366 L742,404 L728,436 L700,468 L652,500 L604,532 L560,566 L515,602 L472,580 L420,540 L376,505 L367,462 L365,440 L302,412 L323,345 L347,330 L368,290 L377,268 Z" fill="none" stroke="#2b2118" stroke-width="2.4" stroke-linejoin="round"/>
+<g fill="#f3ecdc" stroke="#2b2118" stroke-width="1.4">
+ <circle cx="376" cy="224" r="3.4"/><circle cx="432" cy="222" r="3.4"/><circle cx="472" cy="190" r="3.4"/><circle cx="526" cy="184" r="3.4"/><circle cx="570" cy="192" r="3.4"/><circle cx="620" cy="183" r="3.4"/><circle cx="655" cy="172" r="3.4"/><circle cx="705" cy="180" r="3.4"/><circle cx="750" cy="203" r="3.4"/><circle cx="800" cy="222" r="3.4"/><circle cx="828" cy="262" r="3.4"/><circle cx="822" cy="300" r="3.4"/><circle cx="742" cy="404" r="3.4"/><circle cx="700" cy="468" r="3.4"/><circle cx="604" cy="532" r="3.4"/><circle cx="515" cy="602" r="3.4"/><circle cx="420" cy="540" r="3.4"/><circle cx="376" cy="505" r="3.4"/><circle cx="365" cy="440" r="3.4"/><circle cx="302" cy="412" r="3.4"/><circle cx="347" cy="330" r="3.4"/><circle cx="377" cy="268" r="3.4"/>
+</g>
+<!-- the Khan's garden outside the west wall -->
+<rect x="252" y="456" width="78" height="52" fill="#dfe6c8" stroke="#5b6b3a" stroke-width="1"/>
+<rect x="252" y="456" width="78" height="52" fill="url(#orch)"/>
+<!-- road west -->
+<path d="M505,392 C470,420 440,450 400,458 C360,466 320,472 250,480" fill="none" stroke="#8a7a62" stroke-width="1" stroke-dasharray="3 2"/>
+<!-- citadel: moat glacis, wall, six towers -->
+<polygon points="505,390 522,355 555,337 597,377 586,419 529,418" fill="none" stroke="#b9ab8e" stroke-width="16" stroke-linejoin="round" opacity=".55"/>
+<polygon points="505,390 522,355 555,337 597,377 586,419 529,418" fill="#e9dcc2" stroke="#2b2118" stroke-width="2.4" stroke-linejoin="round"/>
+<g fill="#f3ecdc" stroke="#2b2118" stroke-width="1.4"><circle cx="505" cy="390" r="3.6"/><circle cx="522" cy="355" r="3.6"/><circle cx="555" cy="337" r="3.6"/><circle cx="597" cy="377" r="3.6"/><circle cx="586" cy="419" r="3.6"/><circle cx="529" cy="418" r="3.6"/></g>
+<!-- inside the citadel: khan's house, mosque, blocks -->
+<g fill="url(#hatch)" stroke="#2b2118" stroke-width=".8">
+ <polygon points="532,362 552,352 576,372 560,380"/>
+ <polygon points="552,386 588,384 586,404 552,404"/>
+ <polygon points="514,384 526,368 534,394 524,410"/>
+</g>
+<rect x="531" y="380" width="13" height="16" fill="#c99a6b" stroke="#2b2118" stroke-width=".9"/>
+<g><rect x="557" y="370" width="10" height="9" fill="#e9dcc2" stroke="#2b2118" stroke-width=".9"/><path d="M558.5,370 a3.5,3.5 0 0 1 7,0" fill="#2b2118"/></g>
+<!-- caravanserai and the buildings east of the citadel -->
+<g fill="url(#hatch)" stroke="#2b2118" stroke-width=".9">
+ <polygon points="688,356 706,364 670,436 652,428"/>
+ <polygon points="700,370 714,376 708,388 694,382"/>
+ <polygon points="680,402 694,408 690,418 676,412"/>
+ <polygon points="626,354 632,357 616,396 610,393"/>
+ <polygon points="664,338 678,345 672,358 658,351"/>
+ <polygon points="633,408 640,411 632,428 625,425"/>
+</g>
+<!-- labels -->
+<g fill="#2b2118" font-size="11" font-weight="bold" text-anchor="middle">
+ <text x="560" y="330">A</text><text x="540" y="398" font-size="8">B</text><text x="562" y="366" font-size="8">C</text>
+ <text x="494" y="394">D</text><text x="609" y="377">E</text><text x="686" y="452">F</text>
+ <text x="291" y="452">G</text><text x="332" y="318">H</text><text x="560" y="210">I</text>
+</g>
+<text x="640" y="320" font-size="15" letter-spacing="2" fill="#2b2118">GƏNCƏ</text>
+<text x="880" y="330" font-size="10" font-style="italic" fill="#3e6f90" transform="rotate(-52 880 330)">Gəncəçay</text>
+<!-- north and caveat -->
+<g transform="translate(905,232)"><path d="M0,-22 L5,0 L0,-6 L-5,0 Z" fill="#2b2118"/><text x="0" y="12" font-size="9" text-anchor="middle">N</text><text x="0" y="22" font-size="6" text-anchor="middle" fill="#6b5c48">(təxmini)</text></g>
+<!-- title and legend -->
+<g font-size="9.5" fill="#2b2118">
+ <text x="200" y="146" font-size="17">Gəncə qalası, 1804 · Гянджинская крепость · The Ganja fortress</text>
+ <text x="200" y="160" font-size="8.5" fill="#6b5c48">Bərpa: 1804-cü il hücum planının (RGVIA) üzərindən çəkilib, miqyassız · Реконструкция по плану штурма 1804 г. (РГВИА), без масштаба</text>
+ <text x="200" y="171" font-size="8.5" fill="#6b5c48">Reconstruction traced from the 1804 storm plan (RGVIA), not to scale · troop positions left out</text>
+ <g transform="translate(200,632)">
+  <text y="0">A  İç qala · Цитадель · Citadel</text>
+  <text y="12">B  Xan evi · Ханский дом · The khan's house</text>
+  <text y="24">C  Məscid · Мечеть · Mosque</text>
+  <text y="36">D  Yuxarı qala bürcü, Tiflis qapısı · Башня Юхаре-Кале, Тифлисские ворота · Yukhari-Kala tower, Tiflis gate</text>
+  <text y="48">E  Qala qapısı bürcü · Башня Кала-Капы с воротами · Kala-Kapi tower and gate</text>
+  <text y="60">F  Karvansara · Караван-сарай · Caravanserai</text>
+  <text y="72">G  Xan bağı · Ханский сад · The khan's garden</text>
+  <text y="84">H  Daş, yer-yer torpaq divar, mazğallı · Каменная, местами земляная стена с бойницами · Stone, in places earthen wall with loopholes</text>
+  <text y="96">I  Bağlar · Сады · Orchards</text>
+ </g>
+</g>
+</svg>

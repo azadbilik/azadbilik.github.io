@@ -83,6 +83,11 @@
    "az": "Azərbaycan Milli Kitabxanası",
    "ru": "Национальная библиотека Азербайджана",
    "en": "National Library of Azerbaijan"
+  },
+  "rgvia": {
+   "az": "Rusiya Dövlət Hərbi Tarix Arxivi",
+   "ru": "Российский государственный военно-исторический архив",
+   "en": "Russian State Military History Archive"
   }
  },
  "items": [
@@ -353,6 +358,30 @@
    "n": 1,
    "total": 1,
    "ratio": 0.558
+  },
+  {
+   "id": "ganja-qalasi-1804",
+   "c": "xerite",
+   "az": "Gəncə qalası, 1804: hücum planı və onun bərpası",
+   "ru": "Гянджинская крепость, 1804: план штурма и его реконструкция",
+   "en": "The Ganja fortress, 1804: the storm plan and a reconstruction",
+   "date": "1797–1804",
+   "place": {
+    "az": "Gəncə",
+    "ru": "Гянджа",
+    "en": "Ganja"
+   },
+   "lang": "ru",
+   "holder": "rgvia",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BD_%D0%B3%D1%8F%D0%BD%D0%B4%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8.jpg",
+   "note": {
+    "az": "Birinci səhifə Azad Bilikin bərpasıdır: 1804-cü il hücum planından («Штурм кр. Ганжы») çəkilib — xarici divar bürcləri ilə, altı bürclü iç qala, xan evi və məscid onun içində, şərqdə karvansara, qərbdə Xan bağı, Gəncəçay. Miqyassızdır: planın öz miqyas xətti ilə bugünkü yerlər (Şah Abbas məscidi, çay) üç dəfə fərqlənir, ona görə xəritəyə qoyulmayıb. Qoşunların yerləri götürülməyib. İkinci səhifə — Wikimedia Commons-dakı plan (960 px, RGVIA). Üçüncü — 1797-ci il planının kitabdan çəkilmiş fotosunun təmizlənmiş surəti (RGVIA f. 349, siy. 12, iş 6055, mühəndis-mayor İvan Qartinq; Commons, istifadəçi Sefer azeri).",
+    "ru": "Первая страница — реконструкция Azad Bilik: снята с плана штурма 1804 г. («Штурм кр. Ганжы») — внешняя стена с башнями, шестибашенная цитадель с ханским домом и мечетью внутри, на востоке караван-сарай, на западе Ханский сад, Гянджачай. Без масштаба: собственная линейка плана и нынешние ориентиры (мечеть Шах-Аббаса, река) расходятся втрое, поэтому на карту он не положен. Расположение войск опущено. Вторая страница — план с Wikimedia Commons (960 px, РГВИА). Третья — очищенная копия фотографии плана 1797 г. из книги (РГВИА ф. 349, оп. 12, д. 6055, инженер-майор Иван Гартинг; Commons, участник Sefer azeri).",
+    "en": "The first page is Azad Bilik's reconstruction, traced from the 1804 storm plan («Штурм кр. Ганжы»): the outer wall with its towers, the six-towered citadel with the khan's house and the mosque inside, the caravanserai to the east, the Khan's garden to the west, the Ganjachay. Not to scale: the plan's own scale bar and today's landmarks (the Shah Abbas mosque, the river) disagree threefold, so it is not on the map. Troop positions are left out. The second page is the plan as on Wikimedia Commons (960 px, RGVIA). The third is a cleaned copy of a photograph of the 1797 plan in a book (RGVIA f. 349, op. 12, d. 6055, engineer-major Ivan Garting; Commons, user Sefer azeri)."
+   },
+   "n": 3,
+   "total": 3,
+   "ratio": 1.224
   },
   {
    "id": "elisavetpol-1872",
