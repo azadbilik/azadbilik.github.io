@@ -31,7 +31,8 @@ const yt = async (q) => {
     Object.values(o).forEach(walk);
   };
   walk(JSON.parse(m[1]));
-  await mkdir(R('../data/.cache/youtube/'), { recursive: true }); await writeFile(f, JSON.stringify(out));
+  // an empty answer is not cached: YouTube sometimes returns a page without results (67 searches were stuck empty, redone 2026-11-29)
+  if (out.length) { await mkdir(R('../data/.cache/youtube/'), { recursive: true }); await writeFile(f, JSON.stringify(out)); }
   return out;
 };
 
