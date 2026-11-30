@@ -12,6 +12,10 @@ let failures = 0;
 const ok = (msg) => console.log(`  ok    ${msg}`);
 const fail = (msg) => { failures++; console.log(`  FAIL  ${msg}`); };
 const check = (cond, msg) => (cond ? ok(msg) : fail(msg));
+// Someone else's server being slow or down is reported, but doesn't fail our deploy
+let warnings = 0;
+const warn = (msg) => { warnings++; console.log(`  WARN  ${msg}`); };
+const soft = (cond, msg) => (cond ? ok(msg) : warn(msg));
 
 async function get(url, as = 'text') {
   for (let attempt = 0; ; attempt++) {
@@ -128,7 +132,8 @@ for (const host of KX_HOSTS) {
   const a = all.find((x) => (x.imageSmallUrl ?? x.imageUrl)?.includes(host));
   if (!a) { console.log(`  skip  no artwork from ${host}`); continue; }
   const r = await get(`${KX}/_next/image?url=${encodeURIComponent(a.imageSmallUrl ?? a.imageUrl)}&w=384&q=75`, 'none');
-  check(r.status === 200 && /^image\//.test(r.type), `${host} via next/image: ${r.status || r.error}`);
+  // our own copies must load; a museum's server timing out is only a warning
+  (host.startsWith('azadbilik.org') ? check : soft)(r.status === 200 && /^image\//.test(r.type), `${host} via next/image: ${r.status || r.error}`);
 }
 
 console.log('Links between the hub and kitabxana.az resolve (samples)');
@@ -145,5 +150,5 @@ for (const a of sample(authors, 8)) {
   check(r.status === 200, `map author ${a.slug}: ${r.status || r.error}`);
 }
 
-console.log(failures ? `\n${failures} failed` : '\nall good');
+console.log((failures ? `\n${failures} failed` : '\nall good') + (warnings ? ` (${warnings} warning${warnings > 1 ? 's' : ''}: outside servers)` : ''));
 process.exit(failures ? 1 : 0);
