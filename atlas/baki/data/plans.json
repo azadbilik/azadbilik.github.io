@@ -501,7 +501,7 @@
     40.335
    ]
   ],
-  "tiles": "data/tiles/ganja-1804/{z}/{x}/{y}.webp?v=0bf24c06",
+  "tiles": "data/tiles/ganja-1804/{z}/{x}/{y}.webp?v=ee01a325",
   "bounds": [
    46.33642,
    40.66725,
@@ -509,6 +509,6 @@
    40.69251
   ],
   "minzoom": 12,
-  "maxzoom": 15
+  "maxzoom": 16
  }
 }

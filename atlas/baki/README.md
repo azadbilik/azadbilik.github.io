@@ -1,4 +1,4 @@
-# Bakı necə böyüdü · How Baku grew
+# Şəhərlər necə böyüdü · How the cities grew
 
 [azadbilik.org/atlas/baki](https://azadbilik.org/atlas/baki/): old plans of Baku laid over today's city. Drag the divider to compare a plan with today, or fade between the two.
 
@@ -131,7 +131,7 @@ The atlas's Baku sheet (part I, p-010), cropped to its frame. OSM has no Old Cit
 
 ## Ganja, 1803–1804
 
-«План крепости Гянджи, бывшей в блокаде со 2 декабря 1803 по 3 января 1804 года», from P. O. Bobrovsky's history of the 13th Erivan Grenadier regiment, part 3 (1893), p. 209. Only the 1000 px copy on Commons is open (the book is reading-room only at the Presidential Library and description-only in НЭБ); kept in `data/raw/plan-ganja-1803.png`.
+«План крепости Гянджи, бывшей в блокаде со 2 декабря 1803 по 3 января 1804 года», from P. O. Bobrovsky's history of the 13th Erivan Grenadier regiment, part 3 (1893), p. 209. Only the 1000 px copy on Commons is open (the book is reading-room only at the Presidential Library and description-only in НЭБ); kept in `data/raw/plan-ganja-1803.png`. The map shows `plan-ganja-1803-x4.png`: a 4× upscale (Lanczos, a light blur, unsharp mask, levels) so the lines and letters read at street zoom; it adds no detail. Points and crop are the 1000 px ones ×4; tiles to z16.
 
 - **Placed by its own scale bar** (200 sazhens to the English inch = 97 px, so 4.4 m/px), north up, and one tie point: the «Хан Караван-сарай» complex on today's caravanserai (OSM). No fitting beyond that.
 - **Check:** OSM drawn over it. Today's Ganjachay follows the plan's river bank along its whole length, Xan bağı falls beside the citadel (Narın-qala), the Shah Abbas mosque at the west edge of the bazaar. About 80 m.

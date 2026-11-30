@@ -3599,41 +3599,41 @@
   }
  },
  "ganja-1804": {
-  "file": "plan-ganja-1803.png",
+  "file": "plan-ganja-1803-x4.png",
   "city": "ganja",
   "title": "План крепости Гянджи, бывшей в блокаде со 2 декабря 1803 по 3 января 1804 года",
   "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BD_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%93%D1%8F%D0%BD%D0%B4%D0%B6%D0%B8,_%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B9_%D0%B2_%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0%D0%B4%D0%B5_%D1%81%D0%BE_2_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_1803_%D0%BF%D0%BE_3_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F_1804_%D0%B3%D0%BE%D0%B4%D0%B0.png",
   "archive": "P. O. Bobrovsky, «История 13-го Лейб-гренадерского Эриванского полка», part 3 (St Petersburg, 1893), p. 209; Commons copy, 1000 px",
   "crop": [
-   240,
+   960,
    0,
-   1000,
-   639
+   4000,
+   2556
   ],
-  "zmax": 15,
-  "note": "placed by its own scale bar (200 sazhens = 97 px, 4.4 m/px), north up, and one tie point: the «Хан Караван-сарай» complex (712,345) on today's caravanserai (OSM); checked by drawing OSM over it: today's Ganjachay follows the plan's river bank, Xan bağı lies beside the citadel",
+  "zmax": 16,
+  "note": "placed by its own scale bar (200 sazhens = 97 px, 4.4 m/px), north up, and one tie point: the «Хан Караван-сарай» complex (712,345) on today's caravanserai (OSM); checked by drawing OSM over it: today's Ganjachay follows the plan's river bank, Xan bağı lies beside the citadel; shown from a 4× upscale of the 1000 px copy (Lanczos, smoothed, sharpened, levels): crisper lines and legible letters, no new detail",
   "points": {
    "g240-0": [
-    240,
+    960,
     0,
     40.692506,
     46.33642
    ],
    "g240-639": [
-    240,
-    639,
+    960,
+    2556,
     40.667249,
     46.33642
    ],
    "g1000-0": [
-    1000,
+    4000,
     0,
     40.692506,
     46.37603
    ],
    "g1000-639": [
-    1000,
-    639,
+    4000,
+    2556,
     40.667249,
     46.37603
    ]
