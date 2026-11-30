@@ -128,3 +128,11 @@ The atlas's Baku sheet (part I, p-010), cropped to its frame. OSM has no Old Cit
 
 - **Check:** OSM drawn over the warped sheet. Today's ring road (Istiqlaliyyat) follows the west wall; the Old City's lanes and the Shirvanshahs' palace fall where the sheet draws them; the Maiden Tower lands at the east wall. Today's streets north of the walls don't follow the sheet's Forshtadt grid.
 - **Scale bar disagrees,** as on the Zaqatala sheet: 300 sazhens = 455 px gives 1.41 m/px, 17% larger than the landmarks allow.
+
+## Ganja, 1803–1804
+
+«План крепости Гянджи, бывшей в блокаде со 2 декабря 1803 по 3 января 1804 года», from P. O. Bobrovsky's history of the 13th Erivan Grenadier regiment, part 3 (1893), p. 209. Only the 1000 px copy on Commons is open (the book is reading-room only at the Presidential Library and description-only in НЭБ); kept in `data/raw/plan-ganja-1803.png`.
+
+- **Placed by its own scale bar** (200 sazhens to the English inch = 97 px, so 4.4 m/px), north up, and one tie point: the «Хан Караван-сарай» complex on today's caravanserai (OSM). No fitting beyond that.
+- **Check:** OSM drawn over it. Today's Ganjachay follows the plan's river bank along its whole length, Xan bağı falls beside the citadel (Narın-qala), the Shah Abbas mosque at the west edge of the bazaar. About 80 m.
+- The RGVIA storm sketch of 1804 (Commons) is not to scale and stays a drawing in /arxiv/ (`ganja-qalasi-1804`).

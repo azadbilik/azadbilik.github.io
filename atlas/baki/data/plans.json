@@ -476,5 +476,39 @@
   ],
   "minzoom": 12,
   "maxzoom": 17
+ },
+ "ganja-1804": {
+  "title": "План крепости Гянджи, бывшей в блокаде со 2 декабря 1803 по 3 января 1804 года",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BD_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%93%D1%8F%D0%BD%D0%B4%D0%B6%D0%B8,_%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B9_%D0%B2_%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0%D0%B4%D0%B5_%D1%81%D0%BE_2_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_1803_%D0%BF%D0%BE_3_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F_1804_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+  "fit": "affine",
+  "points": 4,
+  "meanErrorM": 0.0,
+  "coordinates": [
+   [
+    49.79,
+    40.41
+   ],
+   [
+    49.93,
+    40.41
+   ],
+   [
+    49.93,
+    40.335
+   ],
+   [
+    49.79,
+    40.335
+   ]
+  ],
+  "tiles": "data/tiles/ganja-1804/{z}/{x}/{y}.webp?v=0bf24c06",
+  "bounds": [
+   46.33642,
+   40.66725,
+   46.37604,
+   40.69251
+  ],
+  "minzoom": 12,
+  "maxzoom": 15
  }
 }
