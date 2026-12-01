@@ -1,4 +1,4 @@
-// Soviet-era dissertations and their avtoreferats published in Baku (up to 1991), from the Russian State Library's
+// Soviet-era dissertations and their avtoreferats by Azerbaijani scholars (up to 1991), from the Russian State Library's
 // public catalogue (search.rsl.ru). Only bibliographic facts are kept (see build-rsl.mjs). Slow on purpose: one request
 // every DELAY ms. The catalogue shows at most 100 pages of 10 per query, so each collection is cut by year.
 // Result pages are cached in data/raw-rsl/ (git-ignored); a re-run resumes.
@@ -9,7 +9,12 @@ import { dirname, join } from 'node:path';
 const out = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'raw-rsl');
 mkdirSync(out, { recursive: true });
 const BASE = 'https://search.rsl.ru', DELAY = 3000, Y0 = 1930, Y1 = 1991;
-const COLS = ['autoref', 'disser'];
+// Baku-published ones, then those published elsewhere (Moscow, Leningrad, Serpukhov…) whose record has an Azerbaijani
+// patronymic (оглы / кызы) or names Azerbaijan; build-rsl.mjs drops the likely Turkmen and Kyrgyz ones.
+const QUERIES = [
+  ['autoref', 'pub_place:Баку col:autoref'], ['disser', 'pub_place:Баку col:disser'],
+  ['xautoref', 'col:autoref (оглы OR кызы OR азерб* OR АзССР) NOT pub_place:Баку'], ['xdisser', 'col:disser (оглы OR кызы OR азерб* OR АзССР) NOT pub_place:Баку'],
+];
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -34,10 +39,9 @@ async function page(search, yf, yt, p) {
 }
 
 await session();
-for (const col of COLS) for (let y = Y0; y <= Y1; y++) {
+for (const [col, q] of QUERIES) for (let y = Y0; y <= Y1; y++) {
   const tag = `${col}-${y}`, done = join(out, tag + '.done');
   if (existsSync(done)) continue;
-  const q = `pub_place:Баку col:${col}`;
   for (let p = 1; ; p++) {
     const f = join(out, `${tag}-p${String(p).padStart(3, '0')}.json`);
     let j;

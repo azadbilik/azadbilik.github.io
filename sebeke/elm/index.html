@@ -263,6 +263,7 @@
     <p class="what" id="sWhat"></p>
     <div class="ctl">
       <label><span id="sFieldL"></span> <select id="sbranch"></select></label>
+      <label><span id="sPlaceL"></span> <select id="splace"></select></label>
       <input type="search" id="sq" autocomplete="off">
       <span id="scount"></span>
     </div>
@@ -795,15 +796,15 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { 
 
 // ---------------------------------------------------------------- before 1991: dissertations published in Baku (RSL catalogue)
 const SV = {
-  az: { jump: '1991-ə qədər', h: '1991-ə qədər: Bakıda nəşr olunmuş dissertasiyalar', what: (n, p, d) => `Rusiya Dövlət Kitabxanasının kataloqunda Bakıda 1991-ə qədər nəşr olunmuş ${n} dissertasiya və avtoreferat (${p} müəllif, ${d} doktorluq). OpenAlex bu illəri demək olar ki, görmür. Adla axtarın (latın və ya kiril).`,
+  az: { jump: '1991-ə qədər', place: 'Nəşr yeri', inAz: 'Azərbaycanda', outAz: 'Azərbaycandan kənarda', h: '1991-ə qədər: dissertasiyalar', what: (n, p, d) => `Rusiya Dövlət Kitabxanasının kataloqunda 1991-ə qədər ${n} dissertasiya və avtoreferat (${p} müəllif, ${d} doktorluq): Bakıda, Gəncədə, Sumqayıtda nəşr olunanlar və Moskva, Leninqrad, Tbilisi və başqa şəhərlərdə azərbaycanlı ata adı (oğlu / qızı) və ya Azərbaycan adı keçənlər. OpenAlex bu illəri demək olar ki, görmür. Adla axtarın (latın və ya kiril).`,
     field: 'Elm sahəsi', all: 'Hamısı', q: 'Ad və ya mövzu…', cand: 'namizədlik', doc: 'doktorluq', shown: (n, m) => `${n} nəticə${m > n ? ` (ilk ${n} göstərilir, cəmi ${m})` : ''}`, hint: 'Ad yazın: məsələn, Sultanov, Əliyeva, Гулиев.',
-    autoref: 'avtoreferat', disser: 'dissertasiya', note: 'Mənbə: Rusiya Dövlət Kitabxanasının açıq kataloqu (search.rsl.ru), nəşr yeri Bakı, 1930–1991; yalnız biblioqrafik məlumat. Avtoreferat və onun dissertasiyası bir sətirdir. 1976-dan sonrakı kəskin eniş kataloqun əhatəsindən də, 1975-ci il dissertasiya şuraları islahatından da ola bilər; bu məlumat bunu ayırd etmir. Bakıdan kənarda (Moskva, Leninqrad…) müdafiə edilənlər burada yoxdur.' },
-  ru: { jump: 'До 1991', h: 'До 1991 года: диссертации, изданные в Баку', what: (n, p, d) => `${n} диссертаций и авторефератов из каталога Российской государственной библиотеки с местом издания Баку до 1991 года (${p} авторов, ${d} докторских). OpenAlex эти годы почти не видит. Ищите по имени (латиницей или кириллицей).`,
+    autoref: 'avtoreferat', disser: 'dissertasiya', note: 'Mənbə: Rusiya Dövlət Kitabxanasının açıq kataloqu (search.rsl.ru), 1930–1991; yalnız biblioqrafik məlumat. Bakıdan kənarda ata adı yazılmayan azərbaycanlılar düşə bilər; Türkmən və Qırğız alimləri (onlarda da oğlu / qızı var) Azərbaycan adı keçmirsə çıxarılıb. Avtoreferat və onun dissertasiyası bir sətirdir. 1976-dan sonrakı kəskin eniş kataloqun əhatəsindən də, 1975-ci il dissertasiya şuraları islahatından da ola bilər; bu məlumat bunu ayırd etmir. ' },
+  ru: { jump: 'До 1991', place: 'Место издания', inAz: 'в Азербайджане', outAz: 'вне Азербайджана', h: 'До 1991 года: диссертации', what: (n, p, d) => `${n} диссертаций и авторефератов до 1991 года из каталога Российской государственной библиотеки (${p} авторов, ${d} докторских): изданные в Баку, Кировабаде, Сумгаите, а также в Москве, Ленинграде, Тбилиси и других городах, если в записи есть азербайджанское отчество (оглы / кызы) или упомянут Азербайджан. OpenAlex эти годы почти не видит. Ищите по имени (латиницей или кириллицей).`,
     field: 'Отрасль науки', all: 'Все', q: 'Имя или тема…', cand: 'кандидатская', doc: 'докторская', shown: (n, m) => `${n} результатов${m > n ? ` (показаны первые ${n} из ${m})` : ''}`, hint: 'Введите имя: например, Султанов, Алиева, Guliyev.',
-    autoref: 'автореферат', disser: 'диссертация', note: 'Источник: открытый каталог Российской государственной библиотеки (search.rsl.ru), место издания Баку, 1930–1991; только библиографические данные. Автореферат и его диссертация — одна строка. Резкий спад после 1975 года может быть связан и с полнотой каталога, и с реформой диссертационных советов 1975 года; по этим данным это не различить. Защищённых вне Баку (Москва, Ленинград…) здесь нет.' },
-  en: { jump: 'Before 1991', h: 'Before 1991: dissertations published in Baku', what: (n, p, d) => `${n} dissertations and avtoreferats (author's abstracts) in the Russian State Library's catalogue with Baku as place of publication, up to 1991 (${p} authors, ${d} doctoral). OpenAlex barely sees these years. Search by name (Latin or Cyrillic).`,
-    field: 'Branch of science', all: 'All', q: 'Name or topic…', cand: 'candidate', doc: 'doctoral', shown: (n, m) => `${n} results${m > n ? ` (first ${n} of ${m} shown)` : ''}`, hint: 'Type a name: e.g. Sultanov, Aliyeva, Гулиев.',
-    autoref: 'avtoreferat', disser: 'dissertation', note: 'Source: the Russian State Library’s open catalogue (search.rsl.ru), place of publication Baku, 1930–1991; bibliographic facts only. An avtoreferat and its dissertation are one line. The sharp drop after 1975 may come from the catalogue’s coverage or from the 1975 reform of dissertation councils; this data cannot tell which. Dissertations defended outside Baku (Moscow, Leningrad…) are not here.' },
+    autoref: 'автореферат', disser: 'диссертация', note: 'Источник: открытый каталог Российской государственной библиотеки (search.rsl.ru), 1930–1991; только библиографические данные. Вне Баку могут не попасть азербайджанцы, у которых в записи нет отчества с «оглы / кызы»; туркменские и киргизские учёные (у них тоже «оглы / кызы») исключены, если в записи нет Азербайджана. Автореферат и его диссертация — одна строка. Резкий спад после 1975 года может быть связан и с полнотой каталога, и с реформой диссертационных советов 1975 года; по этим данным это не различить. ' },
+  en: { jump: 'Before 1991', place: 'Published', inAz: 'in Azerbaijan', outAz: 'outside Azerbaijan', h: 'Before 1991: dissertations', what: (n, p, d) => `${n} dissertations and avtoreferats (author's abstracts) up to 1991 in the Russian State Library's catalogue (${p} authors, ${d} doctoral): those published in Baku, Ganja (Kirovabad) and Sumgait, and those published in Moscow, Leningrad, Tbilisi and elsewhere whose record has an Azerbaijani patronymic (oglu / qizi) or names Azerbaijan. OpenAlex barely sees these years. Search by name (Latin or Cyrillic).`,
+    field: 'Branch of science', all: 'All', q: 'Name or topic…', cand: 'candidate', doc: 'doctoral', shown: (n, m) => `${n} ${n === '1' ? 'result' : 'results'}${m > n ? ` (first ${n} of ${m} shown)` : ''}`, hint: 'Type a name: e.g. Sultanov, Aliyeva, Гулиев.',
+    autoref: 'avtoreferat', disser: 'dissertation', note: 'Source: the Russian State Library’s open catalogue (search.rsl.ru), 1930–1991; bibliographic facts only. Outside Azerbaijan, Azerbaijanis whose record has no «оглы / кызы» patronymic can be missed; Turkmen and Kyrgyz scholars (who also use it) are left out unless the record names Azerbaijan. An avtoreferat and its dissertation are one line. The sharp drop after 1975 may come from the catalogue’s coverage or from the 1975 reform of dissertation councils; this data cannot tell which. ' },
 };
 const BR = { 'технических': ['texnika', 'технические', 'engineering'], 'физико-математических': ['fizika-riyaziyyat', 'физико-математические', 'physics and mathematics'], 'филологических': ['filologiya', 'филологические', 'philology'],
   'биологических': ['biologiya', 'биологические', 'biology'], 'химических': ['kimya', 'химические', 'chemistry'], 'медицинских': ['tibb', 'медицинские', 'medicine'], 'геолого-минералогических': ['geologiya-mineralogiya', 'геолого-минералогические', 'geology and mineralogy'],
@@ -818,7 +819,9 @@ const LAT = { ə: 'a', ä: 'a', ü: 'u', ö: 'o', ı: 'i', ş: 'sh', ç: 'ch', �
 const skel = (s) => s.toLowerCase().replace(/kh/g, 'h').split('').map((ch) => CYR[ch] ?? LAT[ch] ?? ch).join('').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 // vowels differ most between Azerbaijani and Russian spellings (Gültəkin / Гюльтекин): match on consonants too
 const cons = (s) => s.replace(/[aeiouy]/g, '').replace(/(.)\1+/g, '$1');
-const SOV = { d: null, loading: null, branch: -1, q: '' };
+const SOV = { d: null, loading: null, branch: -1, place: '', q: '' };
+const AZ_PLACES = new Set(['Баку', 'Кировабад', 'Гянджа', 'Сумгаит', 'Нахичевань', 'Шуша', 'Шеки', 'Нуха', 'Ленкорань', 'Куба', 'Мингечаур', 'Степанакерт', 'Ханкенди', 'Агдам', 'Евлах']);
+const placeOk = (x) => { const pl = SOV.d.places[x[9]]?.[0] ?? ''; return !SOV.place || (SOV.place === 'az' ? AZ_PLACES.has(pl) : SOV.place === 'out' ? !AZ_PLACES.has(pl) : pl === SOV.place); };
 function loadSov() {
   SOV.loading ??= fetch('data/rsl.json').then((r) => r.json()).then((d) => { SOV.d = d; d.sk = d.items.map((x) => skel(x[0] + ' ' + x[1])); d.ck = d.sk.map((x) => x.split(' ').map(cons).join(' ')); drawSov(); });
   return SOV.loading;
@@ -828,10 +831,12 @@ function drawSov() {
   const d = SOV.d; if (!d) return;
   const people = new Set(d.items.map((x) => x[0])).size, docs = d.items.filter((x) => x[2] === 'd').length;
   $('sWhat').textContent = sv('what')(nf(d.items.length), nf(people), nf(docs));
+  $('sPlaceL').textContent = sv('place');
+  const sp = $('splace'); sp.innerHTML = `<option value="">${esc(sv('all'))}</option><option value="az">${esc(sv('inAz'))}</option><option value="out">${esc(sv('outAz'))}</option>` + d.places.filter(([p2, n]) => p2 && n >= 20).map(([p2, n]) => `<option value="${esc(p2)}">${esc(p2)} (${nf(n)})</option>`).join(''); sp.value = SOV.place;
   const sel = $('sbranch'); sel.innerHTML = `<option value="-1">${esc(sv('all'))}</option>` + d.branches.map(([b, n], i) => `<option value="${i}">${esc(brName(b))} (${nf(n)})</option>`).join(''); sel.value = SOV.branch;
   // yearly bars, candidate and doctoral stacked
   const yrs = d3.range(1930, 1992), cand = new Map(), doc = new Map();
-  for (const x of d.items) if (SOV.branch < 0 || x[3] === SOV.branch) (x[2] === 'd' ? doc : cand).set(x[6], ((x[2] === 'd' ? doc : cand).get(x[6]) ?? 0) + 1);
+  for (const x of d.items) if ((SOV.branch < 0 || x[3] === SOV.branch) && placeOk(x)) (x[2] === 'd' ? doc : cand).set(x[6], ((x[2] === 'd' ? doc : cand).get(x[6]) ?? 0) + 1);
   const svg = $('schart'), w = Math.max(280, svg.parentNode.clientWidth), h = window.innerWidth < 600 ? 180 : 220, m = { l: 40, r: 10, t: 8, b: 22 };
   svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
   const xs = d3.scaleBand(yrs, [m.l, w - m.r]).paddingInner(.15), y = d3.scaleLinear([0, d3.max(yrs, (yr) => (cand.get(yr) ?? 0) + (doc.get(yr) ?? 0)) || 1], [h - m.b, m.t]).nice();
@@ -852,13 +857,22 @@ function listSov() {
   const d = SOV.d, q = skel(SOV.q), out = $('slist');
   if (q.length < 3) { out.innerHTML = ''; $('scount').textContent = sv('hint'); return; }
   const words = q.split(' ').map((wd) => [wd, cons(wd)]), hit = [];
-  d.items.forEach((x, i) => { if ((SOV.branch < 0 || x[3] === SOV.branch) && words.every(([wd, cw]) => d.sk[i].includes(wd) || (cw.length >= 3 && d.ck[i].includes(cw)))) hit.push(x); });
+  // exact spellings first, then whole-word ones in the name, then consonant-only matches
+  const nameSk = (i) => d.sk[i].slice(0, skel(d.items[i][0]).length);
+  d.items.forEach((x, i) => {
+    if (!((SOV.branch < 0 || x[3] === SOV.branch) && placeOk(x))) return;
+    let sc = 0;
+    for (const [wd, cw] of words) { if (d.sk[i].includes(wd)) sc += 2 + (new RegExp(`(^| )${wd}`).test(nameSk(i)) ? 1 : 0); else if (cw.length >= 3 && d.ck[i].includes(cw)) sc += 1; else return; }
+    hit.push([sc, x]);
+  });
+  hit.sort((p1, p2) => p2[0] - p1[0] || p1[1][6] - p2[1][6]); hit.forEach((h2, k) => (hit[k] = h2[1]));
   const MAX = 150;
   $('scount').textContent = sv('shown')(nf(Math.min(MAX, hit.length)), hit.length);
   const rec = (id, k) => id ? `<a href="https://search.rsl.ru/ru/record/${id}" target="_blank" rel="noopener">${sv(k)}</a>` : '';
-  out.innerHTML = hit.slice(0, MAX).map((x) => `<li><div class="nm">${esc(x[0])} <span class="muted">${x[6]}</span></div><div class="ti">${esc(x[1])}</div><div class="mt">${x[2] === 'd' ? sv('doc') : sv('cand')} · ${esc(brName(d.branches[x[3]][0]))}${x[4] ? ' · ' + esc(x[4]) : ''}${d.insts[x[5]][0] ? ' · ' + esc(d.insts[x[5]][0]) : ''} · ${[rec(x[7], 'autoref'), rec(x[8], 'disser')].filter(Boolean).join(', ')}</div></li>`).join('');
+  out.innerHTML = hit.slice(0, MAX).map((x) => `<li><div class="nm">${esc(x[0])} <span class="muted">${esc(d.places[x[9]]?.[0] || '')} ${x[6]}</span></div><div class="ti">${esc(x[1])}</div><div class="mt">${x[2] === 'd' ? sv('doc') : sv('cand')} · ${esc(brName(d.branches[x[3]][0]))}${x[4] ? ' · ' + esc(x[4]) : ''}${d.insts[x[5]][0] ? ' · ' + esc(d.insts[x[5]][0]) : ''} · ${[rec(x[7], 'autoref'), rec(x[8], 'disser')].filter(Boolean).join(', ')}</div></li>`).join('');
 }
 $('sbranch').onchange = (e) => { SOV.branch = +e.target.value; drawSov(); };
+$('splace').onchange = (e) => { SOV.place = e.target.value; drawSov(); };
 { let tm; $('sq').oninput = (e) => { clearTimeout(tm); tm = setTimeout(() => { SOV.q = e.target.value; if (SOV.d) listSov(); else loadSov(); }, 150); }; }
 if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { loadSov(); io.disconnect(); } }, { rootMargin: '400px' }); io.observe($('sovet')); } else loadSov();
 
