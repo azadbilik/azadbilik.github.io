@@ -173,7 +173,6 @@
     </section>
 
     <section aria-labelledby="h-time" id="time" hidden>
-      <p class="kicker" data-i18n="timeK">Əsrlər boyu</p>
       <h2 id="h-time" data-i18n="timeH">Ərəb-fars sözləri əsrlər boyu</h2>
       <p class="lede" id="time-lede" style="margin-top:.5rem;max-width:42rem;font:400 1rem/1.55 var(--serif)"></p>
       <div class="bar" style="margin-top:.9rem">
@@ -190,7 +189,6 @@
     </section>
 
     <section aria-labelledby="h-game">
-      <p class="kicker" data-i18n="gameK">Oyun</p>
       <h2 id="h-game" data-i18n="gameH">Kimin söz ehtiyatı böyükdür?</h2>
       <div class="game" style="margin-top:.75rem">
         <p class="muted" data-i18n="gameQ" data-fn>İki şair. Hansının ilk 10 000 sözündə daha çox fərqli söz var?</p>
@@ -245,7 +243,7 @@ const T = {
     eraNote: { classical: '1760-dan əvvəl doğulanlar', c19: '1760–1869 doğulanlar', c20: '1870–1945 doğulanlar', modern: '1946-dan sonra doğulanlar', folk: 'xalq yaradıcılığı', unknown: '' },
     distinct: 'fərqli söz', rankOf: (k, n) => `${k} / ${n}`, place: 'yeri', loan: 'ərəb-fars sözləri', once: 'bir dəfə işlənən', own: 'Ancaq onda (başqa şairlərin nümunəsində yoxdur):',
     scanned: (p) => `nümunənin ${p}-i kitab skanından tanınıb və yoxlanılıb`, read: 'Kitabxanada oxu ↗', close: 'Bağla',
-    gameK: 'Oyun', gameH: 'Kimin söz ehtiyatı böyükdür?', gameQ: (tr) => `İki şair, ${tr}. Hansının ilk 10 000 sözündə daha çox fərqli söz var?`,
+    gameH: 'Kimin söz ehtiyatı böyükdür?', gameQ: (tr) => `İki şair, ${tr}. Hansının ilk 10 000 sözündə daha çox fərqli söz var?`,
     pickLabel: (n) => `${n} seç`, right: 'Düzdür!', wrong: 'Yox.', more: (a, na, b, nb, d) => `${a}: ${na} fərqli söz, ${b}: ${nb} (fərq ${d}).`,
     streak: 'Ardıcıl düz cavab', best: 'Ən yaxşı', next: 'Növbəti cüt', words: 'söz',
     rankH: 'Sıralama', unrankedH: (n, c) => `${c} sözə çatmayan ${n} şair (sıralanmır)`,
@@ -270,7 +268,7 @@ const T = {
     eraNote: { classical: 'родились до 1760', c19: 'родились в 1760–1869', c20: 'родились в 1870–1945', modern: 'родились после 1945', folk: 'народное творчество', unknown: '' },
     distinct: 'разных слов', rankOf: (k, n) => `${k} из ${n}`, place: 'место', loan: 'арабские и персидские', once: 'встречаются один раз', own: 'Только у него (нет в выборках других поэтов):',
     scanned: (p) => `${p} выборки распознано со сканов книг и вычитано`, read: 'Читать в библиотеке ↗', close: 'Закрыть',
-    gameK: 'Игра', gameH: 'У кого словарь больше?', gameQ: (tr) => `Два поэта, ${tr}. У кого в первых 10 000 слов больше разных?`,
+    gameH: 'У кого словарь больше?', gameQ: (tr) => `Два поэта, ${tr}. У кого в первых 10 000 слов больше разных?`,
     pickLabel: (n) => `Выбрать: ${n}`, right: 'Верно!', wrong: 'Нет.', more: (a, na, b, nb, d) => `${a}: ${na}, ${b}: ${nb} (разница ${d}).`,
     streak: 'Верных подряд', best: 'Лучший результат', next: 'Следующая пара', words: 'слов',
     rankH: 'Рейтинг', unrankedH: (n, c) => `${n} поэтов, у которых меньше ${c} слов (без места)`,
@@ -295,7 +293,7 @@ const T = {
     eraNote: { classical: 'born before 1760', c19: 'born 1760–1869', c20: 'born 1870–1945', modern: 'born after 1945', folk: 'folk poetry', unknown: '' },
     distinct: 'different words', rankOf: (k, n) => `${k} of ${n}`, place: 'rank', loan: 'Arabic & Persian', once: 'used only once', own: 'Only theirs (in no other poet’s sample):',
     scanned: (p) => `${p} of the sample read from book scans and proofread`, read: 'Read in the library ↗', close: 'Close',
-    gameK: 'Game', gameH: 'Who has the bigger vocabulary?', gameQ: (tr) => `Two poets, ${tr}. Whose first 10,000 words hold more different words?`,
+    gameH: 'Who has the bigger vocabulary?', gameQ: (tr) => `Two poets, ${tr}. Whose first 10,000 words hold more different words?`,
     pickLabel: (n) => `Pick ${n}`, right: 'Right!', wrong: 'No.', more: (a, na, b, nb, d) => `${a}: ${na} different words; ${b}: ${nb} (${d} more).`,
     streak: 'Streak', best: 'Best', next: 'Next pair', words: 'words',
     rankH: 'Ranking', unrankedH: (n, c) => `${n} poets with fewer than ${c} words (not ranked)`,
@@ -313,7 +311,7 @@ const T = {
 };
 const TT = {
   az: {
-  timeK: 'Əsrlər boyu', timeH: 'Ərəb-fars sözləri əsrlər boyu', bCent: 'Əsr', bHalf: 'Yarım əsr',
+  timeH: 'Ərəb-fars sözləri əsrlər boyu', bCent: 'Əsr', bHalf: 'Yarım əsr',
     timeHint: 'Nöqtə bir şairdir; qara xətt həmin dövrün şairlərinin sözlərinin birgə payıdır.',
     timeLede: (n, k) => `Eyni ölçü, indi zamana görə: ən azı ${n} şeir sözü olan ${k} şairin hər birinin nümunəsində lüğətdəki ərəb-fars sözlərinin payı, doğum ilinə görə düzülüb. Şeirlər tarixlənmir, ona görə şairin doğum ili yazdığı zamanı təxminən (bir nəsil qədər xətayla) göstərir. Azərbaycanca şeiri olan ən qədim şair XIV əsrdəndir; XIII əsr bu bazada yoxdur.`,
     tAxis: 'doğum ili →', tY: 'ərəb-fars sözlərinin payı (təxmini) →', tCent: (c) => `${c}-ci əsr`, tCentR: (c) => `${c}`,
@@ -323,7 +321,7 @@ const TT = {
     tNote: 'Nöqtələr: doğum ili bəllidirsə tam, yalnız əsri bəllidirsə solğun və kəsik xəttlə (əsrin ortasında). Qara xətt: nöqtələri yox, bütün sözləri birlikdə sayır. Üç şairdən az olan dövrün işarəsi kəsikdir. Lüğət klassik ədəbiyyat üçündür: köhnə yazılışlı mətnlərdə (Qazi Bürhanəddin, Kişvəri) pay aşağı çıxır. Siyahılar ən azı 5 000 sözü olan şairlərdəndir.',
   },
   ru: {
-  timeK: 'Сквозь века', timeH: 'Арабские и персидские слова сквозь века', bCent: 'Век', bHalf: 'Полвека',
+  timeH: 'Арабские и персидские слова сквозь века', bCent: 'Век', bHalf: 'Полвека',
     timeHint: 'Точка — поэт; чёрная линия — общая доля слов всех поэтов периода.',
     timeLede: (n, k) => `Та же мера, но по времени: доля арабских и персидских слов из словаря в выборке каждого из ${k} поэтов, у которых не меньше ${n} слов стихов, по году рождения. Стихи не датированы, поэтому год рождения лишь приблизительно (с ошибкой на поколение) указывает время, когда писал поэт. Самый ранний поэт со стихами на азербайджанском родился в XIV веке; XIII века в этой базе нет.`,
     tAxis: 'год рождения →', tY: 'доля арабских и персидских слов (примерно) →', tCent: (c) => `${c} в.`, tCentR: (c) => `${c}`,
@@ -333,7 +331,7 @@ const TT = {
     tNote: 'Точки: яркие, если известен год рождения; бледные с пунктиром, если известен только век (они стоят в середине века). Чёрная линия считает все слова вместе, а не точки. Отметка периода, где меньше трёх поэтов, пунктирная. Словарь составлен для классики: у текстов со старыми написаниями (Гази Бурханеддин, Кишвари) доля занижена. В списках — поэты не менее чем с 5 000 слов.',
   },
   en: {
-  timeK: 'Over the centuries', timeH: 'Arabic and Persian words over the centuries', bCent: 'Century', bHalf: 'Half-century',
+  timeH: 'Arabic and Persian words over the centuries', bCent: 'Century', bHalf: 'Half-century',
     timeHint: 'A dot is a poet; the black line is the pooled share of all the period’s poets’ words.',
     timeLede: (n, k) => `The same measure, now against time: the share of dictionary words of Arabic and Persian origin in the sample of each of ${k} poets with at least ${n} words of verse, placed by year of birth. Verse is not dated, so the birth year only roughly stands for when the poet wrote (off by about a generation). The earliest poet with Azerbaijani verse here was born in the 14th century; there is no 13th century in this database.`,
     tAxis: 'year of birth →', tY: 'share of Arabic and Persian words (approx.) →', tCent: (c) => `${c}th c.`, tCentR: (c) => `${c}`,
