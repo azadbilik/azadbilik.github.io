@@ -4,9 +4,11 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-const raw = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'raw');
+// `node scripts/fetch.mjs titles` runs the same query for titles and fresh citation counts only, into data/raw-titles/.
+const TITLES = process.argv[2] === 'titles';
+const raw = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', TITLES ? 'raw-titles' : 'raw');
 mkdirSync(raw, { recursive: true });
-const SELECT = 'id,publication_year,type,authorships,primary_topic,primary_location,cited_by_count';
+const SELECT = TITLES ? 'id,title,cited_by_count' : 'id,publication_year,type,authorships,primary_topic,primary_location,cited_by_count';
 const F = 'institutions.country_code:AZ';
 // OpenAlex pages without a key only to 10,000 results, so the query is cut into slices under that.
 const slices = [];
@@ -23,6 +25,7 @@ async function get(url) {
     try {
       const res = await fetch(url);
       if (res.ok) return [await res.json(), res];
+      if (res.status === 429 && res.headers.get('x-ratelimit-remaining') === '0') { console.log('daily budget spent; run again after', Math.round(+res.headers.get('x-ratelimit-reset') / 3600), 'h'); process.exit(2); }
       if (!(res.status === 429 || res.status >= 500)) throw new Error('HTTP ' + res.status + ' ' + (await res.text()).slice(0, 300));
     } catch (e) { if (String(e.message).startsWith('HTTP')) throw e; } // network or truncated-body errors: retry
     if (++tries >= 8) throw new Error('giving up on ' + url);

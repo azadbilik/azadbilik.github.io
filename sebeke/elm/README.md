@@ -7,8 +7,11 @@
 | `index.html` | The page (az, ru, en) |
 | `data/elm.json` | Countries, institutions, edges, fields and venues by year (read by the page) |
 | `data/authors.json`, `data/authors-*.bin` | Researcher network: names, and binary node/link arrays; `authors-pos.bin` its positions (Int16 x, y per author) |
+| `data/cites/<n>.json` | Citations per researcher, in shards of 256 (loaded when a card opens): total, most cited works, and for the 300 most cited who cites them (countries, institutions, authors, self, Azerbaijan) |
 | `data/institution-years.csv` | Works per Azerbaijani institution per year, with and without a foreign co-author (for the hub's data) |
 | `scripts/fetch.mjs` | Downloads the works from the OpenAlex API into `data/raw/` (git-ignored, ~55 MB gzipped) |
+| `scripts/fetch.mjs titles` | Same query, titles and fresh citation counts only, into `data/raw-titles/` (git-ignored) |
+| `scripts/fetch-cites.mjs` | For the 300 most cited researchers, OpenAlex's works citing them grouped by country, institution and author, into `data/raw-cites/` (git-ignored) |
 | `scripts/build.mjs` | Reads `data/raw/`, writes everything else in `data/` |
 | `scripts/layout.mjs` | Lays out both networks (ForceAtlas2, run by `build.mjs`): `authors-pos.bin`, `ipos` in `elm.json` |
 | `og.png` | Share card |
@@ -16,7 +19,9 @@
 ## Rebuilding
 
 ```bash
-node scripts/fetch.mjs   # ~380 requests, resumes if stopped
+node scripts/fetch.mjs          # ~380 requests, resumes if stopped
+node scripts/fetch.mjs titles   # ~380 more: titles and citation counts
+node scripts/fetch-cites.mjs    # ~1,000: who cites the 300 most cited (stops when the daily budget is spent; rerun next day)
 node scripts/build.mjs   # ~30 s, then ~2 min of layout; prints the headline numbers
 ```
 
@@ -42,7 +47,8 @@ Both networks are drawn by [shared/graph.js](../../shared/graph.js) (sigma.js 3 
 4. **Institutions.** Nodes are OpenAlex institution records. Azerbaijani: all with at least 25 works (115 of 155). Foreign: the 160 with the most joint works with those. Edges: works with fewer than 100 authors in which both appear; at least 2 joint works over the whole period, the 4,000 heaviest (3,225 pass). Node size and edge weight follow the slider, which hides and shows nodes but never moves them; the layout is ForceAtlas2 from the whole-period weights (log of joint works), computed at build time. Colour is the institution's most frequent field (or its domain). Foreign nodes have no field: they are rings.
 5. **Researchers.** OpenAlex author records with an Azerbaijani affiliation on at least 2 works of at most 25 authors and at least one link to another such author: 12,302 authors, 41,059 links (a link is a shared work; its weight is the number of shared works). Foreign co-authors are not in the network. The layout is ForceAtlas2 at build time (1,500 iterations, Barnes-Hut, strong gravity, weight = log of shared works), so the page opens on the settled picture; the slider and the field filter only hide and show. A researcher is “active” in the chosen years if their first work is not after the end and their last not before the start. Colour is the author's most frequent field.
 6. **Fields.** The primary topic's field (26) and domain (4). The share of works with a foreign co-author is per field and year range.
-7. **Venues.** `primary_location.source`: OpenAlex flags `is_core` (CWTS Core), `is_in_doaj`, and `listed_in` (a list of open lists: MEDLINE, ERIH PLUS, national white lists, ...). “On none of the lists” = none of the three. This is not a predatory-journal list; no openly licensed list of that kind is used.
+7. **Citations.** A researcher's citations are OpenAlex's `cited_by_count` of the works counted for them in the network (Azerbaijani affiliation, at most 25 authors), from the titles fetch. The card lists the total, the number of cited works and the 8 most cited. For the 300 most cited researchers, `fetch-cites.mjs` asks OpenAlex for the works that cite them (`cites:` filter, 100 cited works per request) grouped by `authorships.countries`, `authorships.institutions.id` and `authorships.author.id`: the card shows the citing works, how many have an Azerbaijani institution, how many the researcher co-wrote (self-citation), and the top countries, institutions and authors. A citing work counts once per country or institution among its authors; for researchers with more than 100 cited works the per-request counts are summed, so a work citing several of them can count twice (the card says so). No ranking of researchers is shown.
+8. **Venues.** `primary_location.source`: OpenAlex flags `is_core` (CWTS Core), `is_in_doaj`, and `listed_in` (a list of open lists: MEDLINE, ERIH PLUS, national white lists, ...). “On none of the lists” = none of the three. This is not a predatory-journal list; no openly licensed list of that kind is used.
 
 ## Limits (also on the page)
 

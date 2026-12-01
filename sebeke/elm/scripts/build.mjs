@@ -1,6 +1,6 @@
 // Builds data/elm.json, data/authors.json + data/authors-*.bin and data/institution-years.csv
 // from the raw OpenAlex pages in data/raw/ (run scripts/fetch.mjs first). Pass --stats to print findings only.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -105,8 +105,8 @@ for (const w of works.values()) {
     const ids = [];
     for (const a of azAuthors) {
       const id = a.author?.id; if (!id) continue;
-      let r = authors.get(id); if (!r) authors.set(id, r = { name: a.author.display_name, w: 0, first: 9999, last: 0, inst: new Map(), field: new Map(), orcid: a.author.orcid ? 1 : 0 });
-      r.w++; r.first = Math.min(r.first, w.publication_year); r.last = Math.max(r.last, w.publication_year);
+      let r = authors.get(id); if (!r) authors.set(id, r = { name: a.author.display_name, w: 0, first: 9999, last: 0, inst: new Map(), field: new Map(), orcid: a.author.orcid ? 1 : 0, works: [] });
+      r.w++; r.works.push(w); r.first = Math.min(r.first, w.publication_year); r.last = Math.max(r.last, w.publication_year);
       for (const i of a.institutions ?? []) if (i.country_code === 'AZ') r.inst.set(i.id, (r.inst.get(i.id) ?? 0) + 1);
       if (fi >= 0) r.field.set(fi, (r.field.get(fi) ?? 0) + 1);
       ids.push(id);
@@ -185,6 +185,42 @@ writeFileSync(join(out, 'authors-links.bin'), Buffer.from(new Uint32Array(L).buf
 writeFileSync(join(out, 'authors-linkmeta.bin'), Buffer.from(Uint8Array.from(LW.flatMap((w, i) => [w, LY[i]]))));
 const nodeBuf = Buffer.concat([aW, aInst, aFirst, aLast, aField].map(a => Buffer.from(a.buffer, a.byteOffset, a.byteLength)));
 writeFileSync(join(out, 'authors-nodes.bin'), nodeBuf);
+
+// ---- citations: per researcher, the citations of their works counted above (at most AUTHOR_CAP authors), their most
+// cited works (titles from data/raw-titles/, scripts/fetch.mjs titles) and, for the most cited (scripts/fetch-cites.mjs),
+// who cites them. Written in shards of 256 researchers (data/cites/<n>.json), loaded when a card opens.
+const titles = new Map(), rawT = join(root, 'data', 'raw-titles'), rawC = join(root, 'data', 'raw-cites');
+if (existsSync(rawT)) for (const f of readdirSync(rawT).filter(f => f.endsWith('.json.gz'))) for (const w of JSON.parse(gunzipSync(readFileSync(join(rawT, f))))) titles.set(w.id, w);
+const tail = (k) => k.slice(k.lastIndexOf('/') + 1);
+const merge = (chunks, k) => { const m = new Map(); for (const c of chunks) for (const [id, name, n] of c[k]) { const x = m.get(tail(id)); if (x) x[1] += n; else m.set(tail(id), [name, n]); } return m; };
+const SHARD = 256, citeDir = join(out, 'cites');
+rmSync(citeDir, { recursive: true, force: true }); mkdirSync(citeDir);
+let byWhom = 0, withTitles = 0, totalCites = 0;
+for (let s0 = 0; s0 < N; s0 += SHARD) {
+  const shard = aList.slice(s0, s0 + SHARD).map(([id, r]) => {
+    const ws = r.works.map(w => ({ w, c: titles.get(w.id)?.cited_by_count ?? w.cited_by_count ?? 0 })).sort((a, b) => b.c - a.c);
+    const c = ws.reduce((x, y) => x + y.c, 0), e = { c, n: ws.filter(x => x.c > 0).length };
+    totalCites += c;
+    e.top = ws.filter(x => x.c > 0).slice(0, 8).map(({ w, c: n }) => { const t = titles.get(w.id)?.title; if (t) withTitles++; return [t ?? '', w.publication_year, n, tail(w.id)]; });
+    const fc = join(rawC, tail(id) + '.json');
+    if (existsSync(fc)) {
+      const { chunks } = JSON.parse(readFileSync(fc, 'utf8')), me = tail(id);
+      const au = merge(chunks, 'authors'), co = merge(chunks, 'countries'), ins = merge(chunks, 'insts');
+      const top = (m, k) => [...m.entries()].filter(([x]) => x !== 'unknown' && x !== 'null').sort((a, b) => b[1][1] - a[1][1]).slice(0, k);
+      e.by = {
+        n: chunks.reduce((x, y) => x + y.count, 0), self: au.get(me)?.[1] ?? 0, az: co.get('AZ')?.[1] ?? 0, multi: chunks.length > 1 ? 1 : 0,
+        countries: top(co, 8).map(([cc, [, n]]) => [cc, n]),
+        insts: top(ins, 6).map(([, [name, n]]) => [name, n]),
+        authors: top(new Map([...au].filter(([x]) => x !== me)), 8).map(([aid, [name, n]]) => [name, n, aIdx.get('https://openalex.org/' + aid) ?? -1]),
+      };
+      byWhom++;
+    }
+    return e;
+  });
+  writeFileSync(join(citeDir, `${s0 / SHARD}.json`), JSON.stringify(shard));
+}
+console.log('citations', totalCites, 'top-work titles', withTitles, 'researchers with citing breakdown', byWhom);
+
 writeFileSync(join(out, 'authors.json'), JSON.stringify({ n: N, links: L.length / 2, minWorks: MINW, cap: AUTHOR_CAP, yearBase: 1950, names: aList.map(([, r]) => r.name), orcid: aList.map(([, r]) => r.orcid).join('') }));
 
 // ---- elm.json
@@ -195,7 +231,7 @@ const json = {
   domains, totals: { all: [...tot.all], intl: [...tot.intl], big: [...tot.big], small: [...tot.small], smallIntl: [...tot.smallIntl], single: [...tot.single] },
   countries: countryOut, countriesRest: allC.slice(45).length,
   institutions: instOut, edges: edgeOut, azCount: nodeList.filter(r => r.cc === 'AZ').length,
-  fields: fieldOut, venues, authorsMeta: { n: N, links: L.length / 2 },
+  fields: fieldOut, venues, authorsMeta: { n: N, links: L.length / 2, shard: SHARD, byWhom, citesAt: titles.size ? gen : null },
 };
 writeFileSync(join(out, 'elm.json'), JSON.stringify(json));
 // CSV

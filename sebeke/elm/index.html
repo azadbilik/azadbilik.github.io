@@ -127,6 +127,7 @@
   .gcard p { margin-top: .35rem; color: var(--muted); } .gcard ul { list-style: none; padding: 0; margin: .4rem 0 0; } .gcard li { display: flex; justify-content: space-between; gap: .8rem; padding: .15rem 0; } .gcard li span:last-child { font-variant-numeric: tabular-nums; color: var(--muted); }
   .gcard svg { width: 100%; height: 3rem; display: block; margin-top: .5rem; }
   .gcard a { color: var(--ink); }
+  .gcard ul.works li { align-items: baseline; } .gcard ul.works a { text-decoration: none; } .gcard ul.works a:hover { text-decoration: underline; }
   .gcard .lk { text-align: left; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .2em; } .gcard .lk:hover { text-decoration-color: var(--ink); }
   .stage + .gcard, .gstage + .gcard { display: none; }
   .stage .hint { position: absolute; left: .8rem; bottom: .6rem; font-size: .75rem; color: var(--muted); pointer-events: none; text-shadow: 0 0 4px var(--frame), 0 0 4px var(--frame); }
@@ -296,7 +297,7 @@ az: { doc: 'Elm şəbəkəsi · Azad Bilik', title: 'Elm şəbəkəsi', sub: 'Az
   pplH: 'Tədqiqatçı şəbəkəsi', pwhat: (d) => `${d.n} tədqiqatçı (Azərbaycan təşkilatı göstərilən ən azı ${d.min} işi və şəbəkədə ən azı bir həmmüəllifi olanlar), ${d.links} həmmüəlliflik əlaqəsi. Əlaqə: ≤ ${d.cap} müəllifli ortaq işlər. Yalnız Azərbaycan təşkilatları ilə əlaqələndirilmiş müəlliflər göstərilir; xarici həmmüəlliflər yoxdur. Adlar OpenAlex-dən götürülüb və eyni adlı insanlar qarışa bilər.`,
   smallL: 'Kiçik qrupları göstər', smallN: (n) => `Kiçik qruplar · ${n}`,
   search: 'Axtar', searchPh: 'Ada görə axtar…', field: 'Sahə', anyField: 'Bütün sahələr', pHint: 'Böyüt, sürüşdür, nöqtəyə vur.', active: 'seçilmiş illərdə aktiv', noGl: 'Bu şəbəkə WebGL2 tələb edir; brauzeriniz onu dəstəkləmir.', loading: 'Yüklənir…',
-  pcard: { works: 'iş', years: 'illər', inst: 'Əsas təşkilat', field: 'Əsas sahə', coauth: 'Həmmüəllif (şəbəkədə)' },
+  pcard: { works: 'iş', years: 'illər', inst: 'Əsas təşkilat', field: 'Əsas sahə', coauth: 'Həmmüəllif (şəbəkədə)', cites: (c, n) => `İstinad: ${c} (${n} işə)`, top: 'Ən çox istinad olunan işləri', by: (n) => `Kim istinad edir: ${n} iş`, self: (n) => `${n} — özü`, az: (n) => `${n} — Azərbaycandan`, byC: 'Ölkələr', byI: 'Təşkilatlar', byA: 'Müəlliflər', noBy: 'Kimin istinad etdiyi yalnız ən çox istinad olunan 300 tədqiqatçı üçün göstərilir.', multi: 'Bir neçə işinə istinad edən iş bir neçə dəfə sayıla bilər.', untitled: '(adsız)' },
   pNote: 'Şəbəkənin düzülüşü avtomatikdir: yaxın nöqtələr tez-tez birgə yazanlardır. Rəng əsas sahəni göstərir.',
   fH: 'Sahələr', fWhat: 'OpenAlex hər işə bir əsas mövzu verir; mövzular 26 sahəyə və 4 istiqamətə bölünür. Burada: sahədə neçə iş var və onların neçə faizində ən azı bir xarici ölkənin təşkilatı göstərilib. Aşağı pay bu sahədə işlərin əsasən yalnız Azərbaycan təşkilatları ilə yazıldığı deməkdir; bu keyfiyyət ölçüsü deyil.',
   fx: 'iş sayı (log)', fy: 'xarici həmmüəllifi olan işlərin payı', th: ['Sahə', 'İş', 'Xarici ilə', 'Pay', 'Ən çox tərəfdaş'], fSub: 'Alt sahələr', fPartners: 'Tərəfdaşlar',
@@ -312,6 +313,7 @@ az: { doc: 'Elm şəbəkəsi · Azad Bilik', title: 'Elm şəbəkəsi', sub: 'Az
     `1991-dən əvvəlki işlər indiki Azərbaycan təşkilatlarından sayılır; o dövrdə xarici tərəfdaş ölkə kodu SSRİ-nin hissəsi kimi OpenAlex-də Rusiya və ya digər indiki ölkələr kimi görünə bilər.`,
     `Ölkələr yalnız təşkilatın ölkəsidir: müəllifin vətəndaşlığı və ya doğulduğu yer yox. Əməkdaşlıq bir müəllifin iki təşkilatda göstərilməsindən də yarana bilər.`,
     `Hər nəşr yeri siyahısı fərqli meyarla qurulub və dəyişir. Açıq lisenziyalı “yırtıcı jurnal” siyahısı istifadə edilmir.`,
+    `İstinad sayları OpenAlex-dəndir və yalnız OpenAlex-in tanıdığı işləri sayır; Google Scholar-dan az, Scopus-dan fərqli ola bilər. Sahələr arasında istinad adəti çox fərqlidir. Burada sıralama yoxdur: say yalnız tədqiqatçının kartında, 25-dək müəllifli işləri üzrə göstərilir.`,
   ],
   foot: (g, n) => `Məlumat: <a href="https://openalex.org">OpenAlex</a> (CC0), ${g} tarixində alınıb, ${n} iş. Təşkilat-il cədvəli: <a href="data/institution-years.csv">institution-years.csv</a>. Mənbələr, üsul və yenidən qurma: <a href="https://github.com/azadbilik/azadbilik.github.io/tree/main/sebeke/elm">README</a>. Azad Bilik: açıq, CC0.` },
 ru: { doc: 'Сеть науки · Azad Bilik', title: 'Сеть науки', sub: 'С кем пишет азербайджанская наука?', years: 'Годы', tAll: 'Все работы', tSmall: '≤ 20 авторов',
@@ -330,7 +332,7 @@ ru: { doc: 'Сеть науки · Azad Bilik', title: 'Сеть науки', su
   pplH: 'Сеть исследователей', pwhat: (d) => `${d.n} исследователей (не менее ${d.min} работ с организацией Азербайджана и хотя бы один соавтор в сети), ${d.links} связей соавторства. Связь: общая работа с ≤ ${d.cap} авторами. Показаны только авторы, связанные с организациями Азербайджана; зарубежных соавторов нет. Имена взяты из OpenAlex; однофамильцы могут быть смешаны.`,
   smallL: 'Показать малые группы', smallN: (n) => `Малые группы · ${n}`,
   search: 'Поиск', searchPh: 'Поиск по имени…', field: 'Область', anyField: 'Все области', pHint: 'Приближайте, перетаскивайте, нажимайте на точку.', active: 'активен в выбранные годы', noGl: 'Для этой сети нужен WebGL2; ваш браузер его не поддерживает.', loading: 'Загрузка…',
-  pcard: { works: 'работ', years: 'годы', inst: 'Основная организация', field: 'Основная область', coauth: 'Соавторы (в сети)' },
+  pcard: { works: 'работ', years: 'годы', inst: 'Основная организация', field: 'Основная область', coauth: 'Соавторы (в сети)', cites: (c, n) => `Цитирований: ${c} (на ${n} работ)`, top: 'Самые цитируемые работы', by: (n) => `Кто цитирует: ${n} работ`, self: (n) => `${n} — сам автор`, az: (n) => `${n} — из Азербайджана`, byC: 'Страны', byI: 'Организации', byA: 'Авторы', noBy: 'Кто цитирует, показано только для 300 самых цитируемых исследователей.', multi: 'Работа, цитирующая несколько его работ, может быть учтена несколько раз.', untitled: '(без названия)' },
   pNote: 'Расположение вычисляется автоматически: близкие точки часто пишут вместе. Цвет показывает основную область.',
   fH: 'Области', fWhat: 'OpenAlex присваивает каждой работе одну основную тему; темы сгруппированы в 26 областей и 4 направления. Здесь: сколько работ в области и в скольких из них указана организация хотя бы одной зарубежной страны. Низкая доля означает, что работы области в основном написаны только с организациями Азербайджана; это не оценка качества.',
   fx: 'число работ (лог.)', fy: 'доля работ с зарубежным соавтором', th: ['Область', 'Работ', 'С зарубежными', 'Доля', 'Главные партнёры'], fSub: 'Подобласти', fPartners: 'Партнёры',
@@ -346,6 +348,7 @@ ru: { doc: 'Сеть науки · Azad Bilik', title: 'Сеть науки', su
     `Работы до 1991 года отнесены к нынешним организациям Азербайджана; зарубежные партнёры того времени в OpenAlex могут значиться как Россия или другие нынешние страны.`,
     `Страна: только страна организации, не гражданство и не место рождения. Сотрудничество может возникнуть и из того, что один автор указал две организации.`,
     `Каждый список изданий составлен по своим критериям и меняется. Открытый «список хищнических журналов» не используется.`,
+    `Число цитирований — из OpenAlex и учитывает только работы, известные OpenAlex; оно может быть меньше, чем в Google Scholar, и отличаться от Scopus. Обычаи цитирования сильно различаются между областями. Рейтинга здесь нет: число показано только в карточке исследователя, по работам до 25 авторов.`,
   ],
   foot: (g, n) => `Данные: <a href="https://openalex.org">OpenAlex</a> (CC0), получены ${g}, ${n} работ. Таблица «организация-год»: <a href="data/institution-years.csv">institution-years.csv</a>. Источники, метод, пересборка: <a href="https://github.com/azadbilik/azadbilik.github.io/tree/main/sebeke/elm">README</a>. Azad Bilik: открыто, CC0.` },
 en: { doc: 'Science network · Azad Bilik', title: 'Science network', sub: 'Who does Azerbaijani research co-author with?', years: 'Years', tAll: 'All works', tSmall: '≤ 20 authors',
@@ -364,7 +367,7 @@ en: { doc: 'Science network · Azad Bilik', title: 'Science network', sub: 'Who 
   pplH: 'Researcher network', pwhat: (d) => `${d.n} researchers (at least ${d.min} works with an Azerbaijani institution and at least one co-author in the network), ${d.links} co-authorship links. A link: a shared work with ≤ ${d.cap} authors. Only authors linked to Azerbaijani institutions are shown; foreign co-authors are not. Names come from OpenAlex; people with the same name may be merged.`,
   smallL: 'Show small groups', smallN: (n) => `Small groups · ${n}`,
   search: 'Search', searchPh: 'Search by name…', field: 'Field', anyField: 'All fields', pHint: 'Zoom, drag, click a point.', active: 'active in the chosen years', noGl: 'This network needs WebGL2, which your browser does not support.', loading: 'Loading…',
-  pcard: { works: 'works', years: 'years', inst: 'Main institution', field: 'Main field', coauth: 'Co-authors (in network)' },
+  pcard: { works: 'works', years: 'years', inst: 'Main institution', field: 'Main field', coauth: 'Co-authors (in network)', cites: (c, n) => `Cited ${c} times (${n} works)`, top: 'Most cited works', by: (n) => `Who cites: ${n} works`, self: (n) => `${n} by the researcher themself`, az: (n) => `${n} from Azerbaijan`, byC: 'Countries', byI: 'Institutions', byA: 'Authors', noBy: 'Who cites is shown for the 300 most cited researchers only.', multi: 'A work citing several of their works can be counted more than once.', untitled: '(untitled)' },
   pNote: 'The layout is automatic: points that sit close are people who often write together. Colour is the main field.',
   fH: 'Fields', fWhat: 'OpenAlex gives each work one primary topic; topics group into 26 fields and 4 domains. Here: how many works a field has and in how many of them an institution of at least one foreign country is listed. A low share means the field’s works are mostly written with Azerbaijani institutions only; it is not a quality measure.',
   fx: 'works (log)', fy: 'share of works with a foreign co-author', th: ['Field', 'Works', 'With foreign', 'Share', 'Main partners'], fSub: 'Subfields', fPartners: 'Partners',
@@ -380,6 +383,7 @@ en: { doc: 'Science network · Azad Bilik', title: 'Science network', sub: 'Who 
     `Works before 1991 are attributed to today's Azerbaijani institutions; foreign partners of that time may show in OpenAlex as Russia or other present-day countries.`,
     `Country means the institution's country only, not citizenship or birthplace. A tie can also arise from one author listing two institutions.`,
     `Each venue list has its own criteria and changes over time. No openly licensed “predatory journal” list is used.`,
+    `Citation counts come from OpenAlex and count only works OpenAlex knows; they can be lower than Google Scholar's and differ from Scopus's. Citation habits differ widely between fields. There is no ranking here: the count is shown only on a researcher's card, for their works with at most 25 authors.`,
   ],
   foot: (g, n) => `Data: <a href="https://openalex.org">OpenAlex</a> (CC0), retrieved ${g}, ${n} works. Institution-by-year table: <a href="data/institution-years.csv">institution-years.csv</a>. Sources, method and rebuild: <a href="https://github.com/azadbilik/azadbilik.github.io/tree/main/sebeke/elm">README</a>. Azad Bilik: open, CC0.` },
 };
@@ -637,6 +641,31 @@ function cardPerson(i) {
   co.sort((a, b) => b[1] - a[1] || P.w[b[0]] - P.w[a[0]]);
   el.innerHTML = `<h4>${esc(A.names[i])}</h4><p>${esc(inst)}</p><p>${c.field}: ${esc(fi)}<br>${nf(P.w[i])} ${c.works} · ${c.years}: ${P.first[i] + 1950}–${P.last[i] + 1950}</p><p style="margin-top:.6rem">${c.coauth}: ${co.length}</p><ul>${co.slice(0, 10).map(([j, w]) => `<li><span><button type="button" class="lk" data-j="${j}">${esc(A.names[j])}</button></span><span>${w}</span></li>`).join('')}</ul>`;
   el.querySelectorAll('[data-j]').forEach((b) => (b.onclick = () => P.g.focus(+b.dataset.j)));
+  const box = document.createElement('div'); el.append(box);
+  citesOf(i).then((e) => { if (e && box.isConnected) { box.innerHTML = citesHtml(e); box.querySelectorAll('[data-j]').forEach((b) => (b.onclick = () => P.g.focus(+b.dataset.j))); } });
+}
+// citations: shards of researchers (data/cites/<n>.json), fetched when a card opens
+const citeShards = new Map();
+function citesOf(i) {
+  const sz = D.authorsMeta.shard, k = Math.floor(i / sz);
+  if (!sz) return Promise.resolve(null);
+  if (!citeShards.has(k)) citeShards.set(k, fetch(`data/cites/${k}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  return citeShards.get(k).then((s) => s?.[i % sz] ?? null);
+}
+let regionNames; const ccName = (cc) => { try { if (regionNames?.l !== lang) regionNames = { l: lang, d: new Intl.DisplayNames([lang], { type: 'region' }) }; return regionNames.d.of(cc); } catch { return cc; } };
+function citesHtml(e) {
+  const c = t('pcard');
+  if (!e.c) return '';
+  const li = (name, n, j = -1) => `<li><span>${j >= 0 ? `<button type="button" class="lk" data-j="${j}">${esc(name)}</button>` : esc(name)}</span><span>${nf(n)}</span></li>`;
+  let h = `<p style="margin-top:.6rem">${c.cites(nf(e.c), nf(e.n))}</p><p>${c.top}</p><ul class="works">${e.top.map(([ti, y, n, id]) => `<li><span><a href="https://openalex.org/${id}" target="_blank" rel="noopener">${esc(ti || c.untitled)}</a> <span class="muted">${y}</span></span><span>${nf(n)}</span></li>`).join('')}</ul>`;
+  if (!e.by) return h + `<p class="muted">${c.noBy}</p>`;
+  const b = e.by;
+  h += `<p style="margin-top:.6rem">${c.by(nf(b.n))}</p><p>${c.az(nf(b.az))} · ${c.self(nf(b.self))}</p>`;
+  h += `<p>${c.byC}</p><ul>${b.countries.map(([cc, n]) => li(ccName(cc), n)).join('')}</ul>`;
+  h += `<p>${c.byI}</p><ul>${b.insts.map(([nm, n]) => li(nm, n)).join('')}</ul>`;
+  h += `<p>${c.byA}</p><ul>${b.authors.map(([nm, n, j]) => li(nm, n, j)).join('')}</ul>`;
+  if (b.multi) h += `<p class="muted">${c.multi}</p>`;
+  return h;
 }
 
 // ---------------------------------------------------------------- fields
