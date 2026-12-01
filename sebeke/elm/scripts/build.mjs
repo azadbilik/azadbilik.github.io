@@ -21,11 +21,16 @@ const MERGE = { 'https://openalex.org/I4405283603': 'https://openalex.org/I42101
 const MERGED_NAME = 'Institute of Physics';
 // Editorial name: OpenAlex calls the university that ran in occupied Khankendi by the separatist regime's name.
 const RENAME = { 'https://openalex.org/I4210085986': 'University in Khankendi (1992–2023)' };
+// Editorial: full first names OpenAlex has only as initials, where identity is known (confirmed by the editor).
+const AUTHOR_NAMES = { 'https://openalex.org/A5063646702': 'Fuad N. Sultanov', 'https://openalex.org/A5104007609': 'Saleh F. Sultanov' };
+// Editorial: OpenAlex author records that are one person (S. F. Sultanov 1978 and Saleh Sultanov 1991, both physics).
+const AUTHOR_MERGE = { 'https://openalex.org/A5109357474': 'https://openalex.org/A5104007609' };
 const mergedIds = new Set();
 for (const w of works.values()) for (const a of w.authorships ?? []) for (const i of a.institutions ?? []) {
   if (MERGE[i.id]) { mergedIds.add(i.id); i.id = MERGE[i.id]; i.display_name = MERGED_NAME; }
   if (RENAME[i.id]) i.display_name = RENAME[i.id];
 }
+for (const w of works.values()) for (const a of w.authorships ?? []) if (AUTHOR_MERGE[a.author?.id]) a.author.id = AUTHOR_MERGE[a.author.id];
 console.log('works', works.size, 'merged ids', [...mergedIds]);
 
 const fieldIdx = new Map(), fields = []; // {name, domain}
@@ -105,7 +110,7 @@ for (const w of works.values()) {
     const ids = [];
     for (const a of azAuthors) {
       const id = a.author?.id; if (!id) continue;
-      let r = authors.get(id); if (!r) authors.set(id, r = { name: a.author.display_name, w: 0, first: 9999, last: 0, inst: new Map(), field: new Map(), orcid: a.author.orcid ? 1 : 0, works: [] });
+      let r = authors.get(id); if (!r) authors.set(id, r = { name: AUTHOR_NAMES[id] ?? a.author.display_name, w: 0, first: 9999, last: 0, inst: new Map(), field: new Map(), orcid: a.author.orcid ? 1 : 0, works: [] });
       r.w++; r.works.push(w); r.first = Math.min(r.first, w.publication_year); r.last = Math.max(r.last, w.publication_year);
       for (const i of a.institutions ?? []) if (i.country_code === 'AZ') r.inst.set(i.id, (r.inst.get(i.id) ?? 0) + 1);
       if (fi >= 0) r.field.set(fi, (r.field.get(fi) ?? 0) + 1);
