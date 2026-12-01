@@ -8,10 +8,12 @@
 | `data/elm.json` | Countries, institutions, edges, fields and venues by year (read by the page) |
 | `data/authors.json`, `data/authors-*.bin` | Researcher network: names, and binary node/link arrays; `authors-pos.bin` its positions (Int16 x, y per author) |
 | `data/cites/<n>.json` | Citations per researcher, in shards of 256 (loaded when a card opens): total, most cited works, and for the 300 most cited who cites them (countries, institutions, authors, self, Azerbaijan) |
+| `data/rsl.json` | Before 1991: 17,237 dissertations and avtoreferats published in Baku, 1930–1991, from the Russian State Library catalogue (author, title, degree, branch, specialty code, institution, year, RSL record ids) |
 | `data/institution-years.csv` | Works per Azerbaijani institution per year, with and without a foreign co-author (for the hub's data) |
 | `scripts/fetch.mjs` | Downloads the works from the OpenAlex API into `data/raw/` (git-ignored, ~55 MB gzipped) |
 | `scripts/fetch.mjs titles` | Same query, titles and fresh citation counts only, into `data/raw-titles/` (git-ignored) |
 | `scripts/fetch-cites.mjs` | For the 300 most cited researchers, OpenAlex's works citing them grouped by country, institution and author, into `data/raw-cites/` (git-ignored) |
+| `scripts/fetch-rsl.mjs`, `scripts/build-rsl.mjs` | Fetch RSL catalogue search pages (place of publication Baku, collections avtoreferats and dissertations, one year per query, one request every 3 s) into `data/raw-rsl/` (git-ignored); parse them into `data/rsl.json` |
 | `scripts/build.mjs` | Reads `data/raw/`, writes everything else in `data/` |
 | `scripts/layout.mjs` | Lays out both networks (ForceAtlas2, run by `build.mjs`): `authors-pos.bin`, `ipos` in `elm.json` |
 | `og.png` | Share card |
@@ -31,6 +33,7 @@ No API key and no e-mail address are sent. OpenAlex's free tier (without a key) 
 
 ## Sources and licences
 
+- **Russian State Library catalogue** ([search.rsl.ru](https://search.rsl.ru)), retrieved 2026-12-01: bibliographic facts of 25,694 records (12,514 avtoreferats, 13,194 dissertations) with place of publication Baku up to 1991; 165 could not be parsed. An avtoreferat and its dissertation (same surname, first initial, title and degree) are merged into one line, which links both RSL records. The site's robots.txt asks crawlers not to use its search; this narrow, factual slice was collected slowly by editorial decision.
 - **OpenAlex** works, authorships, institutions, topics and sources: [CC0](https://docs.openalex.org/additional-resources/terms-of-use). Retrieved 2026-11-26.
 - **Library code, loaded from jsDelivr with pinned versions:** [sigma](https://www.sigmajs.org) `sigma@3.0.3` and [graphology](https://graphology.github.io) `graphology@0.26.0` (MIT) through the hub's shared/graph.js, for both networks; [D3](https://d3js.org) `d3@7.9.0` (ISC) for the charts. At build time: `graphology-layout-forceatlas2@0.10.1` (MIT).
 - Country names: the browser's `Intl.DisplayNames`.

@@ -150,6 +150,10 @@
   table.f tr { cursor: pointer; } table.f tr:hover td, table.f tr[aria-selected="true"] td { background: color-mix(in srgb, var(--rule) 60%, transparent); }
   table.f i { display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; margin-right: .45rem; background: var(--c); }
   .scroll { overflow-x: auto; }
+  .sov { list-style: none; padding: 0; margin-top: 1rem; max-width: 52rem; }
+  .sov li { padding: .55rem 0; border-top: 1px solid var(--rule); font-size: .875rem; }
+  .sov .nm { font: 400 1rem/1.3 var(--serif); } .sov .ti { margin-top: .15rem; } .sov .mt { margin-top: .15rem; font-size: .8125rem; color: var(--muted); }
+  .sov a { color: var(--muted); }
   .note { margin-top: 1rem; font-size: .8125rem; color: var(--muted); max-width: 46rem; }
   ul.caveats { max-width: 46rem; padding-left: 1.1rem; margin-top: .75rem; } ul.caveats li { margin: .5rem 0; font-size: .9375rem; }
   footer.foot { padding-block: 2rem 3rem; font-size: .8125rem; color: var(--muted); max-width: 46rem; }
@@ -195,7 +199,7 @@
   </div>
   <div class="presets" id="presets" role="group"></div>
   <div class="seg" id="teams" role="group"><button type="button" data-v="all" data-i18n="tAll">Bütün işlər</button><button type="button" data-v="small" data-i18n="tSmall">≤ 20 müəllif</button></div>
-  <div class="jump"><a href="#countries" data-i18n="nCountries">Ölkələr</a><a href="#institutions" data-i18n="nInst">Təşkilatlar</a><a href="#people" data-i18n="nPeople">Tədqiqatçılar</a><a href="#fields" data-i18n="nFields">Sahələr</a><a href="#data" data-i18n="nData">Məlumat</a></div>
+  <div class="jump"><a href="#countries" data-i18n="nCountries">Ölkələr</a><a href="#institutions" data-i18n="nInst">Təşkilatlar</a><a href="#people" data-i18n="nPeople">Tədqiqatçılar</a><a href="#fields" data-i18n="nFields">Sahələr</a><a href="#sovet" id="sJump">1991-ə qədər</a><a href="#data" data-i18n="nData">Məlumat</a></div>
 </div></div>
 
 <main class="wrap">
@@ -252,6 +256,20 @@
     <div class="plot"><svg class="chart" id="fscatter" role="img"></svg><div class="tip" id="tip-fields" hidden></div></div>
     <div class="scroll"><table class="f" id="ftable"></table></div>
     <div id="fdetail"></div>
+  </section>
+
+  <section class="block" id="sovet">
+    <h2 id="sH"></h2>
+    <p class="what" id="sWhat"></p>
+    <div class="ctl">
+      <label><span id="sFieldL"></span> <select id="sbranch"></select></label>
+      <input type="search" id="sq" autocomplete="off">
+      <span id="scount"></span>
+    </div>
+    <div class="plot"><svg class="chart" id="schart" role="img"></svg><div class="tip" id="tip-sov" hidden></div></div>
+    <div class="legend" id="slegend"></div>
+    <ol class="sov" id="slist"></ol>
+    <p class="note" id="snote"></p>
   </section>
 
   <section class="block" id="data">
@@ -734,7 +752,7 @@ function words() {
     growth: `${nf(g(2022))} → ${nf(g(2023))} → ${nf(g(2024))} → ${nf(g(2025))} → ${nf(g(2026))}`, big: nf(big), bigp: pc(big / all, 1), outside: nf(d.outside), top15: pc(d.venues.topShare) };
 }
 function applyLang() {
-  document.documentElement.lang = lang; document.title = t('doc');
+  document.documentElement.lang = lang; document.title = t('doc'); drawSov();
   document.querySelectorAll('[data-i18n]').forEach((e) => { const v = t(e.dataset.i18n); if (typeof v === 'string') e.textContent = v; });
   document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   document.querySelectorAll('[data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
@@ -771,9 +789,78 @@ $('iminw').onchange = (e) => { S.iminw = +e.target.value; drawInst(); if (I.sel)
 $('iforeign').onchange = (e) => { S.iforeign = e.target.checked; drawInst(); };
 $('pcolor').onchange = (e) => { S.pcolor = e.target.value; legendFor($('plegend'), S.pcolor); paintPeople(true); };
 $('pfield').onchange = (e) => { S.pfield = +e.target.value; paintPeople(false); };
-let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (!D) return; drawVolume(); drawPartners(); drawFields(); drawVenues(); }, 120); });
-addEventListener('themechange', () => { if (D) { legendFor($('ilegend'), S.icolor); legendFor($('plegend'), S.pcolor); refresh(); paintPeople(true); } });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { drawSov(); if (!D) return; drawVolume(); drawPartners(); drawFields(); drawVenues(); }, 120); });
+addEventListener('themechange', () => { drawSov(); if (D) { legendFor($('ilegend'), S.icolor); legendFor($('plegend'), S.pcolor); refresh(); paintPeople(true); } });
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (D) setTimeout(() => { legendFor($('ilegend'), S.icolor); legendFor($('plegend'), S.pcolor); refresh(); }, 50); });
+
+// ---------------------------------------------------------------- before 1991: dissertations published in Baku (RSL catalogue)
+const SV = {
+  az: { jump: '1991-ə qədər', h: '1991-ə qədər: Bakıda nəşr olunmuş dissertasiyalar', what: (n, p, d) => `Rusiya Dövlət Kitabxanasının kataloqunda Bakıda 1991-ə qədər nəşr olunmuş ${n} dissertasiya və avtoreferat (${p} müəllif, ${d} doktorluq). OpenAlex bu illəri demək olar ki, görmür. Adla axtarın (latın və ya kiril).`,
+    field: 'Elm sahəsi', all: 'Hamısı', q: 'Ad və ya mövzu…', cand: 'namizədlik', doc: 'doktorluq', shown: (n, m) => `${n} nəticə${m > n ? ` (ilk ${n} göstərilir, cəmi ${m})` : ''}`, hint: 'Ad yazın: məsələn, Sultanov, Əliyeva, Гулиев.',
+    autoref: 'avtoreferat', disser: 'dissertasiya', note: 'Mənbə: Rusiya Dövlət Kitabxanasının açıq kataloqu (search.rsl.ru), nəşr yeri Bakı, 1930–1991; yalnız biblioqrafik məlumat. Avtoreferat və onun dissertasiyası bir sətirdir. 1976-dan sonrakı kəskin eniş kataloqun əhatəsindən də, 1975-ci il dissertasiya şuraları islahatından da ola bilər; bu məlumat bunu ayırd etmir. Bakıdan kənarda (Moskva, Leninqrad…) müdafiə edilənlər burada yoxdur.' },
+  ru: { jump: 'До 1991', h: 'До 1991 года: диссертации, изданные в Баку', what: (n, p, d) => `${n} диссертаций и авторефератов из каталога Российской государственной библиотеки с местом издания Баку до 1991 года (${p} авторов, ${d} докторских). OpenAlex эти годы почти не видит. Ищите по имени (латиницей или кириллицей).`,
+    field: 'Отрасль науки', all: 'Все', q: 'Имя или тема…', cand: 'кандидатская', doc: 'докторская', shown: (n, m) => `${n} результатов${m > n ? ` (показаны первые ${n} из ${m})` : ''}`, hint: 'Введите имя: например, Султанов, Алиева, Guliyev.',
+    autoref: 'автореферат', disser: 'диссертация', note: 'Источник: открытый каталог Российской государственной библиотеки (search.rsl.ru), место издания Баку, 1930–1991; только библиографические данные. Автореферат и его диссертация — одна строка. Резкий спад после 1975 года может быть связан и с полнотой каталога, и с реформой диссертационных советов 1975 года; по этим данным это не различить. Защищённых вне Баку (Москва, Ленинград…) здесь нет.' },
+  en: { jump: 'Before 1991', h: 'Before 1991: dissertations published in Baku', what: (n, p, d) => `${n} dissertations and avtoreferats (author's abstracts) in the Russian State Library's catalogue with Baku as place of publication, up to 1991 (${p} authors, ${d} doctoral). OpenAlex barely sees these years. Search by name (Latin or Cyrillic).`,
+    field: 'Branch of science', all: 'All', q: 'Name or topic…', cand: 'candidate', doc: 'doctoral', shown: (n, m) => `${n} results${m > n ? ` (first ${n} of ${m} shown)` : ''}`, hint: 'Type a name: e.g. Sultanov, Aliyeva, Гулиев.',
+    autoref: 'avtoreferat', disser: 'dissertation', note: 'Source: the Russian State Library’s open catalogue (search.rsl.ru), place of publication Baku, 1930–1991; bibliographic facts only. An avtoreferat and its dissertation are one line. The sharp drop after 1975 may come from the catalogue’s coverage or from the 1975 reform of dissertation councils; this data cannot tell which. Dissertations defended outside Baku (Moscow, Leningrad…) are not here.' },
+};
+const BR = { 'технических': ['texnika', 'технические', 'engineering'], 'физико-математических': ['fizika-riyaziyyat', 'физико-математические', 'physics and mathematics'], 'филологических': ['filologiya', 'филологические', 'philology'],
+  'биологических': ['biologiya', 'биологические', 'biology'], 'химических': ['kimya', 'химические', 'chemistry'], 'медицинских': ['tibb', 'медицинские', 'medicine'], 'геолого-минералогических': ['geologiya-mineralogiya', 'геолого-минералогические', 'geology and mineralogy'],
+  'исторических': ['tarix', 'исторические', 'history'], 'экономических': ['iqtisadiyyat', 'экономические', 'economics'], 'сельскохозяйственных': ['kənd təsərrüfatı', 'сельскохозяйственные', 'agriculture'], 'педагогических': ['pedaqogika', 'педагогические', 'education'],
+  'философских': ['fəlsəfə', 'философские', 'philosophy'], 'географических': ['coğrafiya', 'географические', 'geography'], 'искусствоведения': ['sənətşünaslıq', 'искусствоведение', 'art history'], 'юридических': ['hüquq', 'юридические', 'law'],
+  'ветеринарных': ['baytarlıq', 'ветеринарные', 'veterinary'], 'архитектуры': ['memarlıq', 'архитектура', 'architecture'], 'фармацевтических': ['əczaçılıq', 'фармацевтические', 'pharmacy'], 'психологических': ['psixologiya', 'психологические', 'psychology'], other: ['digər', 'другое', 'other'] };
+const sv = (k) => SV[lang][k] ?? SV.en[k];
+const brName = (b) => (BR[b] ?? [b, b, b])[['az', 'ru', 'en'].indexOf(lang)];
+// loose Latin skeleton so «Sultanov», «Cəfərov», «Джафаров» and «Zahida»/«Захида» meet
+const CYR = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'h', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'sh', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya' };
+const LAT = { ə: 'a', ä: 'a', ü: 'u', ö: 'o', ı: 'i', ş: 'sh', ç: 'ch', ğ: 'g', x: 'h', c: 'dzh', j: 'zh', q: 'g', w: 'v' };
+const skel = (s) => s.toLowerCase().replace(/kh/g, 'h').split('').map((ch) => CYR[ch] ?? LAT[ch] ?? ch).join('').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+// vowels differ most between Azerbaijani and Russian spellings (Gültəkin / Гюльтекин): match on consonants too
+const cons = (s) => s.replace(/[aeiouy]/g, '').replace(/(.)\1+/g, '$1');
+const SOV = { d: null, loading: null, branch: -1, q: '' };
+function loadSov() {
+  SOV.loading ??= fetch('data/rsl.json').then((r) => r.json()).then((d) => { SOV.d = d; d.sk = d.items.map((x) => skel(x[0] + ' ' + x[1])); d.ck = d.sk.map((x) => x.split(' ').map(cons).join(' ')); drawSov(); });
+  return SOV.loading;
+}
+function drawSov() {
+  $('sJump').textContent = sv('jump'); $('sH').textContent = sv('h'); $('sFieldL').textContent = sv('field'); $('sq').placeholder = sv('q'); $('snote').textContent = sv('note');
+  const d = SOV.d; if (!d) return;
+  const people = new Set(d.items.map((x) => x[0])).size, docs = d.items.filter((x) => x[2] === 'd').length;
+  $('sWhat').textContent = sv('what')(nf(d.items.length), nf(people), nf(docs));
+  const sel = $('sbranch'); sel.innerHTML = `<option value="-1">${esc(sv('all'))}</option>` + d.branches.map(([b, n], i) => `<option value="${i}">${esc(brName(b))} (${nf(n)})</option>`).join(''); sel.value = SOV.branch;
+  // yearly bars, candidate and doctoral stacked
+  const yrs = d3.range(1930, 1992), cand = new Map(), doc = new Map();
+  for (const x of d.items) if (SOV.branch < 0 || x[3] === SOV.branch) (x[2] === 'd' ? doc : cand).set(x[6], ((x[2] === 'd' ? doc : cand).get(x[6]) ?? 0) + 1);
+  const svg = $('schart'), w = Math.max(280, svg.parentNode.clientWidth), h = window.innerWidth < 600 ? 180 : 220, m = { l: 40, r: 10, t: 8, b: 22 };
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  const xs = d3.scaleBand(yrs, [m.l, w - m.r]).paddingInner(.15), y = d3.scaleLinear([0, d3.max(yrs, (yr) => (cand.get(yr) ?? 0) + (doc.get(yr) ?? 0)) || 1], [h - m.b, m.t]).nice();
+  const cC = css('--second'), cD = css('--accent');
+  let g = '';
+  for (const v of y.ticks(4)) g += `<line class="grid" x1="${m.l}" x2="${w - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 6}" y="${y(v) + 3}" text-anchor="end">${nf(v)}</text>`;
+  for (let yr = 1930; yr <= 1990; yr += w < 520 ? 20 : 10) g += `<text x="${xs(yr) + xs.bandwidth() / 2}" y="${h - 5}" text-anchor="middle">${yr}</text>`;
+  for (const yr of yrs) { const a = cand.get(yr) ?? 0, b = doc.get(yr) ?? 0, bx = xs(yr), bw = xs.bandwidth(); g += `<rect x="${bx}" width="${bw}" y="${y(a)}" height="${y(0) - y(a)}" fill="${cC}"/><rect x="${bx}" width="${bw}" y="${y(a + b)}" height="${y(a) - y(a + b)}" fill="${cD}"/>`; }
+  svg.innerHTML = g;
+  const tip = $('tip-sov');
+  svg.onpointermove = svg.onpointerdown = (ev) => { const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * w / r.width, i = Math.max(0, Math.min(yrs.length - 1, Math.floor((px - m.l) / xs.step()))), yr = yrs[i];
+    showTip(tip, `<b>${yr}</b><div class="row"><span><i style="background:${cC}"></i>${sv('cand')}</span><span>${nf(cand.get(yr) ?? 0)}</span></div><div class="row"><span><i style="background:${cD}"></i>${sv('doc')}</span><span>${nf(doc.get(yr) ?? 0)}</span></div>`, ev, svg.parentNode); };
+  svg.onpointerleave = () => { tip.hidden = true; };
+  $('slegend').innerHTML = `<span><i style="--c:${cC}"></i>${sv('cand')}</span><span><i style="--c:${cD}"></i>${sv('doc')}</span>`;
+  listSov();
+}
+function listSov() {
+  const d = SOV.d, q = skel(SOV.q), out = $('slist');
+  if (q.length < 3) { out.innerHTML = ''; $('scount').textContent = sv('hint'); return; }
+  const words = q.split(' ').map((wd) => [wd, cons(wd)]), hit = [];
+  d.items.forEach((x, i) => { if ((SOV.branch < 0 || x[3] === SOV.branch) && words.every(([wd, cw]) => d.sk[i].includes(wd) || (cw.length >= 3 && d.ck[i].includes(cw)))) hit.push(x); });
+  const MAX = 150;
+  $('scount').textContent = sv('shown')(nf(Math.min(MAX, hit.length)), hit.length);
+  const rec = (id, k) => id ? `<a href="https://search.rsl.ru/ru/record/${id}" target="_blank" rel="noopener">${sv(k)}</a>` : '';
+  out.innerHTML = hit.slice(0, MAX).map((x) => `<li><div class="nm">${esc(x[0])} <span class="muted">${x[6]}</span></div><div class="ti">${esc(x[1])}</div><div class="mt">${x[2] === 'd' ? sv('doc') : sv('cand')} · ${esc(brName(d.branches[x[3]][0]))}${x[4] ? ' · ' + esc(x[4]) : ''}${d.insts[x[5]][0] ? ' · ' + esc(d.insts[x[5]][0]) : ''} · ${[rec(x[7], 'autoref'), rec(x[8], 'disser')].filter(Boolean).join(', ')}</div></li>`).join('');
+}
+$('sbranch').onchange = (e) => { SOV.branch = +e.target.value; drawSov(); };
+{ let tm; $('sq').oninput = (e) => { clearTimeout(tm); tm = setTimeout(() => { SOV.q = e.target.value; if (SOV.d) listSov(); else loadSov(); }, 150); }; }
+if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { loadSov(); io.disconnect(); } }, { rootMargin: '400px' }); io.observe($('sovet')); } else loadSov();
 
 // ---------------------------------------------------------------- boot
 (async () => {
