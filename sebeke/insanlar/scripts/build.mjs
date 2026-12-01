@@ -21,6 +21,10 @@ for (const r of rows(/^ent(fix)?_/)) {
   if (r.ctry && !e.ctry) e.ctry = qid(r.ctry.value);
   ent.set(id, e);
 }
+// Editorial: Wikidata's "Republic of Artsakh" (Q244165) was a separatist regime on Azerbaijani land, not a country.
+// Places it lists as their country are in Azerbaijan (Q227); as a birth or death place itself it is named Karabakh.
+for (const e of ent.values()) if (e.ctry === 'Q244165') e.ctry = 'Q227';
+if (ent.has('Q244165')) Object.assign(ent.get('Q244165'), { l: { en: 'Karabakh', az: 'Qarabağ', ru: 'Карабах' }, ctry: 'Q227' });
 const label = (id) => { const l = ent.get(id)?.l ?? {}; const en = l.en ?? l.az ?? l.ru ?? id; return [en, l.az && l.az !== en ? l.az : '', l.ru && l.ru !== en ? l.ru : '']; };
 
 // ---- people

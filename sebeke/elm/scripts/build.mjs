@@ -19,8 +19,13 @@ for (const f of readdirSync(raw).filter(f => f.endsWith('.json.gz')).sort())
 // Editorial merge: OpenAlex holds the Institute of Physics twice; both ids are kept in the data (`ids`).
 const MERGE = { 'https://openalex.org/I4405283603': 'https://openalex.org/I4210100222' };
 const MERGED_NAME = 'Institute of Physics';
+// Editorial name: OpenAlex calls the university that ran in occupied Khankendi by the separatist regime's name.
+const RENAME = { 'https://openalex.org/I4210085986': 'University in Khankendi (1992–2023)' };
 const mergedIds = new Set();
-for (const w of works.values()) for (const a of w.authorships ?? []) for (const i of a.institutions ?? []) if (MERGE[i.id]) { mergedIds.add(i.id); i.id = MERGE[i.id]; i.display_name = MERGED_NAME; }
+for (const w of works.values()) for (const a of w.authorships ?? []) for (const i of a.institutions ?? []) {
+  if (MERGE[i.id]) { mergedIds.add(i.id); i.id = MERGE[i.id]; i.display_name = MERGED_NAME; }
+  if (RENAME[i.id]) i.display_name = RENAME[i.id];
+}
 console.log('works', works.size, 'merged ids', [...mergedIds]);
 
 const fieldIdx = new Map(), fields = []; // {name, domain}
