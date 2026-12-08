@@ -216,7 +216,7 @@ const params = new URLSearchParams(location.search);
 let year = YEARS.includes(params.get('y')) ? params.get('y') : '1898';
 let city = cityOf(year);
 let mode = ['lens', 'swipe', 'scratch', 'fade'].includes(params.get('m')) ? params.get('m') : 'lens';
-let split = .5, fade = .85, R = 150, lensAt = null, meta = {}, poi = -1;
+let split = .5, fade = .85, R = 150, lensAt = null, lensOut = false, meta = {}, poi = -1;
 
 const style = `https://tiles.openfreemap.org/styles/${dark ? 'dark' : 'positron'}`;
 const map = new maplibregl.Map({ container: 'map', style, center: [49.85, 40.373], zoom: 13.6, minZoom: 11, maxZoom: 18.5,
@@ -256,7 +256,8 @@ function draw2() {
   // what of the old map shows
   oldEl.style.webkitMaskImage = oldEl.style.maskImage = 'none';
   lensEl.style.display = 'none'; dv.classList.remove('on');
-  if (mode === 'lens') {
+  if (mode === 'lens' && lensOut) oldEl.style.clipPath = 'circle(0px)';
+  else if (mode === 'lens') {
     if (!lensAt) centreLens();
     const [x, y] = lensAt;
     oldEl.style.clipPath = `circle(${R}px at ${x}px ${y}px)`;
@@ -273,7 +274,9 @@ function draw2() {
   } else oldEl.style.clipPath = 'none';
 }
 // lens follows the mouse; on a touch screen it stays in the middle and the map moves under it
-map.getContainer().addEventListener('pointermove', (e) => { if (mode === 'lens' && e.pointerType === 'mouse') { lensAt = [e.clientX, e.clientY]; requestAnimationFrame(draw2); } });
+map.getContainer().addEventListener('pointermove', (e) => { if (mode === 'lens' && e.pointerType === 'mouse') { lensAt = [e.clientX, e.clientY]; lensOut = false; requestAnimationFrame(draw2); } });
+// the mouse leaves the map (onto the panel or out of the window): the lens goes with it
+map.getContainer().addEventListener('pointerleave', (e) => { if (mode === 'lens' && e.pointerType === 'mouse') { lensOut = true; requestAnimationFrame(draw2); } });
 map.getContainer().addEventListener('wheel', (e) => { if (mode === 'lens' && e.shiftKey) { e.preventDefault(); e.stopPropagation(); R = Math.max(60, Math.min(360, R - Math.sign(e.deltaY) * 15)); draw2(); drawTool(); } }, { capture: true, passive: false });
 // scratch: paint where the pointer drags (the map does not pan meanwhile)
 let painting = false, scheduled = false;
@@ -353,7 +356,7 @@ function goPoi(i) {
   apply();
   map.flyTo({ center: q.at, zoom: q.z, duration: still() ? 0 : 1600, essential: true });
   // the lens opens on the place when the flight lands
-  map.once('moveend', () => { if (mode === 'lens') { const pt = map.project(q.at); lensAt = [pt.x, pt.y]; draw2(); } else { split = map.project(q.at).x / innerWidth; draw2(); } });
+  map.once('moveend', () => { if (mode === 'lens') { const pt = map.project(q.at); lensAt = [pt.x, pt.y]; lensOut = false; draw2(); } else { split = map.project(q.at).x / innerWidth; draw2(); } });
 }
 document.getElementById('fold').onclick = () => {
   const min = panelEl.classList.toggle('min');
