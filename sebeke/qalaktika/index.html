@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
 <title>Azərbaycan ədəbiyyatı qalaktikası: oxşar əsərlər · Azad Bilik</title>
-<meta name="description" content="Kitabxana.az-dakı 50 000 əsərin hamısı bir nöqtə kimi: mətni oxşar olanlar yan-yana. All 50,000 works of the library as one point each, neighbours read alike.">
+<meta name="description" content="Kitabxana.az-dakı 58 000 əsərin hamısı bir nöqtə kimi: mətni oxşar olanlar yan-yana. All 58,000 works of the library as one point each, neighbours read alike.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://azadbilik.org/sebeke/qalaktika/">
 <meta property="og:title" content="Ədəbiyyat qalaktikası · The literature galaxy">
-<meta property="og:description" content="Kitabxana.az-dakı 50 000 əsər mətnin oxşarlığına görə bir səmada.">
+<meta property="og:description" content="Kitabxana.az-dakı 58 000 əsər mətnin oxşarlığına görə bir səmada.">
 <meta property="og:image" content="https://azadbilik.org/sebeke/qalaktika/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -163,7 +163,7 @@ const T = {
     years: 'il', approx: 'təxminən', words: 'söz', origLang: 'orijinal dili', open: 'kitabxana.az-da oxu →', byAuthor: 'bu müəllifin əsərləri', like: 'Ən yaxın 10 əsər', nbAll: 'hamısı', nbOther: 'başqa müəlliflər', close: 'Bağla', noText: '',
     centuries: ['XII-dən əvvəl', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'], others: 'digərləri', unk: 'tarixsiz',
     genres: ['Qəzəl', 'Məsnəvi', 'Rübai', 'Qəsidə', 'Digər şeir', 'Nəsr', 'Pyes', 'Esse', 'Məktub', 'Xatirə'],
-    langs: ['Azərbaycan (latın)', 'Fars', 'Azərbaycan (ərəb əlifbası)', 'Rus', 'Alman', 'Ərəb', 'İngilis', 'Türk', 'Azərbaycan (kiril)'],
+    langs: ['Azərbaycan (latın)', 'Fars', 'Azərbaycan (ərəb əlifbası)', 'Rus', 'Alman', 'Ərəb', 'İngilis', 'Türk', 'Azərbaycan (kiril)', 'Qədim erməni', 'Qədim türk'],
     controls: 'Parametrlər', collapse: 'Parametrlər', alt: (n) => `${n} əsərin oxşarlığa görə düzülmüş nöqtə buludu; müəllif və ya əsər axtarmaq üçün sahədən istifadə edin.`,
     foot: (d) => `Oxşarlıq: BAAI/bge-m3 · UMAP · ${d}`, srcNote: 'tərcümə' },
   ru: { doc: 'Галактика азербайджанской литературы · Azad Bilik', title: 'Литературная галактика', library: 'Библиотека', loading: 'Галактика загружается…',
@@ -177,7 +177,7 @@ const T = {
     years: 'год', approx: 'прибл.', words: 'слов', origLang: 'язык оригинала', open: 'читать на kitabxana.az →', byAuthor: 'другие вещи автора', like: '10 ближайших произведений', nbAll: 'все', nbOther: 'другие авторы', close: 'Закрыть', noText: '',
     centuries: ['до XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'], others: 'прочие', unk: 'без даты',
     genres: ['Газель', 'Маснави', 'Рубаи', 'Касыда', 'Другие стихи', 'Проза', 'Пьеса', 'Эссе', 'Письмо', 'Мемуары'],
-    langs: ['Азербайджанский (латиница)', 'Персидский', 'Азербайджанский (арабица)', 'Русский', 'Немецкий', 'Арабский', 'Английский', 'Турецкий', 'Азербайджанский (кириллица)'],
+    langs: ['Азербайджанский (латиница)', 'Персидский', 'Азербайджанский (арабица)', 'Русский', 'Немецкий', 'Арабский', 'Английский', 'Турецкий', 'Азербайджанский (кириллица)', 'Древнеармянский', 'Древнетюркский'],
     controls: 'Настройки', collapse: 'Настройки', alt: (n) => `Облако из ${n} точек-произведений, расставленных по сходству текстов; используйте поиск по автору или названию.`,
     foot: (d) => `Сходство: BAAI/bge-m3 · UMAP · ${d}`, srcNote: 'перевод' },
   en: { doc: 'A galaxy of Azerbaijani literature · Azad Bilik', title: 'The literature galaxy', library: 'Library', loading: 'Loading the galaxy…',
@@ -191,7 +191,7 @@ const T = {
     years: 'year', approx: 'c.', words: 'words', origLang: 'original language', open: 'Read on kitabxana.az →', byAuthor: 'more by this author', like: '10 nearest works', nbAll: 'all', nbOther: 'other authors', close: 'Close', noText: '',
     centuries: ['before 12th', '13th', '14th', '15th', '16th', '17th', '18th', '19th', '20th', '21st'], others: 'others', unk: 'undated',
     genres: ['Ghazal', 'Masnavi', 'Rubai', 'Qasida', 'Other verse', 'Prose', 'Play', 'Essay', 'Letter', 'Memoir'],
-    langs: ['Azerbaijani (Latin)', 'Persian', 'Azerbaijani (Arabic script)', 'Russian', 'German', 'Arabic', 'English', 'Turkish', 'Azerbaijani (Cyrillic)'],
+    langs: ['Azerbaijani (Latin)', 'Persian', 'Azerbaijani (Arabic script)', 'Russian', 'German', 'Arabic', 'English', 'Turkish', 'Azerbaijani (Cyrillic)', 'Old Armenian', 'Old Turkic'],
     controls: 'Controls', collapse: 'Controls', alt: (n) => `A cloud of ${n} points, one per work, arranged by text similarity; use the search box to find an author or a title.`,
     foot: (d) => `Similarity: BAAI/bge-m3 · UMAP · ${d}`, srcNote: 'translation' },
 };

@@ -22,6 +22,7 @@ rows = [json.loads(l) for l in open(f'{D}/works.jsonl')]
 E = np.load(f'{D}/emb-{MODEL}.npy').astype(np.float32)
 assert len(rows) == len(E)
 N = len(rows)
+assert N <= 65536, 'the neighbour files hold 16-bit indexes: widen them here, in index.html and in irs-az (apps/api similar)'
 
 # nearest neighbours in the full space (exact, cosine = dot of unit vectors): any work, and works by other authors
 K = 10
@@ -61,6 +62,9 @@ if args.eval:
     sys.exit()
 
 xy = project(args.nn, args.md)
+# UMAP may come out mirrored from one build to the next: Persian stays on the left
+lang = np.array([r['l'] for r in rows])
+if np.median(xy[lang == 'FA', 0]) > np.median(xy[lang == 'AZ_LATIN', 0]): xy[:, 0] *= -1
 print('neighbourhood kept', round(keep(xy), 3))
 # robust fit into 0..65535 (clip the 0.05% farthest), then a little margin
 lo = np.percentile(xy, 0.05, axis=0); hi = np.percentile(xy, 99.95, axis=0)
@@ -75,7 +79,7 @@ open(f'{OUT}/sims.bin', 'wb').write(np.clip(np.round(ksim * 255), 0, 255).astype
 print('aspect', (hi - lo) / sc)
 
 # ---- the table
-LANG = ['AZ_LATIN', 'FA', 'AZ_ARABIC', 'RU', 'DE', 'AR', 'EN', 'TR', 'AZ_CYRILLIC']
+LANG = ['AZ_LATIN', 'FA', 'AZ_ARABIC', 'RU', 'DE', 'AR', 'EN', 'TR', 'AZ_CYRILLIC', 'XCL', 'OTK']   # index.html names them in this order
 GEN = ['ghazal', 'masnavi', 'rubai', 'qasida', 'verse', 'prose', 'play', 'essay', 'letter', 'memoir']   # verse = other poems
 def gen(r):
     if r['g'] == 'POEM': return {'GHAZAL': 0, 'MASNAVI': 1, 'RUBAI': 2, 'QASIDA': 3}.get(r['f'], 4)

@@ -5,6 +5,9 @@ Output: $EMBED_DIR/emb-<model>.npy (float16, one row per line of works.jsonl), c
 
 A short text is embedded whole (first 1,600 characters); a long one as the mean of three chunks
 of 1,600 characters taken at 0%, 40% and 75% of the text.
+
+PREV_DIR=<an earlier EMBED_DIR> takes over the embedding of every text that has not changed since,
+and the model reads only the rest.
 """
 import json, os, re, sys, time
 import numpy as np
@@ -26,10 +29,20 @@ def chunks(txt):
     return [txt[int(len(txt) * f):][:CH] for f in (0, .4, .75)]
 
 rows = [json.loads(l) for l in open(f'{D}/works.jsonl')]
-flat, owner = [], []
+known = {}      # what the model read of a text → its embedding in the earlier run
+P = os.environ.get('PREV_DIR')
+if P:
+    if os.path.realpath(P) == os.path.realpath(D): sys.exit('PREV_DIR must not be EMBED_DIR')
+    before = np.load(f'{P}/emb-{tag}.npy')
+    prev = [json.loads(l) for l in open(f'{P}/works.jsonl')]
+    assert len(prev) == len(before)
+    known = {tuple(chunks(r['txt'])): v for r, v in zip(prev, before)}
+flat, owner, kept = [], [], {}
 for i, r in enumerate(rows):
-    for c in chunks(r['txt']): flat.append(PRE + c); owner.append(i)
-print(len(rows), 'works', len(flat), 'chunks', flush=True)
+    cs = chunks(r['txt'])
+    if tuple(cs) in known: kept[i] = known[tuple(cs)]; continue
+    for c in cs: flat.append(PRE + c); owner.append(i)
+print(len(rows), 'works,', len(kept), 'kept,', len(flat), 'chunks to embed', flush=True)
 order = np.argsort([len(x) for x in flat])      # similar lengths batch together
 m = SentenceTransformer(MODEL, device='mps'); m.max_seq_length = 512; m.half()
 out = np.zeros((len(flat), m.get_sentence_embedding_dimension()), np.float32)
@@ -40,5 +53,6 @@ for s in range(0, len(flat), B):
     print(s + len(idx), '/', len(flat), f'{time.time() - t:.0f}s', flush=True)
 emb = np.zeros((len(rows), out.shape[1]), np.float32)
 np.add.at(emb, owner, out)
+for i, v in kept.items(): emb[i] = v
 emb /= np.linalg.norm(emb, axis=1, keepdims=True)
 np.save(f'{D}/emb-{tag}.npy', emb.astype(np.float16))

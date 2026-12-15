@@ -26,11 +26,13 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 ~/.local/share/azadbilik-embed/venv/bin/python scripts/build.py      # UMAP, a few minutes
 ```
 
-The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 50,000 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
+When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes, so they take at most 65,536 works; `build.py` stops beyond that.
+
+The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 58,510 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
 ## Method
 
-1. **Works.** Every published work of a published author (the rule of `VISIBLE_WORK` in the library's `works.service.ts`): verse, prose, plays, essays, letters, memoirs, in Azerbaijani (Latin, Arabic and Cyrillic script), Persian, Russian, German and Arabic. A work with no text of its own (a translation-only work: a work whose original is not in the library) is embedded by its default published translation.
+1. **Works.** Every published work of a published author (the rule of `VISIBLE_WORK` in the library's `works.service.ts`): verse, prose, plays, essays, letters, memoirs, in Azerbaijani (Latin, Arabic and Cyrillic script), Persian, Russian, German, Turkish, Arabic, Old Armenian and Old Turkic. A work with no text of its own (a translation-only work: a work whose original is not in the library) is embedded by its default published translation.
 2. **Text.** Markdown marks are stripped. A text of up to 2,400 characters is embedded whole (its first 1,600 characters); a longer one as the mean of three chunks of 1,600 characters taken at 0%, 40% and 75% of the text, so a novel is judged by more than its first page. 1,600 characters is roughly 400–500 tokens, under the model's 512-token window set here.
 3. **Embedding.** [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (MIT; 568M parameters, 1,024 dimensions, multilingual), unit-normalised, in half precision.
 4. **Map.** UMAP (`metric=cosine`, `random_state=42`) to two dimensions; coordinates fitted into a 16-bit square (the 0.05% farthest points are clipped to the edge).
@@ -51,10 +53,10 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 
 ## What the map shows
 
-- Two continents, **Persian verse** (16,000 works: Saib Tabrizi, Khaqani, Awhadi…) and **Azerbaijani**, with almost nothing between them: 99% of a work's ten nearest are in its own language.
+- Two continents, **Persian verse** (17,000 works: Saib Tabrizi, Khaqani, Awhadi…) and **Azerbaijani**, with almost nothing between them: 96% of a work's ten nearest are in its own language.
 - The Persian continent is arranged by century and by form (ghazals, masnavis and quatrains in their own regions); the Azerbaijani one has 20th-century verse (Soviet and modern) in the large lower-left mass, 19th-century and older verse and the prose (novels, plays, stories) on its upper and right edges.
 - **Islands:** Qazi Burhan al-Din's 1,386 ghazals (14th century, Old Anatolian Turkic spelling, `güneş toğısar`) sit alone, far from the other Azerbaijani verse; so do Sam Mirza's Persian prose tazkira, Zeyn al-Abedin Maraghei's prose, Chingiz Abdullayev's Russian detective stories, and Süleyman Rəhimov's prose (a spelling of its own).
-- Of a work's ten nearest, 34% are by the same author, 72% have the same genre/form, and 69% (of dated works) are of the same century.
+- Of a work's ten nearest, 30% are by the same author, 73% have the same genre/form, and 72% (of dated works) are of the same century.
 
 ## Caveats
 
@@ -62,11 +64,11 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 - Poems by one poet cluster, partly through shared subject and form, partly through shared spelling. The map shows what the model reads as alike, not literary influence.
 - Only the first and a few later pages of a long work are read.
 - Approximate: all years from an author's birth year; the genre of verse without a `form`.
-- Close in the 2-D map is not a promise: UMAP keeps only about 4% of a work's exact ten nearest within its own ten nearest on the page, and about 15% within the nearest fifty. The nearest-works list is computed in the full space and is the reliable one.
+- Close in the 2-D map is not a promise: UMAP keeps only about 3% of a work's exact ten nearest within its own ten nearest on the page, and about 9% within the nearest fifty. The nearest-works list is computed in the full space and is the reliable one.
 - Neighbour counts above come from the data in this folder at the date of the build.
 
 ## Size
 
-Over the wire (gzip): `galaxy.json` 0.83 MB and `pos.bin` 0.20 MB to draw the map; `knn.bin` + `knnx.bin` + both `sims` ≈ 2.2 MB when a work is first selected; one `lines-<k>.json` ≈ 0.19 MB per card. cosmos.gl is 0.2 MB from jsDelivr.
+Over the wire (gzip): `galaxy.json` 1.05 MB and `pos.bin` 0.23 MB to draw the map; `knn.bin` + `knnx.bin` + both `sims` ≈ 2.6 MB when a work is first selected; one `lines-<k>.json` ≈ 0.2 MB per card. cosmos.gl is 0.2 MB from jsDelivr.
 
 Data CC0; the texts stay on kitabxana.az.
