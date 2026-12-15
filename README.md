@@ -1,6 +1,6 @@
 # azadbilik.org
 
-Azad Bilik ("free knowledge"): open maps, data, music and archives on Azerbaijani culture and history. This repository is the site, served as-is by GitHub Pages.
+Azad Bilik ("free knowledge"): open maps, data, music and archives on Azerbaijani culture and history. This repository is the site, served by GitHub Pages: every push to `main` publishes it (`.github/workflows/pages.yml`) as it is, with the shared scripts and styles minified on the way.
 
 ## Stack
 
