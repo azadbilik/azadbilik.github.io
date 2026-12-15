@@ -44,6 +44,7 @@ for (const [path, musts] of [
   ['/atlas/', ['href="/atlas/ehali/"', 'href="/xeriteler/"']],
   ['/musiqi/', ['data/catalog.json', '/shared/header.js']],
   ['/arxiv/', ['viewer.js', 'items.json']],
+  ['/haqqinda/', ['id="tesekkur"', '/shared/header.js']],
   ['/atlas/icmalar/', ['maplibre-gl', 'extras.json']],
   ['/atlas/xalqlar/', ['maplibre-gl', 'peoples.out.json', 'data/dots-']],
   ['/atlas/serhedler/', ['maplibre-gl', 'khanates.geojson', 'raions-1939.geojson']],
