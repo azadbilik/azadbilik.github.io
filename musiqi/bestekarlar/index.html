@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Bəstəkarlar · Azad Bilik</title>
+<title>Azərbaycan bəstəkarları: operalar, baletlər · Azad Bilik</title>
 <meta name="description" content="Azərbaycan bəstəkarları: 1908-ci ildən operalar, baletlər, simfoniyalar zaman xəttində, bəstəkar ustad-şagird şəbəkəsi, kitabdan səhnəyə. Azerbaijani composers: opera, ballet and symphony premieres since 1908, teacher–student network, from book to stage.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -76,7 +76,7 @@
 (() => {
 const { esc, nm, yrs } = MQ;
 const T = {
-  az: { doc: 'Bəstəkarlar · Azad Bilik', music: 'Musiqi', title: 'Bəstəkarlar', sub: 'Hacıbəylidən bu günə',
+  az: { doc: 'Azərbaycan bəstəkarları: operalar, baletlər · Azad Bilik', music: 'Musiqi', title: 'Bəstəkarlar', sub: 'Hacıbəylidən bu günə',
     lede: (s) => `1908-ci ildə Üzeyir Hacıbəyli «Leyli və Məcnun» ilə müsəlman Şərqinin ilk operasını yazdı. Bu səhifədə ${s.people} bəstəkar, onların ${s.works} səhnə və orkestr əsəri (${s.byType.opera} opera, ${s.byType.ballet} balet, ${s.byType.musical} musiqili komediya, ${s.byType.orchestral} simfonik əsər), ${s.links} ustad-şagird əlaqəsi var; ${s.withLibrary} əsərin librettosu və ya əsas mətni <a href="https://kitabxana.az">kitabxana.az</a>-dadır. Hamısı Wikidata-dandır (CC0), mətndən çıxarılan əlaqələr ayrıca qeyd olunub.`,
     tlH: 'Premyeralar, 1908 – bu gün', tlHint: 'Hər nöqtə bir əsərdir; seçin. Rəng bəstəkarın doğum dövrüdür. Tarix Wikidata-dakı premyera tarixidir; olmayanda ilk qeyd olunan tarix götürülüb və ayrıca işarələnib.',
     tOpera: 'Opera, musiqili dram', tMusical: 'Musiqili komediya, operetta', tBallet: 'Balet', tOrchestral: 'Simfonik, vokal-simfonik',
@@ -97,7 +97,7 @@ const T = {
 <li><b>Yenidən qurmaq:</b> <code>node scripts/composers.mjs</code> (Wikidata), <code>node scripts/people-text.mjs</code> (cümlələr), sonra <code>node scripts/composers-build.mjs</code>.</li></ul>
 <p class="hint">Çatışmazlıqlar: Wikidata-da «birinci balet» kimi iddialar yoxdur, ona görə yalnız İngilis Vikipediyasında yazılanları iddia edirəm: «Leyli və Məcnun» Şərqin ilk operasıdır (1908), Şəfiqə Axundova opera yazan ilk şərqli qadındır («Gəlin qayası», 1972). Ustad–şagird siyahısı bəstəkarlıq siniflərini əhatə edir, özəl dərsləri yox. Bəzi Wikidata əlaqələri istinadsızdır (${s.wd} əlaqədən 8-i istinadlıdır).</p>`,
     foot: (d) => `Mənbə: Wikidata (CC0) və az/ru/en Vikipediya (CC BY-SA, cümlələr qısa sitatdır), kitabxana.az, ${d}. Fayl: <a href="data/composers.json">composers.json</a>.` },
-  ru: { doc: 'Композиторы · Azad Bilik', music: 'Музыка', title: 'Композиторы', sub: 'От Гаджибекова до наших дней',
+  ru: { doc: 'Азербайджанские композиторы: оперы, балеты · Azad Bilik', music: 'Музыка', title: 'Композиторы', sub: 'От Гаджибекова до наших дней',
     lede: (s) => `В 1908 году Узеир Гаджибеков написал оперу «Лейли и Меджнун», первую оперу мусульманского Востока. Здесь ${s.people} композиторов, ${s.works} их сценических и оркестровых произведений (${s.byType.opera} опер, ${s.byType.ballet} балетов, ${s.byType.musical} музыкальных комедий, ${s.byType.orchestral} симфонических), ${s.links} связей «учитель — ученик»; у ${s.withLibrary} произведений либретто или первоисточник есть на <a href="https://kitabxana.az">kitabxana.az</a>. Всё из Wikidata (CC0), связи, извлечённые из текстов, отмечены отдельно.`,
     tlH: 'Премьеры, 1908 — наши дни', tlHint: 'Каждая точка — произведение; выберите. Цвет — поколение композитора. Дата — премьера из Wikidata; если её нет, взята первая указанная дата и это отмечено.',
     tOpera: 'Опера, музыкальная драма', tMusical: 'Музыкальная комедия, оперетта', tBallet: 'Балет', tOrchestral: 'Симфонические, вокально-симфонические',
@@ -118,7 +118,7 @@ const T = {
 <li><b>Пересборка:</b> <code>node scripts/composers.mjs</code> (Wikidata), <code>node scripts/people-text.mjs</code> (предложения), затем <code>node scripts/composers-build.mjs</code>.</li></ul>
 <p class="hint">Оговорки: утверждений вроде «первый балет» в Wikidata нет, поэтому я утверждаю лишь то, что есть в английской Википедии: «Лейли и Меджнун» — первая опера Востока (1908), Шафига Ахундова — первая женщина Востока, написавшая оперу («Невестина башня», 1972). Связи охватывают композиторские классы, но не частные уроки. Часть связей в Wikidata без источника (с источником — 8 из ${s.wd}).</p>`,
     foot: (d) => `Источники: Wikidata (CC0) и az/ru/en Википедия (CC BY-SA, предложения — короткие цитаты), kitabxana.az, ${d}. Файл: <a href="data/composers.json">composers.json</a>.` },
-  en: { doc: 'Composers · Azad Bilik', music: 'Music', title: 'Composers', sub: 'From Hajibeyov to today',
+  en: { doc: 'Azerbaijani composers: operas and ballets · Azad Bilik', music: 'Music', title: 'Composers', sub: 'From Hajibeyov to today',
     lede: (s) => `In 1908 Uzeyir Hajibeyov wrote «Leyli and Majnun», the first opera of the Muslim East. This page holds ${s.people} composers, ${s.works} of their stage and orchestral works (${s.byType.opera} operas, ${s.byType.ballet} ballets, ${s.byType.musical} musical comedies, ${s.byType.orchestral} symphonic pieces) and ${s.links} teacher–student links; for ${s.withLibrary} works the libretto or source text is at <a href="https://kitabxana.az">kitabxana.az</a>. All from Wikidata (CC0); links read from texts are marked apart.`,
     tlH: 'Premieres, 1908 to today', tlHint: 'Each dot is a work; pick one. Colour is the composer\'s generation. The date is Wikidata\'s premiere date; where there is none, the first date on the item is used and marked.',
     tOpera: 'Opera, music drama', tMusical: 'Musical comedy, operetta', tBallet: 'Ballet', tOrchestral: 'Symphonic, vocal-symphonic',

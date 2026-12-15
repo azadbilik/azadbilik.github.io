@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Caz · Azad Bilik</title>
+<title>Azərbaycan cazı: musiqiçilər və tarixi · Azad Bilik</title>
 <meta name="description" content="Azərbaycan cazı: Vaqif Mustafazadədən Aziza Mustafazadəyə, kim kimlə çalıb və kim kimi öyrədib, zaman xətti. Azerbaijani jazz: who played with and taught whom, and a timeline.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -63,7 +63,7 @@
 (() => {
 const { esc, nm, yrs } = MQ;
 const T = {
-  az: { doc: 'Caz · Azad Bilik', music: 'Musiqi', title: 'Caz', sub: 'Muğamdan cazadək',
+  az: { doc: 'Azərbaycan cazı: musiqiçilər və tarixi · Azad Bilik', music: 'Musiqi', title: 'Caz', sub: 'Muğamdan cazadək',
     lede: (s) => `Vaqif Mustafazadə muğamı cazla birləşdirib (muğam-caz); qızı Aziza onu dünyaya tanıtdı, Tofiq Quliyev və Rauf Hacıyev isə daha əvvəl estrada-cazı qurmuşdular. Burada ${s.people} musiqiçi, aralarında ${s.links} əlaqə (${s.wd} Wikidata, ${s.tx} Vikipediya cümləsindən) və Wikidata-da qeyd olunan ${s.albums} albom var. Siyahı tam deyil: Wikidata cazı zəif əhatə edir.`,
     tlH: 'Zaman xətti', tlHint: 'Zolaqlar ömür illəridir. «Albomlar» sırasındakı nöqtələr Wikidata-da tarixli albomlardır (yalnız Əzizə Mustafazadə və Eldar Mansurovunkudur), «Apple Music» sırasındakılar Apple Music kataloqundakı albomlardır: il kataloqdakı nəşrin çıxdığı ildir (çox vaxt köhnə yazının yenidən buraxılışı), yazıldığı il deyil. Festival da nöqtədir. Apple Music sırasında yalnız 2012-yə qədərki nəşrlər var, hamısı şəxsin kartındadır. Seçin.',
     lLife: 'Ömür illəri', lAlbum: 'Albomlar', lApple: 'Apple Music', lEvent: 'Festival', c1: '1930-dək doğulanlar', c2: '1930–1959', c3: '1960-dan sonra',
@@ -77,7 +77,7 @@ const T = {
 <li><b>Tarixlər:</b> albomlar Wikidata-da P175 (ifaçı) və P577 (tarix) ilə, festival isə P571 ilə yazılıb. 1930–60-cı illərin estrada-caz orkestrləri üçün tarixli Wikidata yazısı tapmadım, ona görə zaman xəttində yoxdur.</li>
 <li><b>Yenidən qurmaq:</b> <code>node scripts/jazz.mjs</code>, <code>node scripts/people-text.mjs caz/data/people.json caz/data/jazz.candidates.json both</code>, sonra <code>node scripts/jazz-build.mjs</code>.</li></ul>`,
     foot: (d) => `Mənbə: Wikidata (CC0) və az/ru/en Vikipediya (CC BY-SA, cümlələr qısa sitatdır), ${d}. Fayl: <a href="data/jazz.json">jazz.json</a>.` },
-  ru: { doc: 'Джаз · Azad Bilik', music: 'Музыка', title: 'Джаз', sub: 'От мугама к джазу',
+  ru: { doc: 'Азербайджанский джаз: музыканты и история · Azad Bilik', music: 'Музыка', title: 'Джаз', sub: 'От мугама к джазу',
     lede: (s) => `Вагиф Мустафазаде соединил мугам с джазом (мугам-джаз); его дочь Азиза сделала этот сплав известным миру, а Тофик Кулиев и Рауф Гаджиев ещё раньше создали эстрадный джаз. Здесь ${s.people} музыкантов, ${s.links} связей между ними (${s.wd} из Wikidata, ${s.tx} из предложений Википедии) и ${s.albums} альбомов с датой в Wikidata. Список неполон: Wikidata слабо описывает джаз.`,
     tlH: 'Хронология', tlHint: 'Полосы — годы жизни. Точки в ряду «Альбомы» — альбомы с датой в Wikidata (есть только у Азизы Мустафазаде и Эльдара Мансурова), в ряду «Apple Music» — альбомы каталога Apple Music: год — это год выхода издания в каталоге (часто переиздание старой записи), а не год записи. Фестиваль тоже точка. В ряду Apple Music только издания до 2012 года, все они — в карточке человека. Выберите.',
     lLife: 'Годы жизни', lAlbum: 'Альбомы', lApple: 'Apple Music', lEvent: 'Фестиваль', c1: 'родились до 1930', c2: '1930–1959', c3: 'после 1960',
@@ -91,7 +91,7 @@ const T = {
 <li><b>Даты:</b> альбомы — Wikidata P175 (исполнитель) и P577 (дата), фестиваль — P571. Для эстрадно-джазовых оркестров 1930–60-х датированных записей в Wikidata я не нашёл, поэтому их на хронологии нет.</li>
 <li><b>Пересборка:</b> <code>node scripts/jazz.mjs</code>, <code>node scripts/people-text.mjs caz/data/people.json caz/data/jazz.candidates.json both</code>, затем <code>node scripts/jazz-build.mjs</code>.</li></ul>`,
     foot: (d) => `Источники: Wikidata (CC0) и az/ru/en Википедия (CC BY-SA, предложения — короткие цитаты), ${d}. Файл: <a href="data/jazz.json">jazz.json</a>.` },
-  en: { doc: 'Jazz · Azad Bilik', music: 'Music', title: 'Jazz', sub: 'From mugham to jazz',
+  en: { doc: 'Azerbaijani jazz: musicians and history · Azad Bilik', music: 'Music', title: 'Jazz', sub: 'From mugham to jazz',
     lede: (s) => `Vagif Mustafazadeh fused mugham with jazz (mugham-jazz); his daughter Aziza carried it to the world, and Tofig Guliyev and Rauf Hajiyev had built Soviet-era estrada-jazz before them. Here: ${s.people} musicians, ${s.links} links between them (${s.wd} from Wikidata, ${s.tx} from Wikipedia sentences) and ${s.albums} albums dated on Wikidata. The list is not complete: Wikidata covers jazz thinly.`,
     tlH: 'Timeline', tlHint: 'Bars are lifespans. Dots on the Albums row are albums dated on Wikidata (only Aziza Mustafazadeh and Eldar Mansurov have any); dots on the Apple Music row are albums of the Apple Music catalogue, dated by the release of the edition there, often a reissue of an older recording, not the year it was recorded. The festival is a dot too. The Apple Music row shows releases up to 2012 only; each person\'s card lists all of them. Pick one.',
     lLife: 'Lifespans', lAlbum: 'Albums', lApple: 'Apple Music', lEvent: 'Festival', c1: 'born before 1930', c2: '1930–1959', c3: 'after 1960',

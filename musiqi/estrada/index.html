@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Estrada · Azad Bilik</title>
+<title>Azərbaycan estradası: sovet dövrünün müğənniləri · Azad Bilik</title>
 <meta name="description" content="Sovet dövrü Azərbaycan estradası: Rəşid Behbudov, Müslüm Maqomayev, Şövkət Ələkbərova, Zeynəb Xanlarova, Polad Bülbüloğlu, Qaya. Soviet-era Azerbaijani estrada: singers, ensembles, song composers.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -60,7 +60,7 @@
 (() => {
 const { esc, nm, yrs } = MQ;
 const T = {
-  az: { doc: 'Estrada · Azad Bilik', music: 'Musiqi', title: 'Estrada', sub: 'Sovet dövrü müğənniləri',
+  az: { doc: 'Azərbaycan estradası: sovet dövrünün müğənniləri · Azad Bilik', music: 'Musiqi', title: 'Estrada', sub: 'Sovet dövrü müğənniləri',
     lede: (n) => `Rəşid Behbudov, Bülbül, Müslüm Maqomayev, Şövkət Ələkbərova, Zeynəb Xanlarova, Polad Bülbüloğlu, Qaya kvarteti və mahnılarını yazan bəstəkarlar: əl ilə seçilmiş ${n} ad, Wikidata-dan. Bu, sovet dövrü estradasının tam siyahısı deyil, çıxış nöqtəsidir.`,
     tlH: 'Ömür illəri', tlHint: 'Zolaqlar ömür illəridir (ansambl üçün yaranma ili). Seçin.', lSinger: 'Müğənnilər', lEnsemble: 'Ansambllar', lComposer: 'Mahnı bəstəkarları',
     pick: 'Seçin.', born: 'Doğulub', place: 'Yer', genres: 'Janrlar', awards: 'Təltiflər', read: 'Vikipediya', wd: 'Wikidata', enNote: 'Janr və təltif adları Wikidata-nın ingilis dilindəki adlarıdır.', none: 'Tarix yoxdur',
@@ -71,7 +71,7 @@ const T = {
 <li><b>Yazılar:</b> Commons-un API-si ilə axtarılıb; fayl yalnız lisenziya şablonu «ictimai mülkiyyət», yazı 1976-dan əvvəl və bəstəkar azad olduqda götürülüb. Şübhəli mənşəli yazılar (təsadüfi yükləyənlər, «öz işim» deyilən qorunan mahnılar) rədd edilib. Məşədi Məmməd Fərzəliyevin 1912-ci il «Aşiran» yazısı estrada deyil, erkən yazıdır, lakin bu səhifədə ən yaxın yerdir; digər üç Fərzəliyev yazısının bəstəkarı yoxlanılmayıb, ona görə yoxdur.</li>
 <li><b>Yenidən qurmaq:</b> <code>node scripts/estrada.mjs</code>.</li></ul>`,
     foot: (d) => `Mənbə: Wikidata (CC0), Wikimedia Commons, ${d}. Fayl: <a href="data/estrada.raw.json">estrada.raw.json</a>.` },
-  ru: { doc: 'Эстрада · Azad Bilik', music: 'Музыка', title: 'Эстрада', sub: 'Певцы советской эпохи',
+  ru: { doc: 'Азербайджанская эстрада: певцы советской эпохи · Azad Bilik', music: 'Музыка', title: 'Эстрада', sub: 'Певцы советской эпохи',
     lede: (n) => `Рашид Бейбутов, Бюльбюль, Муслим Магомаев, Шовкет Алекперова, Зейнаб Ханларова, Полад Бюльбюльоглы, квартет «Гая» и авторы их песен: ${n} имён, выбранных вручную, данные из Wikidata. Это не полный список советской эстрады, а отправная точка.`,
     tlH: 'Годы жизни', tlHint: 'Полосы — годы жизни (у ансамбля — год основания). Выберите.', lSinger: 'Певцы', lEnsemble: 'Ансамбли', lComposer: 'Авторы песен',
     pick: 'Выберите.', born: 'Родился', place: 'Место', genres: 'Жанры', awards: 'Награды', read: 'Википедия', wd: 'Wikidata', enNote: 'Названия жанров и наград — английские метки Wikidata.', none: 'Даты нет',
@@ -82,7 +82,7 @@ const T = {
 <li><b>Записи:</b> поиск через API Commons; файл берётся только если шаблон лицензии — общественное достояние, запись до 1976 года и композитор свободен. Записи сомнительного происхождения (случайные загрузчики, защищённые песни «own work») отклонены. «Аширан» Машади Мамеда Фарзалиева (1912) — не эстрада, а ранняя запись, но ближе всего к теме; у трёх других записей Фарзалиева композитор не проверен, поэтому их нет.</li>
 <li><b>Пересборка:</b> <code>node scripts/estrada.mjs</code>.</li></ul>`,
     foot: (d) => `Источники: Wikidata (CC0), Wikimedia Commons, ${d}. Файл: <a href="data/estrada.raw.json">estrada.raw.json</a>.` },
-  en: { doc: 'Estrada · Azad Bilik', music: 'Music', title: 'Estrada', sub: 'Soviet-era singers',
+  en: { doc: 'Azerbaijani estrada: singers of the Soviet era · Azad Bilik', music: 'Music', title: 'Estrada', sub: 'Soviet-era singers',
     lede: (n) => `Rashid Behbudov, Bulbul, Muslim Magomayev, Shovkat Alakbarova, Zeynab Khanlarova, Polad Bulbuloglu, the Gaya quartet and the composers of their songs: ${n} names chosen by hand, data from Wikidata. This is a starting point, not a full list of Soviet-era estrada.`,
     tlH: 'Lifespans', tlHint: 'Bars are lifespans (for an ensemble, the year it was founded). Pick one.', lSinger: 'Singers', lEnsemble: 'Ensembles', lComposer: 'Song composers',
     pick: 'Pick one.', born: 'Born', place: 'Place', genres: 'Genres', awards: 'Awards', read: 'Wikipedia', wd: 'Wikidata', enNote: 'Genre and award names are Wikidata\'s English labels.', none: 'No dates',

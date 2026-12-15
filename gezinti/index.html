@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Gəzinti · Azad Bilik</title>
+<title>Azərbaycanın tarixi yerləri: gəzinti xəritələri · Azad Bilik</title>
 <meta name="description" content="Azərbaycanın tarixi yerlərində gəzintilər: abidələr xəritədə, marşrutlar küçələrlə. Walks through Azerbaijan's historic places: monuments on the map, routes along the streets.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -183,7 +183,7 @@
 <script>
   function apply(l) {
     document.documentElement.lang = l;
-    document.title = { az: 'Gəzinti', ru: 'Прогулки', en: 'Walks' }[l] + ' · Azad Bilik';
+    document.title = { az: 'Azərbaycanın tarixi yerləri: gəzinti xəritələri', ru: 'Исторические места Азербайджана: карты прогулок', en: 'Historic places of Azerbaijan: walking maps' }[l] + ' · Azad Bilik';
     document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
     document.querySelectorAll('[data-kx]').forEach((a) => a.href = `https://kitabxana.az${l === 'az' ? '' : '/' + l}`);
     document.querySelectorAll('[data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (l === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', l); a.href = u.pathname + u.search; });

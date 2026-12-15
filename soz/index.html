@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Söz ehtiyatı · Azad Bilik</title>
+<title>Şairlərin söz ehtiyatı: kim neçə söz işlədir · Azad Bilik</title>
 <meta name="description" content="Şairlər neçə fərqli söz işlədir: kitabxana.az-dakı şairlərin ilk 10 000 şeir sözü, azərbaycanca və farsca ayrıca. How many different words a poet uses, in the first 10,000 words of their verse.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -233,7 +233,7 @@ const nf = (v, d = 0) => {
 };
 const pct = (v) => `${nf(v * 100)}%`;
 const T = {
-  az: { doc: 'Söz ehtiyatı · Azad Bilik', title: 'Söz ehtiyatı', sub: 'Şair neçə fərqli söz işlədir?', library: 'Kitabxana',
+  az: { doc: 'Şairlərin söz ehtiyatı: kim neçə söz işlədir · Azad Bilik', title: 'Söz ehtiyatı', sub: 'Şair neçə fərqli söz işlədir?', library: 'Kitabxana',
     lede: (n, r, p, r2, p2) => `Hər şairin şeirlərindən ilk ${n} söz götürülüb və bu sözlərin neçəsinin fərqli olduğu sayılıb. Kitabxana.az-da azərbaycanca şeiri olan ${p} şairdən ${r}-nin, farsca şeiri olan ${p2} şairdən ${r2}-nin bu qədər mətni var. Hər nöqtə bir şairdir.`,
     chartH: 'Şairlər fərqli sözlərin sayına görə', vSwarm: 'Fərqli sözlər', vLoan: 'Ərəb-fars sözləri',
     xAxis: (n) => `fərqli söz, ilk ${n} sözdə →`, yAxis: 'ərəb-fars sözlərinin payı (təxmini) →',
@@ -258,7 +258,7 @@ const T = {
 <li><b>Farsca şeirlər</b> (Nizami, Xaqani, Saib, Füzulinin farsca divanı və b., mətnlər əsasən Ganjoor-dandır) eyni qayda ilə, amma ayrıca sayılır: ${p2} şairdən ${r2}-si sıralanır. Söz ərəb qrafikasının hərfləridir; iki cür yazılan hərflər birləşdirilir (ي → ی, ك → ک, ة → ه, أ إ آ → ا, ؤ → و), hərəkələr və tətvil atılır, ZWNJ sözü birləşdirir («می‌رود» bir sözdür). Farsca sözə azərbaycancadakından az şəkilçi qoşulur, ona görə rəqəmlər aşağıdır və iki dil müqayisə olunmur. Ərəb-fars sözləri ölçüsü farscaya tətbiq olunmur.</li></ol>
 <p><b>Ehtiyatla oxuyun.</b> Mətnlərin çoxu kitab skanlarından tanınıb (OCR) və yoxlanılıb, amma tanınma səhvləri qalıbsa, hər biri «yeni söz» sayılır. Köhnə yazılışlar («mənüm», «niçe», «kıla») və bəzi mətnlərdə itən hərflər («gunəş», «urək») da fərqli sözləri artırır. Klassiklərin nümunəsi çox vaxt qəzəllərdən, müasirlərinki sərbəst şeirdən ibarətdir: janr da rəqəmə təsir edir. Fərq bir neçə yüz sözdürsə, sıralama dəqiq deyil.</p>`,
     foot: (d) => `Məlumat: kitabxana.az, ${d}. Hesablama skripti və məlumat faylı: <a href="data/vocab.json">vocab.json</a>. İstənilən məqsəd üçün sərbəstdir.` },
-  ru: { doc: 'Словарный запас · Azad Bilik', title: 'Словарный запас', sub: 'Сколько разных слов у поэта?', library: 'Библиотека',
+  ru: { doc: 'Словарный запас поэтов: кто сколько слов знал · Azad Bilik', title: 'Словарный запас', sub: 'Сколько разных слов у поэта?', library: 'Библиотека',
     lede: (n, r, p, r2, p2) => `Из стихов каждого поэта взяты первые ${n} слов и подсчитано, сколько среди них разных. На kitabxana.az столько текста набирается у ${r} из ${p} поэтов, писавших на азербайджанском, и у ${r2} из ${p2} — на персидском. Каждая точка — поэт.`,
     chartH: 'Поэты по числу разных слов', vSwarm: 'Разные слова', vLoan: 'Арабские и персидские',
     xAxis: (n) => `разных слов в первых ${n} →`, yAxis: 'доля арабских и персидских слов (примерно) →',
@@ -283,7 +283,7 @@ const T = {
 <li><b>Стихи на персидском</b> (Низами, Хагани, Саиб, персидский диван Физули и др., тексты в основном с Ganjoor) считаются так же, но отдельно: ранжированы ${r2} из ${p2} поэтов. Слово — буквы арабского письма; буквы, которые пишут двумя способами, сведены к одной (ي → ی, ك → ک, ة → ه, أ إ آ → ا, ؤ → و), огласовки и татвил убраны, ZWNJ соединяет слово («می‌رود» — одно слово). Персидские слова присоединяют меньше аффиксов, чем азербайджанские, поэтому числа ниже и языки не сравниваются. Доля арабских и персидских слов для персидского не считается.</li></ol>
 <p><b>Читайте с оговорками.</b> Многие тексты распознаны со сканов (OCR) и вычитаны, но каждая оставшаяся ошибка считается «новым словом». Старые написания («mənüm», «niçe», «kıla») и потерянные в некоторых текстах буквы («gunəş», «urək») тоже прибавляют разные слова. У классиков выборка обычно состоит из газелей, у современных — из свободного стиха: жанр тоже влияет. Разница в пару сотен слов — не точное место.</p>`,
     foot: (d) => `Данные: kitabxana.az, ${d}. Файл данных: <a href="data/vocab.json">vocab.json</a>. Свободно для любых целей.` },
-  en: { doc: "Poets' vocabulary · Azad Bilik", title: "Poets' vocabulary", sub: 'How many different words does a poet use?', library: 'Library',
+  en: { doc: 'Poets’ vocabulary: who uses the most words · Azad Bilik', title: "Poets' vocabulary", sub: 'How many different words does a poet use?', library: 'Library',
     lede: (n, r, p, r2, p2) => `We took the first ${n} words of each poet's verse and counted how many of them are different. On kitabxana.az, ${r} of ${p} poets with verse in Azerbaijani have that much text, and ${r2} of ${p2} with verse in Persian. Each dot is a poet.`,
     chartH: 'Poets by number of different words', vSwarm: 'Different words', vLoan: 'Arabic & Persian',
     xAxis: (n) => `different words in the first ${n} →`, yAxis: 'share of Arabic and Persian words (approx.) →',

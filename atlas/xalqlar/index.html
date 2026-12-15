@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Xalqlar və dillər · Azad Bilik</title>
+<title>Azərbaycanın xalqları və dilləri: xəritə · Azad Bilik</title>
 <meta name="description" content="Azərbaycanın xalqları və dilləri rayonlar üzrə, siyahıyaalmalara görə: ləzgilər, talışlar, avarlar, saxurlar, udinlər, tatlar, qırızlar, buduqlar, xınalıqlılar. Peoples and languages of Azerbaijan by district.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -101,17 +101,17 @@ let lang = (() => {
 const LI = { az: 0, ru: 1, en: 2 };
 const nf = () => new Intl.NumberFormat({ az: 'ru-RU', ru: 'ru-RU', en: 'en-GB' }[lang]);
 const T = {
-  az: { doc: 'Xalqlar və dillər · Azad Bilik', title: 'Xalqlar və dillər', sub: 'Azərbaycanın xalqları rayonlar üzrə', peoples: 'Xalqlar', all: 'hamısı', dot: (n) => `1 nöqtə = ${n} nəfər`, azerbaijanis: 'Azərbaycanlılar',
+  az: { doc: 'Azərbaycanın xalqları və dilləri: xəritə · Azad Bilik', title: 'Xalqlar və dillər', sub: 'Azərbaycanın xalqları rayonlar üzrə', peoples: 'Xalqlar', all: 'hamısı', dot: (n) => `1 nöqtə = ${n} nəfər`, azerbaijanis: 'Azərbaycanlılar',
     language: 'Dil', family: 'Ailə', status: 'UNESCO', scripts: 'Əlifba', unesco: ['', 'təhlükəsiz', 'həssas', 'təhlükə altında', 'ciddi təhlükə altında', 'kritik təhlükə altında', 'ölü'],
     inRep: 'Respublikada', where: 'Ən çox yaşadığı rayonlar', back: '← Bütün xalqlar', people: 'Xalq', count: 'Sayı', share: 'Payı', total: (n) => `${n} nəfər`, notCounted: 'bu siyahıyaalmada rayon üzrə sayılmayıb', nodata: 'bu siyahıyaalmada rəqəm yoxdur', click: 'Rayona basın: tərkibi',
     tip: (n, p) => `${n} · ${p}`, others: 'digərləri',
     note: 'Rəqəmlər rəsmi siyahıyaalmalardandır (1979, 1999, 2009, 2019), hər rayon üzrə. Hər nöqtə 200 nəfərdir və rayonun yaşayış məntəqələri arasında təsadüfi qoyulub (GeoNames): rayonun hansı kəndində kimin yaşadığını siyahıyaalma demir. Xınalıqlılar, buduqlular, qrızlar, udinlər və Qırmızı Qəsəbənin yəhudiləri öz kəndlərində göstərilir. Sovet siyahıyaalmalarında talışların çoxu azərbaycanlı kimi yazılıb; qrızlar, buduqlular, xınalıqlılar yalnız 2009-dan ayrıca sayılır; ingiloylar 2019-a qədər gürcülərlə birdir. Dillərin vəziyyəti UNESCO-nun şkalası ilə, Wikidata-dan.' },
-  ru: { doc: 'Народы и языки · Azad Bilik', title: 'Народы и языки', sub: 'Народы Азербайджана по районам', peoples: 'Народы', all: 'все', dot: (n) => `1 точка = ${n} чел.`, azerbaijanis: 'Азербайджанцы',
+  ru: { doc: 'Народы и языки Азербайджана: карта · Azad Bilik', title: 'Народы и языки', sub: 'Народы Азербайджана по районам', peoples: 'Народы', all: 'все', dot: (n) => `1 точка = ${n} чел.`, azerbaijanis: 'Азербайджанцы',
     language: 'Язык', family: 'Семья', status: 'ЮНЕСКО', scripts: 'Письменность', unesco: ['', 'вне опасности', 'уязвимый', 'под угрозой', 'в серьёзной опасности', 'в критическом состоянии', 'вымерший'],
     inRep: 'В республике', where: 'Районы, где их больше всего', back: '← Все народы', people: 'Народ', count: 'Число', share: 'Доля', total: (n) => `${n} чел.`, notCounted: 'в эту перепись по районам не учитывались', nodata: 'нет цифр в эту перепись', click: 'Нажмите на район: состав',
     tip: (n, p) => `${n} · ${p}`, others: 'прочие',
     note: 'Цифры — официальные переписи (1979, 1999, 2009, 2019) по районам. Каждая точка — 200 человек, размещена случайно среди населённых пунктов района (GeoNames): в каком селе кто живёт, перепись не сообщает. Хиналугцы, будухи, крызы, удины и евреи Красной Слободы показаны в своих сёлах. В советских переписях большинство талышей записаны азербайджанцами; крызы, будухи, хиналугцы учитываются отдельно лишь с 2009 г.; ингилойцы до 2019 г. — вместе с грузинами. Положение языков — по шкале ЮНЕСКО, из Викиданных.' },
-  en: { doc: 'Peoples and languages · Azad Bilik', title: 'Peoples and languages', sub: 'The peoples of Azerbaijan, district by district', peoples: 'Peoples', all: 'all', dot: (n) => `1 dot = ${n} people`, azerbaijanis: 'Azerbaijanis',
+  en: { doc: 'Peoples and languages of Azerbaijan: a map · Azad Bilik', title: 'Peoples and languages', sub: 'The peoples of Azerbaijan, district by district', peoples: 'Peoples', all: 'all', dot: (n) => `1 dot = ${n} people`, azerbaijanis: 'Azerbaijanis',
     language: 'Language', family: 'Family', status: 'UNESCO', scripts: 'Script', unesco: ['', 'safe', 'vulnerable', 'definitely endangered', 'severely endangered', 'critically endangered', 'extinct'],
     inRep: 'In the Republic', where: 'Where most live', back: '← All peoples', people: 'People', count: 'Number', share: 'Share', total: (n) => `${n} people`, notCounted: 'not counted by district at this census', nodata: 'no figure at this census', click: 'Click a district for its makeup',
     tip: (n, p) => `${n} · ${p}`, others: 'others',

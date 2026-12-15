@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Ədəbiyyat qalaktikası · Azad Bilik</title>
+<title>Azərbaycan ədəbiyyatı qalaktikası: oxşar əsərlər · Azad Bilik</title>
 <meta name="description" content="Kitabxana.az-dakı 50 000 əsərin hamısı bir nöqtə kimi: mətni oxşar olanlar yan-yana. All 50,000 works of the library as one point each, neighbours read alike.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -152,7 +152,7 @@ let lang = (() => {
 const nf = (v) => { const s = new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-GB').format(v); return lang === 'az' ? s.replace(/[,.]/g, (c) => (c === ',' ? ' ' : ',')) : s; };
 
 const T = {
-  az: { doc: 'Ədəbiyyat qalaktikası · Azad Bilik', title: 'Ədəbiyyat qalaktikası', library: 'Kitabxana', loading: 'Qalaktika yüklənir…',
+  az: { doc: 'Azərbaycan ədəbiyyatı qalaktikası: oxşar əsərlər · Azad Bilik', title: 'Ədəbiyyat qalaktikası', library: 'Kitabxana', loading: 'Qalaktika yüklənir…',
     lede: (n) => `Kitabxana.az-dakı ${n} əsərin hər biri bir nöqtədir. Mətni oxşar olanlar bir-birinin yanındadır: şeir şeirin, tərcümə öz orijinalının, nəsr nəsrin.`,
     find: 'Müəllif və ya əsər axtar…', colour: 'Rəng', mCentury: 'Əsr', mAuthor: 'Müəllif', mGenre: 'Janr', mLang: 'Dil',
     timeLbl: 'Zaman: bu ilə qədər yazılanlar', timeAll: 'hamısı', play: 'Oynat', pause: 'Dayandır',
@@ -166,7 +166,7 @@ const T = {
     langs: ['Azərbaycan (latın)', 'Fars', 'Azərbaycan (ərəb əlifbası)', 'Rus', 'Alman', 'Ərəb', 'İngilis', 'Türk', 'Azərbaycan (kiril)'],
     controls: 'Parametrlər', collapse: 'Parametrlər', alt: (n) => `${n} əsərin oxşarlığa görə düzülmüş nöqtə buludu; müəllif və ya əsər axtarmaq üçün sahədən istifadə edin.`,
     foot: (d) => `Oxşarlıq: BAAI/bge-m3 · UMAP · ${d}`, srcNote: 'tərcümə' },
-  ru: { doc: 'Литературная галактика · Azad Bilik', title: 'Литературная галактика', library: 'Библиотека', loading: 'Галактика загружается…',
+  ru: { doc: 'Галактика азербайджанской литературы · Azad Bilik', title: 'Литературная галактика', library: 'Библиотека', loading: 'Галактика загружается…',
     lede: (n) => `Каждое из ${n} произведений Китабханы: одна точка. Тексты, похожие друг на друга, лежат рядом: стихи к стихам, перевод у своего оригинала, проза к прозе.`,
     find: 'Автор или произведение…', colour: 'Цвет', mCentury: 'Век', mAuthor: 'Автор', mGenre: 'Жанр', mLang: 'Язык',
     timeLbl: 'Время: написанное до этого года', timeAll: 'всё', play: 'Играть', pause: 'Пауза',
@@ -180,7 +180,7 @@ const T = {
     langs: ['Азербайджанский (латиница)', 'Персидский', 'Азербайджанский (арабица)', 'Русский', 'Немецкий', 'Арабский', 'Английский', 'Турецкий', 'Азербайджанский (кириллица)'],
     controls: 'Настройки', collapse: 'Настройки', alt: (n) => `Облако из ${n} точек-произведений, расставленных по сходству текстов; используйте поиск по автору или названию.`,
     foot: (d) => `Сходство: BAAI/bge-m3 · UMAP · ${d}`, srcNote: 'перевод' },
-  en: { doc: 'The literature galaxy · Azad Bilik', title: 'The literature galaxy', library: 'Library', loading: 'Loading the galaxy…',
+  en: { doc: 'A galaxy of Azerbaijani literature · Azad Bilik', title: 'The literature galaxy', library: 'Library', loading: 'Loading the galaxy…',
     lede: (n) => `Each of the library's ${n} works is a point. Texts that read alike sit together: verse beside verse, a translation by its original, prose with prose.`,
     find: 'Search an author or a title…', colour: 'Colour', mCentury: 'Century', mAuthor: 'Author', mGenre: 'Genre', mLang: 'Language',
     timeLbl: 'Time: works written up to this year', timeAll: 'all', play: 'Play', pause: 'Pause',

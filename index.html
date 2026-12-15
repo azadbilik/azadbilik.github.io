@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Azad Bilik</title>
-<meta name="description" content="Azərbaycan mədəniyyəti və tarixi haqqında açıq bilik. Open knowledge about Azerbaijani culture and history.">
+<title>Azad Bilik: Azərbaycan mədəniyyəti və tarixi, açıq bilik</title>
+<meta name="description" content="Azərbaycan mədəniyyəti və tarixi haqqında açıq bilik: kitabxana, tarixi xəritələr, musiqi, miniatürlər, arxiv. Open knowledge about Azerbaijani culture and history: maps, music, miniatures, archives.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://azadbilik.org/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://azadbilik.org/#org", "name": "Azad Bilik", "url": "https://azadbilik.org/", "logo": "https://azadbilik.org/apple-touch-icon.png", "email": "hello@azadbilik.org", "sameAs": ["https://github.com/azadbilik"]}, {"@type": "WebSite", "@id": "https://azadbilik.org/#site", "name": "Azad Bilik", "url": "https://azadbilik.org/", "inLanguage": ["az", "ru", "en"], "publisher": {"@id": "https://azadbilik.org/#org"}, "hasPart": {"@type": "WebSite", "name": "Kitabxana.az", "url": "https://kitabxana.az"}}]}</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://azadbilik.org/">
 <meta property="og:title" content="Azad Bilik">
@@ -161,9 +162,10 @@
   </footer>
 </div>
 <script>
-  const T = { az: ['Azad Bilik', 'Azərbaycan mədəniyyəti və tarixi haqqında açıq bilik.'], ru: ['Azad Bilik', 'Открытые знания об азербайджанской культуре и истории.'], en: ['Azad Bilik', 'Open knowledge about Azerbaijani culture and history.'] };
+  const T = { az: ['Azad Bilik: Azərbaycan mədəniyyəti və tarixi, açıq bilik', 'Azərbaycan mədəniyyəti və tarixi haqqında açıq bilik: kitabxana, tarixi xəritələr, musiqi, miniatürlər, arxiv.'], ru: ['Azad Bilik: культура и история Азербайджана', 'Открытые знания об азербайджанской культуре и истории: библиотека, исторические карты, музыка, миниатюры, архив.'], en: ['Azad Bilik: Azerbaijani culture and history', 'Open knowledge about Azerbaijani culture and history: a library, historical maps, music, miniatures, an archive.'] };
   function apply(l) {
     document.documentElement.lang = l;
+    document.title = T[l][0];
     document.querySelector('meta[name="description"]').content = T[l][1];
     document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
     document.querySelectorAll('[data-kx]').forEach((a) => a.href = `https://kitabxana.az${l === 'az' ? '' : '/' + l}`);

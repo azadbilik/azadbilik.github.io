@@ -1,0 +1,7 @@
+# Project pages (xerite, qalereya) share this host, so this file speaks for them too
+User-agent: *
+Disallow: /admin/
+Disallow: /og.html
+Disallow: /qalereya/og.html
+
+Sitemap: https://azadbilik.org/sitemap.xml

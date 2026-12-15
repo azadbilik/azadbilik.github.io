@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
 <link rel="stylesheet" href="/shared/graph.css">
-<title>Elm şəbəkəsi · Azad Bilik</title>
+<title>Azərbaycan elmi: əməkdaşlıq şəbəkəsi · Azad Bilik</title>
 <meta name="description" content="Azərbaycan elminin əməkdaşlıq şəbəkəsi: OpenAlex-də Azərbaycan təşkilatı göstərilən işlər, tərəfdaş ölkələr, təşkilatlar, tədqiqatçılar, sahələr. Azerbaijan's science network from OpenAlex (CC0).">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -300,7 +300,7 @@ const pc = (v, d = 0) => nf(v * 100, d) + '%';
 const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[əƏ]/g, 'e').replace(/ı/g, 'i').replace(/ß/g, 'ss');
 
 const T = {
-az: { doc: 'Elm şəbəkəsi · Azad Bilik', title: 'Elm şəbəkəsi', sub: 'Azərbaycan elmi kimlərlə birgə yazır?', years: 'İllər', tAll: 'Bütün işlər', tSmall: '≤ 20 müəllif',
+az: { doc: 'Azərbaycan elmi: əməkdaşlıq şəbəkəsi · Azad Bilik', title: 'Elm şəbəkəsi', sub: 'Azərbaycan elmi kimlərlə birgə yazır?', years: 'İllər', tAll: 'Bütün işlər', tSmall: '≤ 20 müəllif',
   nCountries: 'Ölkələr', nInst: 'Təşkilatlar', nPeople: 'Tədqiqatçılar', nFields: 'Sahələr', nData: 'Məlumat', all: 'Hamısı',
   dom: ['Fiziki elmlər', 'Həyat elmləri', 'İctimai elmlər', 'Sağlamlıq elmləri'],
   lede: (d) => `OpenAlex-də (CC0) müəlliflərindən ən azı biri Azərbaycandakı təşkilatla əlaqələndirilmiş ${d.works} iş. Bu səhifə həmin işlərin kimlərlə birgə yazıldığını göstərir: ölkələr, təşkilatlar, tədqiqatçılar, sahələr. Rəqəmlər OpenAlex-in avtomatik oxuduğu məlumata əsaslanır və qiymətləndirmə deyil, təsvirdir; “Məlumat” bölməsində məhdudiyyətlər var.`,
@@ -335,7 +335,7 @@ az: { doc: 'Elm şəbəkəsi · Azad Bilik', title: 'Elm şəbəkəsi', sub: 'Az
     `İstinad sayları OpenAlex-dəndir və yalnız OpenAlex-in tanıdığı işləri sayır; Google Scholar-dan az, Scopus-dan fərqli ola bilər. Sahələr arasında istinad adəti çox fərqlidir. Burada sıralama yoxdur: say yalnız tədqiqatçının kartında, 25-dək müəllifli işləri üzrə göstərilir.`,
   ],
   foot: (g, n) => `Məlumat: <a href="https://openalex.org">OpenAlex</a> (CC0), ${g} tarixində alınıb, ${n} iş. Təşkilat-il cədvəli: <a href="data/institution-years.csv">institution-years.csv</a>. Mənbələr, üsul və yenidən qurma: <a href="https://github.com/azadbilik/azadbilik.github.io/tree/main/sebeke/elm">README</a>. Azad Bilik: açıq, CC0.` },
-ru: { doc: 'Сеть науки · Azad Bilik', title: 'Сеть науки', sub: 'С кем пишет азербайджанская наука?', years: 'Годы', tAll: 'Все работы', tSmall: '≤ 20 авторов',
+ru: { doc: 'Наука Азербайджана: сеть соавторства · Azad Bilik', title: 'Сеть науки', sub: 'С кем пишет азербайджанская наука?', years: 'Годы', tAll: 'Все работы', tSmall: '≤ 20 авторов',
   nCountries: 'Страны', nInst: 'Организации', nPeople: 'Исследователи', nFields: 'Области', nData: 'Данные', all: 'Все',
   dom: ['Физические науки', 'Науки о жизни', 'Общественные науки', 'Науки о здоровье'],
   lede: (d) => `${d.works} работ в OpenAlex (CC0), у которых хотя бы один автор связан с организацией в Азербайджане. Страница показывает, с кем эти работы написаны: страны, организации, исследователи, области. Цифры опираются на автоматический разбор OpenAlex и описывают, а не оценивают; ограничения описаны в разделе «Данные».`,
@@ -370,7 +370,7 @@ ru: { doc: 'Сеть науки · Azad Bilik', title: 'Сеть науки', su
     `Число цитирований — из OpenAlex и учитывает только работы, известные OpenAlex; оно может быть меньше, чем в Google Scholar, и отличаться от Scopus. Обычаи цитирования сильно различаются между областями. Рейтинга здесь нет: число показано только в карточке исследователя, по работам до 25 авторов.`,
   ],
   foot: (g, n) => `Данные: <a href="https://openalex.org">OpenAlex</a> (CC0), получены ${g}, ${n} работ. Таблица «организация-год»: <a href="data/institution-years.csv">institution-years.csv</a>. Источники, метод, пересборка: <a href="https://github.com/azadbilik/azadbilik.github.io/tree/main/sebeke/elm">README</a>. Azad Bilik: открыто, CC0.` },
-en: { doc: 'Science network · Azad Bilik', title: 'Science network', sub: 'Who does Azerbaijani research co-author with?', years: 'Years', tAll: 'All works', tSmall: '≤ 20 authors',
+en: { doc: 'Science in Azerbaijan: the collaboration network · Azad Bilik', title: 'Science network', sub: 'Who does Azerbaijani research co-author with?', years: 'Years', tAll: 'All works', tSmall: '≤ 20 authors',
   nCountries: 'Countries', nInst: 'Institutions', nPeople: 'Researchers', nFields: 'Fields', nData: 'Data', all: 'All',
   dom: ['Physical Sciences', 'Life Sciences', 'Social Sciences', 'Health Sciences'],
   lede: (d) => `${d.works} works in OpenAlex (CC0) with at least one author linked to an institution in Azerbaijan. This page shows who they are written with: countries, institutions, researchers, fields. The figures rest on OpenAlex's automatic parsing and describe rather than judge; the Data section lists the limits.`,

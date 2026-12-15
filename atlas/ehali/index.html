@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Əhali · Azad Bilik</title>
+<title>Azərbaycan əhalisi rayonlar üzrə, 1939–2019 · Azad Bilik</title>
 <meta name="description" content="Tarixi Azərbaycanın əhalisi siyahıyaalmalar üzrə, 1939–2019: Azərbaycan Respublikasının rayonları və İranın dörd Azərbaycan ostanının şəhristanları. Population of historical Azerbaijan by census.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -117,21 +117,21 @@ let lang = (() => {
 })();
 const nf = () => new Intl.NumberFormat({ az: 'ru-RU', ru: 'ru-RU', en: 'en-GB' }[lang]);
 const T = {
-  az: { doc: 'Əhali · Azad Bilik', title: 'Əhali', sub: 'Tarixi Azərbaycan siyahıyaalmalar üzrə', maps: 'Xəritələr',
+  az: { doc: 'Azərbaycan əhalisi rayonlar üzrə, 1939–2019 · Azad Bilik', title: 'Əhali', sub: 'Tarixi Azərbaycan siyahıyaalmalar üzrə', maps: 'Xəritələr',
     terrain: '3D: hündürlük sıxlığı göstərir',
     pop: 'Əhali', density: 'Sıxlıq', change: 'Dəyişmə', perKm: 'nəfər/km²', since: (y) => `${y}-dən bəri`,
     az: 'Azərbaycan Respublikası', ir: 'İran Azərbaycanı', irNote: 'Şərqi və Qərbi Azərbaycan, Ərdəbil, Zəncan ostanları',
     onMap: (n, m) => `xəritədə ${m} bölgədən ${n}-i`, lastKnown: (y) => `son məlum rəqəm: ${y}`, carriedNote: 'son məlum rəqəm (bu il yoxdur)', find: 'Rayon və ya şəhristan axtar…', play: 'Siyahıyaalmaları ardıcıl göstər', pause: 'Dayandır', base: 'müqayisə:', rankIn: (k, n) => `${n} bölgə arasında ${k}-ci`, peak: (y) => `ən çox ${y}-də`, round: (a, i) => `Azərbaycan ${a} · İran ${i}`, top: 'Ən çox', back: '← Bütün bölgələr',
     year: 'İl', people: 'Əhali', chg: 'Dəyişmə', src: 'mənbə', area: (k) => `${k} km²`, nodata: 'məlumat yoxdur', city: 'şəhər',
     note: 'Siyahıyaalmalar iki ölkədə fərqli illərdə keçirilib; xəritə onları yaxın illər üzrə cütləşdirir. Sərhədlər bugünküdür. Siyahıyaalmada rəqəmi olmayan bölgə son məlum rəqəmlə, solğun göstərilir; hələ heç rəqəmi olmayan boş qalır. Rəqəmlər rəsmi siyahıyaalma nəticələridir, hər biri öz mənbəyi ilə.' },
-  ru: { doc: 'Население · Azad Bilik', title: 'Население', sub: 'Исторический Азербайджан по переписям', maps: 'Карты',
+  ru: { doc: 'Население Азербайджана по районам, 1939–2019 · Azad Bilik', title: 'Население', sub: 'Исторический Азербайджан по переписям', maps: 'Карты',
     terrain: '3D: высота — плотность населения',
     pop: 'Население', density: 'Плотность', change: 'Изменение', perKm: 'чел./км²', since: (y) => `с ${y} г.`,
     az: 'Азербайджанская Республика', ir: 'Иранский Азербайджан', irNote: 'останы Восточный и Западный Азербайджан, Ардебиль, Зенджан',
     onMap: (n, m) => `на карте ${n} из ${m} единиц`, lastKnown: (y) => `последняя известная цифра: ${y}`, carriedNote: 'последняя известная цифра (за этот год нет)', find: 'Найти район или шахрестан…', play: 'Показать переписи по очереди', pause: 'Пауза', base: 'сравнить с:', rankIn: (k, n) => `${k}-е место из ${n}`, peak: (y) => `больше всего в ${y}`, round: (a, i) => `Азербайджан ${a} · Иран ${i}`, top: 'Крупнейшие', back: '← Все единицы',
     year: 'Год', people: 'Население', chg: 'Изменение', src: 'источник', area: (k) => `${k} км²`, nodata: 'нет данных', city: 'город',
     note: 'Переписи в двух странах проходили в разные годы; карта соединяет их по близким годам. Границы — нынешние. Единица без цифры в этой переписи показана бледно, с последней известной цифрой; та, у которой цифр ещё нет, остаётся пустой. Цифры — официальные итоги переписей, у каждой указан источник.' },
-  en: { doc: 'Population · Azad Bilik', title: 'Population', sub: 'Historical Azerbaijan, census by census', maps: 'Maps',
+  en: { doc: 'Population of Azerbaijan by district, 1939–2019 · Azad Bilik', title: 'Population', sub: 'Historical Azerbaijan, census by census', maps: 'Maps',
     terrain: '3D: height shows people per km²',
     pop: 'Population', density: 'Density', change: 'Change', perKm: 'people/km²', since: (y) => `since ${y}`,
     az: 'Republic of Azerbaijan', ir: 'Iranian Azerbaijan', irNote: 'East and West Azerbaijan, Ardabil and Zanjan provinces',

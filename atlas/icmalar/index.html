@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>İcmalar · Azad Bilik</title>
+<title>Azərbaycanlılar Gürcüstan, Dağıstan və Ermənistanda · Azad Bilik</title>
 <meta name="description" content="Respublikadan kənarda azərbaycanlılar: Gürcüstan (Borçalı), Dağıstan (Dərbənd), Ermənistan, siyahıyaalmalar üzrə, 1926–2021. Azerbaijani communities beyond the Republic, census by census.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -123,19 +123,19 @@ let lang = (() => {
 })();
 const nf = () => new Intl.NumberFormat({ az: 'ru-RU', ru: 'ru-RU', en: 'en-GB' }[lang]);
 const T = {
-  az: { doc: 'İcmalar · Azad Bilik', title: 'İcmalar', sub: 'Respublikadan kənarda azərbaycanlılar', share: 'Payı', count: 'Sayı',
+  az: { doc: 'Azərbaycanlılar Gürcüstan, Dağıstan və Ermənistanda · Azad Bilik', title: 'İcmalar', sub: 'Respublikadan kənarda azərbaycanlılar', share: 'Payı', count: 'Sayı',
     geo: 'Gürcüstan', dag: 'Dağıstan', arm: 'Ermənistan', of: (a, t) => `${a} azərbaycanlı · əhalinin ${t}`, ofTotal: 'əhalinin',
     round: (r) => `Siyahıyaalma: ${r}`, back: '← Bütün icmalar', find: 'Rayon axtar…', play: 'Siyahıyaalmaları ardıcıl göstər', pause: 'Dayandır',
     year: 'İl', az: 'Azərbaycanlı', pct: 'Payı', src: 'mənbə', nodata: 'məlumat yoxdur', born: 'Burada doğulanlar:', bornIn: { geo: 'Gürcüstanda doğulanlar:', dag: 'Dağıstanda doğulanlar:', arm: 'Ermənistanda doğulanlar:' }, more: (n) => `və daha ${n}`,
     show: 'Xəritədə göstər', lastKnown: (y) => `son məlum rəqəm: ${y}`, carriedNote: 'son məlum rəqəm (bu il yoxdur)', goneShort: '0: 1988–1991-də qovulublar', notCounted: 'bu il bölgə üzrə sayılmayıb',
     note: 'Rəqəmlər rəsmi siyahıyaalmalardandır (1926-da «türklər»), hər biri öz mənbəyi ilə; rəqəmi olmayan siyahıyaalmada rayon son məlum rəqəmlə, solğun göstərilir. Ermənistanda 1991-dən sonra azərbaycanlı qalmayıb. Sovet Ermənistanının rayonları üzrə yalnız 1939-un rəqəmləri əlçatandır; ümumi saylar bütün illər üçündür. İranda etnik siyahıyaalma aparılmır. Doğulanlar ədəbiyyat xəritəsindəndir.' },
-  ru: { doc: 'Общины · Azad Bilik', title: 'Общины', sub: 'Азербайджанцы за пределами республики', share: 'Доля', count: 'Число',
+  ru: { doc: 'Азербайджанцы в Грузии, Дагестане и Армении · Azad Bilik', title: 'Общины', sub: 'Азербайджанцы за пределами республики', share: 'Доля', count: 'Число',
     geo: 'Грузия', dag: 'Дагестан', arm: 'Армения', of: (a, t) => `${a} азербайджанцев · ${t} населения`, ofTotal: 'населения',
     round: (r) => `Перепись: ${r}`, back: '← Все общины', find: 'Найти район…', play: 'Показать переписи по очереди', pause: 'Пауза',
     year: 'Год', az: 'Азербайджанцы', pct: 'Доля', src: 'источник', nodata: 'нет данных', born: 'Здесь родились:', bornIn: { geo: 'Родились в Грузии:', dag: 'Родились в Дагестане:', arm: 'Родились в Армении:' }, more: (n) => `и ещё ${n}`,
     show: 'Показать на карте', lastKnown: (y) => `последняя известная цифра: ${y}`, carriedNote: 'последняя известная цифра (за этот год нет)', goneShort: '0: изгнаны в 1988–1991 гг.', notCounted: 'в этот год по районам не учтены',
     note: 'Цифры — официальные переписи (в 1926 г. «тюрки»), у каждой — источник; район без цифры в этой переписи показан бледно, с последней известной цифрой. В Армении после 1991 г. азербайджанцев не осталось. По районам Советской Армении доступны только цифры 1939 г.; общие числа — за все годы. В Иране этническая перепись не ведётся. Родившиеся здесь — по литературной карте.' },
-  en: { doc: 'Communities · Azad Bilik', title: 'Communities', sub: 'Azerbaijanis beyond the Republic', share: 'Share', count: 'Number',
+  en: { doc: 'Azerbaijanis in Georgia, Dagestan and Armenia · Azad Bilik', title: 'Communities', sub: 'Azerbaijanis beyond the Republic', share: 'Share', count: 'Number',
     geo: 'Georgia', dag: 'Dagestan', arm: 'Armenia', of: (a, t) => `${a} Azerbaijanis · ${t} of the population`, ofTotal: 'of the population',
     round: (r) => `Census: ${r}`, back: '← All communities', find: 'Find a district…', play: 'Play the censuses in turn', pause: 'Pause',
     year: 'Year', az: 'Azerbaijanis', pct: 'Share', src: 'source', nodata: 'no data', born: 'Born here:', bornIn: { geo: 'Born in Georgia:', dag: 'Born in Dagestan:', arm: 'Born in Armenia:' }, more: (n) => `and ${n} more`,

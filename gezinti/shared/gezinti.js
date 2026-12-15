@@ -253,7 +253,7 @@ addEventListener('themechange', () => setTimeout(drawLegend, 60));
 
 function applyLang() {
   document.documentElement.lang = lang;
-  document.title = `${t('title')} · Azad Bilik`;
+  document.title = `${t('title')}: ${{ az: 'tarixi yerlər, gəzinti xəritəsi', ru: 'исторические места, карта прогулки', en: 'historic places, a walking map' }[lang]} · Azad Bilik`;
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('.langs [data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   document.querySelectorAll('a[data-keep-lang]').forEach((a) => { const u = new URL(a.href); u.searchParams.delete('lang'); if (lang !== 'az') u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });

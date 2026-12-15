@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/shared/theme.js"></script>
-<title>Atlas · Azad Bilik</title>
+<title>Azərbaycan xəritələri: tarixi atlas · Azad Bilik</title>
 <meta name="description" content="Tarixi Azərbaycanın atlası: əhali, icmalar, xalqlar və dillər, coğrafiya. An atlas of historical Azerbaijan: population, communities, peoples and languages, geography.">
 <meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
@@ -240,7 +240,7 @@
 <script>
   function apply(l) {
     document.documentElement.lang = l;
-    document.title = (l === 'ru' ? 'Атлас' : 'Atlas') + ' · Azad Bilik';
+    document.title = { az: 'Azərbaycan xəritələri: tarixi atlas', ru: 'Карты Азербайджана: исторический атлас', en: 'Maps of Azerbaijan: a historical atlas' }[l] + ' · Azad Bilik';
     document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
     document.querySelectorAll('[data-kx]').forEach((a) => a.href = `https://kitabxana.az${l === 'az' ? '' : '/' + l}`);
     document.querySelectorAll('[data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (l === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', l); a.href = u.pathname + u.search; });
