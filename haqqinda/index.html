@@ -21,19 +21,13 @@
   (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
 </script>
 <style>
-  .text { padding-block: 2rem 4rem; }
-  .text > * { max-width: var(--measure); }
+  .text { max-width: var(--measure); margin-inline: auto; padding-block: 2rem 4rem; }
   .text h1 { margin: 0 0 1.5rem; }
   .text h2 { margin: 3rem 0 .75rem; font: 400 clamp(1.5rem, 1.3rem + 1vw, 2rem)/1.15 var(--serif); letter-spacing: -.015em; }
   .text h3 { margin: 1.75rem 0 .35rem; font: 500 var(--t-lg)/1.35 var(--serif); }
   .text p { margin: 0 0 1rem; font: 400 var(--t-lg)/1.6 var(--serif); }
   .text p a, .text h3 a { text-decoration-color: var(--muted); }
-  .text .note { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font: 400 var(--t-md)/1.55 var(--sans); color: var(--muted); }
-  .text .note a { color: var(--ink); }
-  .text .end { margin-top: 3rem; text-align: center; color: var(--muted); }
-  .text .end svg { width: 1.125rem; height: 1.125rem; padding: .25rem; box-sizing: content-box; }
-  .text .end .sig { font: 400 var(--t-md)/1.625rem var(--serif); }
-  .text .end p { margin: .5rem 0 0; font-style: italic; }
+  .text .note { margin: 2rem 0 0; font: 400 var(--t-sm)/1.55 var(--sans); color: var(--muted); }
 </style>
 </head>
 <body>
@@ -64,11 +58,8 @@
     <h3><span data-l="az">Rəqəmlər və məlumatlar</span><span data-l="ru">Цифры и данные</span><span data-l="en">Figures and data</span></h3>
     <p><span data-l="az"><a href="https://www.demoscope.ru">Demoskop Weekly</a> (siyahıyaalmalar), <a href="https://ristat.org">RISTAT</a> (Gijs Kessler və Andrey Markeviç), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Harvard Universitetinin Growth Lab mərkəzi və Ədliyyə Nazirliyinin <a href="https://e-qanun.az">e-qanun.az</a> bazası.</span><span data-l="ru"><a href="https://www.demoscope.ru">Демоскоп Weekly</a> (переписи), <a href="https://ristat.org">РИСТАТ</a> (Гейс Кесслер и Андрей Маркевич), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Викиданные</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Growth Lab Гарвардского университета и база <a href="https://e-qanun.az">e-qanun.az</a> Министерства юстиции.</span><span data-l="en"><a href="https://www.demoscope.ru">Demoscope Weekly</a> (censuses), <a href="https://ristat.org">RISTAT</a> (Gijs Kessler and Andrei Markevich), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Harvard’s Growth Lab and the Ministry of Justice’s <a href="https://e-qanun.az">e-qanun.az</a>.</span></p>
     <p style="margin-top:1.75rem"><span data-l="az">Və müəlliflərə, rəssamlara, tərcüməçilərə, alimlərə, adı heç yerdə yazılmayan arxivçilərə, kitabxanaçılara və könüllülərə: sağ olun.</span><span data-l="ru">И авторам, художникам, переводчикам, учёным, архивистам, библиотекарям и волонтёрам, чьи имена нигде не записаны: спасибо.</span><span data-l="en">And to the authors, artists, translators and scholars, and to the archivists, librarians and volunteers whose names are written nowhere: thank you.</span></p>
-    <p class="note"><span data-l="az">Burada adı çəkilən qurumlar və şəxslər saytın hazırlanmasında iştirak etməyib və onun məzmununa görə məsuliyyət daşımır. Mənbələr və lisenziyalar hər bölmədə ayrıca göstərilir. Kimisə unutmuşuqsa və ya səhv görsəniz, yazın:</span><span data-l="ru">Названные здесь учреждения и люди не участвовали в создании сайта и не отвечают за его содержание. Источники и лицензии указаны в каждом разделе. Если мы кого-то забыли или вы заметили ошибку, напишите:</span><span data-l="en">The institutions and people named here took no part in making this site and are not responsible for what it contains. Sources and licences are given in each section. If we have forgotten someone, or you see a mistake, write to</span> <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a></p>
-    <div class="end">
-      <svg viewBox="62 62 388 388" aria-hidden="true"><g fill="currentColor"><rect x="126" y="126" width="260" height="260"/><polygon points="256,72 440,256 256,440 72,256"/></g><polygon fill="var(--accent)" points="256,196 316,256 256,316 196,256"/></svg><span class="sig" aria-hidden="true" hidden>Al Nomadi</span>
-      <p lang="az">Nomadi, yurdunu soruşan olsa,<br>De ki, kitabların arasındadır.</p>
-    </div>
+    <p><span data-l="az">Kimisə unutmuşuqsa və ya səhv görsəniz, bizə yazın:</span><span data-l="ru">Если мы кого-то забыли или вы заметили ошибку, напишите нам:</span><span data-l="en">If we have forgotten someone, or you see a mistake, write to us:</span> <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a></p>
+    <p class="note"><span data-l="az">Mənbələr və lisenziyalar hər bölmədə göstərilir. Adı çəkilən qurumlar və şəxslər saytın hazırlanmasında iştirak etməyib və məzmununa görə məsuliyyət daşımır.</span><span data-l="ru">Источники и лицензии указаны в каждом разделе. Названные учреждения и люди не участвовали в создании сайта и не отвечают за его содержание.</span><span data-l="en">Sources and licences are given in each section. The institutions and people named took no part in making the site and are not responsible for its content.</span></p>
   </div>
 </main>
 <script>
@@ -80,16 +71,6 @@
     document.querySelectorAll('[data-kx-about]').forEach((a) => a.href = `https://kitabxana.az${l === 'az' ? '' : '/' + l}/about`);
   }
   apply(document.documentElement.lang);
-  {
-    const star = document.querySelector('.end svg'), sig = document.querySelector('.end .sig');
-    let n = 0, timer;
-    const show = (on) => { sig.hidden = !on; star.style.display = on ? 'none' : ''; };
-    star.addEventListener('click', () => {
-      n += 1; clearTimeout(timer);
-      if (n === 7) show(true);
-      timer = setTimeout(() => { n = 0; show(false); }, n >= 7 ? 3000 : 1500);
-    });
-  }
   document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
     const l = b.dataset.lang;
     try { localStorage.setItem('lang', l); } catch {}
