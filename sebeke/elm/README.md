@@ -7,7 +7,7 @@
 | `index.html` | The page (az, ru, en) |
 | `data/elm.json` | Countries, institutions, edges, fields and venues by year (read by the page) |
 | `data/authors.json`, `data/authors-*.bin` | Researcher network: names, and binary node/link arrays; `authors-pos.bin` its positions (Int16 x, y per author) |
-| `data/cites/<n>.json` | Citations per researcher, in shards of 256 (loaded when a card opens): total, most cited works, and for the 300 most cited who cites them (countries, institutions, authors, self, Azerbaijan) |
+| `data/cites/<n>.json` | Citations per researcher, in shards of 256 (loaded when a card opens): total, most cited works, and for the 300 most cited who cites them (countries, institutions, authors, self, Azerbaijan); 280 of the 300 have a card, the other 20 have no co-author in the network |
 | `data/rsl.json` | Before 1991: 22,024 dissertations and avtoreferats, 1930–1991 (published in Baku, or elsewhere with an Azerbaijani patronymic or Azerbaijan in the record), from the Russian State Library catalogue (author, title, degree, branch, specialty code, institution, year, RSL record ids) |
 | `data/institution-years.csv` | Works per Azerbaijani institution per year, with and without a foreign co-author (for the hub's data) |
 | `scripts/fetch.mjs` | Downloads the works from the OpenAlex API into `data/raw/` (git-ignored, ~55 MB gzipped) |

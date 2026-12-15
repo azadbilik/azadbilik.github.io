@@ -1,6 +1,6 @@
 // Builds data/elm.json, data/authors.json + data/authors-*.bin and data/institution-years.csv
 // from the raw OpenAlex pages in data/raw/ (run scripts/fetch.mjs first). Pass --stats to print findings only.
-import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync, statSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -229,14 +229,16 @@ console.log('citations', totalCites, 'top-work titles', withTitles, 'researchers
 writeFileSync(join(out, 'authors.json'), JSON.stringify({ n: N, links: L.length / 2, minWorks: MINW, cap: AUTHOR_CAP, yearBase: 1950, names: aList.map(([, r]) => r.name), orcid: aList.map(([, r]) => r.orcid).join('') }));
 
 // ---- elm.json
-const gen = new Date().toISOString().slice(0, 10);
+// The page says when the data was retrieved: the day the raw pages were last fetched, not the day of the build
+const fetched = (dir) => new Date(Math.max(...readdirSync(dir).filter(f => f.endsWith('.json.gz')).map(f => statSync(join(dir, f)).mtimeMs))).toISOString().slice(0, 10);
+const gen = fetched(raw);
 const json = {
   generated: gen, years: [Y0, Y1], big: BIG, small: SMALL, works: works.size, outside, before1970, pre1991,
   pre1991Partners: [...pre91Countries.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8), pre1991Inst: [...pre91Inst.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5),
   domains, totals: { all: [...tot.all], intl: [...tot.intl], big: [...tot.big], small: [...tot.small], smallIntl: [...tot.smallIntl], single: [...tot.single] },
   countries: countryOut, countriesRest: allC.slice(45).length,
   institutions: instOut, edges: edgeOut, azCount: nodeList.filter(r => r.cc === 'AZ').length,
-  fields: fieldOut, venues, authorsMeta: { n: N, links: L.length / 2, shard: SHARD, byWhom, citesAt: titles.size ? gen : null },
+  fields: fieldOut, venues, authorsMeta: { n: N, links: L.length / 2, shard: SHARD, byWhom, citesAt: titles.size ? fetched(rawT) : null },
 };
 writeFileSync(join(out, 'elm.json'), JSON.stringify(json));
 // CSV
