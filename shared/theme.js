@@ -20,6 +20,11 @@
   .theme-toggle { display: inline-grid; place-items: center; min-width: 1.75rem; min-height: 1.75rem; padding: 0; margin-right: .2rem; border: 0; border-radius: 2px; background: none; color: inherit; opacity: .75; cursor: pointer; }
   .theme-toggle:hover { opacity: 1; }
   .theme-toggle svg { width: .95rem; height: .95rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }`;
+  // The Azerbaijani text kept in the HTML for crawlers (scripts/prerender.mjs) is not shown to a reader
+  // of another language in the moment before the page's script writes its own
+  let lang = new URLSearchParams(location.search).get('lang');
+  if (!['az', 'ru', 'en'].includes(lang)) { try { lang = localStorage.getItem('lang'); } catch {} }
+  if (lang === 'ru' || lang === 'en') style.textContent += '[data-pre] { display: none !important; }';
   document.head.appendChild(style);
 
   // ---- Maps
