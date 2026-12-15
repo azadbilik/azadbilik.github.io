@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Bu nüsxəni düzdü həqir Al Nomadi, 2026. Oxuyan dua qılsın. -->
 <html lang="az">
 <head>
 <meta charset="utf-8">
@@ -29,6 +30,10 @@
   .text p a, .text h3 a { text-decoration-color: var(--muted); }
   .text .note { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font: 400 var(--t-md)/1.55 var(--sans); color: var(--muted); }
   .text .note a { color: var(--ink); }
+  .text .end { margin-top: 3rem; text-align: center; color: var(--muted); }
+  .text .end svg { width: 1.125rem; height: 1.125rem; padding: .25rem; box-sizing: content-box; }
+  .text .end .sig { font: 400 var(--t-md)/1.625rem var(--serif); }
+  .text .end p { margin: .5rem 0 0; font-style: italic; }
 </style>
 </head>
 <body>
@@ -60,6 +65,10 @@
     <p><span data-l="az"><a href="https://www.demoscope.ru">Demoskop Weekly</a> (siyahıyaalmalar), <a href="https://ristat.org">RISTAT</a> (Gijs Kessler və Andrey Markeviç), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Harvard Universitetinin Growth Lab mərkəzi və Ədliyyə Nazirliyinin <a href="https://e-qanun.az">e-qanun.az</a> bazası.</span><span data-l="ru"><a href="https://www.demoscope.ru">Демоскоп Weekly</a> (переписи), <a href="https://ristat.org">РИСТАТ</a> (Гейс Кесслер и Андрей Маркевич), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Викиданные</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Growth Lab Гарвардского университета и база <a href="https://e-qanun.az">e-qanun.az</a> Министерства юстиции.</span><span data-l="en"><a href="https://www.demoscope.ru">Demoscope Weekly</a> (censuses), <a href="https://ristat.org">RISTAT</a> (Gijs Kessler and Andrei Markevich), <a href="https://www.openstreetmap.org">OpenStreetMap</a>, <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://www.geonames.org">GeoNames</a>, <a href="https://www.geoboundaries.org">geoBoundaries</a>, <a href="https://www.kontur.io">Kontur</a>, <a href="https://openalex.org">OpenAlex</a>, Harvard’s Growth Lab and the Ministry of Justice’s <a href="https://e-qanun.az">e-qanun.az</a>.</span></p>
     <p style="margin-top:1.75rem"><span data-l="az">Və müəlliflərə, rəssamlara, tərcüməçilərə, alimlərə, adı heç yerdə yazılmayan arxivçilərə, kitabxanaçılara və könüllülərə: sağ olun.</span><span data-l="ru">И авторам, художникам, переводчикам, учёным, архивистам, библиотекарям и волонтёрам, чьи имена нигде не записаны: спасибо.</span><span data-l="en">And to the authors, artists, translators and scholars, and to the archivists, librarians and volunteers whose names are written nowhere: thank you.</span></p>
     <p class="note"><span data-l="az">Burada adı çəkilən qurumlar və şəxslər saytın hazırlanmasında iştirak etməyib və onun məzmununa görə məsuliyyət daşımır. Mənbələr və lisenziyalar hər bölmədə ayrıca göstərilir. Kimisə unutmuşuqsa və ya səhv görsəniz, yazın:</span><span data-l="ru">Названные здесь учреждения и люди не участвовали в создании сайта и не отвечают за его содержание. Источники и лицензии указаны в каждом разделе. Если мы кого-то забыли или вы заметили ошибку, напишите:</span><span data-l="en">The institutions and people named here took no part in making this site and are not responsible for what it contains. Sources and licences are given in each section. If we have forgotten someone, or you see a mistake, write to</span> <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a></p>
+    <div class="end">
+      <svg viewBox="62 62 388 388" aria-hidden="true"><g fill="currentColor"><rect x="126" y="126" width="260" height="260"/><polygon points="256,72 440,256 256,440 72,256"/></g><polygon fill="var(--accent)" points="256,196 316,256 256,316 196,256"/></svg><span class="sig" aria-hidden="true" hidden>Al Nomadi</span>
+      <p lang="az">Nomadi, yurdunu soruşan olsa,<br>De ki, kitabların arasındadır.</p>
+    </div>
   </div>
 </main>
 <script>
@@ -71,6 +80,16 @@
     document.querySelectorAll('[data-kx-about]').forEach((a) => a.href = `https://kitabxana.az${l === 'az' ? '' : '/' + l}/about`);
   }
   apply(document.documentElement.lang);
+  {
+    const star = document.querySelector('.end svg'), sig = document.querySelector('.end .sig');
+    let n = 0, timer;
+    const show = (on) => { sig.hidden = !on; star.style.display = on ? 'none' : ''; };
+    star.addEventListener('click', () => {
+      n += 1; clearTimeout(timer);
+      if (n === 7) show(true);
+      timer = setTimeout(() => { n = 0; show(false); }, n >= 7 ? 3000 : 1500);
+    });
+  }
   document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
     const l = b.dataset.lang;
     try { localStorage.setItem('lang', l); } catch {}
