@@ -28,7 +28,7 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 
 When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes, so they take at most 65,536 works; `build.py` stops beyond that.
 
-The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 59,219 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
+The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 59,390 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
 ## Method
 
@@ -37,7 +37,7 @@ The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/a
 3. **Embedding.** [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (MIT; 568M parameters, 1,024 dimensions, multilingual), unit-normalised, in half precision.
 4. **Map.** UMAP (`metric=cosine`, `random_state=42`) to two dimensions; coordinates fitted into a 16-bit square (the 0.05% farthest points are clipped to the edge).
 5. **Nearest works.** The ten nearest by cosine similarity in the full 1,024-dimensional space, not in the 2-D map, so they are not distorted by the projection. Works with the same author are not excluded.
-6. **Time.** A work's own year where the library has one (about 12% of works); otherwise its author's birth year + 30, marked `approx` on the card and in the data (`e = 1`). Works with neither (about 6%, the folk literature among them) show only when the slider is at «all». Centuries are by that year; a Persian poet of the 13th century and an Azerbaijani one of the 20th share nothing but the axis.
+6. **Time.** A work's own year where the library has one (about 12% of works); otherwise its author's birth year + 30, marked `approx` on the card and in the data (`e = 1`). Works with neither (about 7%, the folk literature among them) show only when the slider is at «all». Centuries are by that year; a Persian poet of the 13th century and an Azerbaijani one of the 20th share nothing but the axis.
 7. **Colours.** Century: before 1200, then one per century. Author: the twelve with most works, the rest grey. Genre: ghazal, masnavi, rubai, qasida, other verse (from the library's `form`; many verse works have none), prose, play, essay (with philosophy), letter, memoir. Language: the work's original language, which for a translation-only work is the original's, not the text shown.
 
 ## Model check
