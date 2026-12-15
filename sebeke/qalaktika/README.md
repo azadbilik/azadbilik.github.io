@@ -28,7 +28,7 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 
 When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes, so they take at most 65,536 works; `build.py` stops beyond that.
 
-The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 59,390 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
+The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 59,412 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
 ## Method
 
