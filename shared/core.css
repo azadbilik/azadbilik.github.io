@@ -264,6 +264,27 @@
     .ui-rows a::after { grid-row: 1 / 3; align-self: center; }
   }
 
+  /* See also: the pages this one belongs with (scripts/related.mjs). A list above a page's footer; under a
+     map or a graph, a line at the foot of the panel that opens */
+  .related { border-top: 1px solid var(--rule); }
+  .related ul { margin: 0; padding: 0; list-style: none; }
+  .related a { display: block; text-decoration: none; }
+  .related b { display: block; font: 400 var(--t-lg)/1.25 var(--serif); transition: color var(--fast); }
+  .related small { display: block; margin-top: .2rem; font: 400 var(--t-sm)/1.4 var(--sans); color: var(--muted); }
+  .related a:hover b { color: var(--accent); }
+  /* Space by gap and padding: many pages reset every margin */
+  nav.related { display: grid; gap: 1rem; padding-block: 1.5rem; }
+  .related-h { font: 500 var(--t-sm)/1.3 var(--sans); color: var(--muted); }
+  nav.related ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); gap: 1.25rem 2rem; }
+  details.related { flex: none; }
+  details.related summary { padding: .7rem 1.5rem; font: 500 .8125rem/1.3 var(--sans); cursor: pointer; }
+  details.related summary:hover { color: var(--accent); }
+  details.related ul { max-height: 34svh; overflow-y: auto; padding: 0 1.5rem .75rem; }
+  details.related a { padding: .4rem 0; }
+  details.related b { font: 500 .875rem/1.3 var(--sans); }
+  details.related small { margin-top: 0; font-size: .8125rem; }
+  @media (max-width: 48rem) { details.related summary, details.related ul { padding-inline: 1rem; } details.related ul { max-height: 20svh; } }
+
   /* Swatch: a colour and its token name (the design reference) */
   .ui-swatch { display: flex; flex-direction: column; gap: var(--s-1); font-size: var(--t-xs); }
   .ui-swatch i { display: block; height: 3rem; border: 1px solid var(--rule); border-radius: var(--r-2); background: var(--c); }

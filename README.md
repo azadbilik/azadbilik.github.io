@@ -53,6 +53,7 @@ admin/                  local admin (Svelte); see admin/README.md
 - Write any dark colours of your own twice, as `core.css` does: under `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {…} }`, and under `:root[data-theme="dark"]`.
 - What a script writes into an empty element is also kept in the HTML, between `<!--pre-->` and `<!--/pre-->`, for crawlers that run no scripts. Never edit it: `scripts/prerender.mjs` writes it, so run that again after changing a page's text or data. A script must overwrite the element (`innerHTML =`), not add to it.
 - Give it a `<title>` that says what it is to someone who has never seen the site, and the same in the script's `doc` strings (the script overwrites the tag).
+- Add it to `RELATED` in `scripts/related.mjs`, with the pages it belongs with, and to theirs; run that after the search index. It writes the "See also" links into every page.
 - Then run `node scripts/search-index.mjs`, `node scripts/sitemap.mjs` (also writes `llms.txt`) and `node scripts/prerender.mjs /your-page/`, and check the page in the admin's Status tab.
 
 ## Run locally

@@ -35,6 +35,7 @@
   #loading { position: fixed; z-index: 4; top: calc(var(--bar) + 40%); left: 0; right: 0; text-align: center; color: var(--muted); font: italic 300 1rem var(--serif); pointer-events: none; }
 
   .panel { position: fixed; z-index: 4; top: calc(var(--bar) + .75rem); bottom: auto; left: .75rem; width: 21rem; max-height: calc(100% - var(--bar) - 5.5rem); display: flex; flex-direction: column; background: var(--panel); backdrop-filter: blur(8px); border: 1px solid var(--rule); border-radius: 4px; box-shadow: 0 1px 2px rgb(0 0 0 / .04), 0 8px 32px rgb(0 0 0 / .08); }
+  .panel .related { border: 0; } .panel .related summary, .panel .related ul { padding-inline: 0; }
   .panel .in { overflow-y: auto; overscroll-behavior: contain; padding: .9rem 1rem; display: grid; gap: .85rem; }
   .lede { font: 400 .875rem/1.5 var(--serif); }
   .lbl { font: 500 .6875rem var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; }
@@ -127,6 +128,12 @@
     <div class="keyl" id="legend"></div>
     <div class="time keep"><p class="lbl" id="timeLbl"><!--pre--><span data-pre>Zaman: bu ilə qədər yazılanlar</span><!--/pre--></p><div class="row"><button type="button" class="play" id="play" aria-label="Play">▶</button><input type="range" id="year" aria-labelledby="timeLbl"><output id="yearOut" for="year"></output></div></div>
     <p class="fine" id="hint"><!--pre--><span data-pre>Sürüşdürün, yaxınlaşdırın, nöqtəyə toxunun. Əsrin tarixi yoxdursa müəllifin doğum ili + 30 götürülür (təxmini). 5 845 əsərin tarixi yoxdur, yalnız «hamısı» rejimində görünür.</span><!--/pre--></p>
+  <!--related--><details class="related"><summary><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></summary><ul>
+    <li><a href="/sebeke/nezire/"><b><span data-l="az">Nəzirə şəbəkəsi</span><span data-l="ru">Сеть назира</span><span data-l="en">Who answered whom</span></b><small><span data-l="az">Klassik şairlər bir-birinə şeirlə necə cavab verib</span><span data-l="ru">Как классики отвечали друг другу стихами</span><span data-l="en">How classical poets answered each other in verse</span></small></a></li>
+    <li><a href="/soz/"><b><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></b><small><span data-l="az">Şair neçə söz işlədir?</span><span data-l="ru">Сколько слов у поэта?</span><span data-l="en">How many words does a poet use?</span></small></a></li>
+    <li><a href="/xerite/"><b><span data-l="az">Ədəbiyyat xəritəsi</span><span data-l="ru">Литературная карта</span><span data-l="en">Literary map</span></b><small><span data-l="az">Kitabxana müəlliflərinin doğulduğu və vəfat etdiyi yerlər, əsrlər üzrə</span><span data-l="ru">Где родились и умерли авторы библиотеки, век за веком</span><span data-l="en">Where kitabxana's authors were born and died, century by century</span></small></a></li>
+    <li><a href="/xeriteler/yeddi-gozel/"><b><span data-l="az">Yeddi gözəl</span><span data-l="ru">Семь красавиц</span><span data-l="en">The Seven Beauties</span></b><small><span data-l="az">Bəhramın Xəvərnəqdən İran taxtına yolu və yeddi gözəlin yeddi ölkəsi</span><span data-l="ru">Путь Бахрама из Хаварнака к трону Ирана и семь стран семи красавиц</span><span data-l="en">Bahram's road from Khawarnaq to the throne of Iran, and the seven brides' lands</span></small></a></li>
+  </ul></details><!--/related-->
   </div>
 </aside>
 

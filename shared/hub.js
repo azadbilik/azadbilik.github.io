@@ -151,6 +151,11 @@
     dataLine();
   }
 
+  // "See also" (scripts/related.mjs): its links follow the reader's language
+  const related = [...document.querySelectorAll('.related a')].map((a) => [a, a.getAttribute('href')]);
+  const inLang = () => related.forEach(([a, u]) => { a.href = href(u); });
+  if (related.length) { inLang(); new MutationObserver(inLang).observe(root, { attributes: true, attributeFilter: ['lang'] }); }
+
   // Under a map's panel (or in a page's footer): its data and how to cite it
   function dataLine() {
     load().then((d) => {
