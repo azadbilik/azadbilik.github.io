@@ -9,7 +9,7 @@
 
 ## Where the page differs from the booklets
 
-- The booklets name the carpets in Memling, van Eyck and Crivelli as Karabakh, Quba and Qazax. The page says so, and that many carpet historians count them as Anatolian.
-- They have the Ardabil («Şeyx Səfi») carpet woven in Tabriz. The page says the place is not known for certain.
+- The booklets name the carpets in Memling, van Eyck and Crivelli as Karabakh, Quba and Qazax. The page says so, then what others hold: the Met and the Museum of Applied Arts in Budapest give the Memling and Crivelli types to Anatolia; van Eyck's carpet has no close surviving counterpart (Wikipedia, after Yetkin and others).
+- They have the Ardabil («Şeyx Səfi») carpet woven in Tabriz. The page says it is disputed: the V&A names Ardabil, LACMA "Iran, possibly Tabriz" for the twin, the Iranica article (Beattie) says Ardabil is generally rejected, reports Dimand's case for Tabriz and doubts the shrine provenance.
 - «Cut-pile» in the English booklet is a mistranslation: those are flat-woven (xovsuz).
 - A Commons photograph titled «Carpet manufacturing Ganja» shows embroiderers, so it is not used.
