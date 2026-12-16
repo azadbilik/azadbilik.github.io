@@ -46,12 +46,17 @@ Pages are in Azerbaijani; add ?lang=ru or ?lang=en for Russian or English. The t
 - [Şamaxı: tarixi yerlər, gəzinti xəritəsi](https://azadbilik.org/gezinti/samaxi/): Şamaxının xəritəsi: Cümə məscidi, İmamzadə, Sabirin evi və qəbri, Şaxəndan və Yeddi Gümbəz türbələri, Xınıslı və Gülüstan qalası; iki gəzinti. A walking map of Şamaxı: the Friday mosque of 743, the Imamzadeh, Sabir's house and grave, the Shirvan khans' tombs and Gülüstan castle, with two walks.
 - [Şəki: tarixi yerlər, gəzinti xəritəsi](https://azadbilik.org/gezinti/seki/): Şəkinin tarixi mərkəzinin xəritəsi: Xan sarayı və qalası, karvansaralar, məscidlər, hamamlar, körpülər və ev-muzeylər; küçələrlə gedən üç gəzinti. A walking map of historic Şəki: the Khan's Palace and fortress, caravanserais, mosques, baths, bridges and house museums, with three walks.
 
+## Xalçalar
+
+- [Azərbaycan xalçaları: səkkiz məktəb](https://azadbilik.org/xalca/): Azərbaycan xalçalarının səkkiz məktəbi: Quba, Şirvan, Bakı, Gəncə, Qazax, Qarabağ, Naxçıvan, Təbriz. Kəndlər, kompozisiyalar, ilmə sıxlığı, şəkillər. The eight schools of Azerbaijani carpets: places, designs, knots, pictures.
+
 ## Musiqi
 
 - [Azərbaycan musiqisi: muğam, aşıq, estrada, caz](https://azadbilik.org/musiqi/): Azərbaycan musiqisini dinləyin: dövrlər (ilk qrammofon yazıları, Sovet dövrü, müstəqillik), janrlar (muğam, aşıq, klassika, estrada, caz), məktəblər, opera və baletlər. Apple Music fraqmentləri, Spotify, YouTube; azad yazılar tam.
 - [Azərbaycan bəstəkarları: operalar, baletlər](https://azadbilik.org/musiqi/bestekarlar/): Azərbaycan bəstəkarları: 1908-ci ildən operalar, baletlər, simfoniyalar zaman xəttində, bəstəkar ustad-şagird şəbəkəsi, kitabdan səhnəyə. Azerbaijani composers: opera, ballet and symphony premieres since 1908, teacher–student network, from book to stage.
 - [Azərbaycan cazı: musiqiçilər və tarixi](https://azadbilik.org/musiqi/caz/): Azərbaycan cazı: Vaqif Mustafazadədən Aziza Mustafazadəyə, kim kimlə çalıb və kim kimi öyrədib, zaman xətti. Azerbaijani jazz: who played with and taught whom, and a timeline.
 - [Azərbaycan estradası: sovet dövrünün müğənniləri](https://azadbilik.org/musiqi/estrada/): Sovet dövrü Azərbaycan estradası: Rəşid Behbudov, Müslüm Maqomayev, Şövkət Ələkbərova, Zeynəb Xanlarova, Polad Bülbüloğlu, Qaya. Soviet-era Azerbaijani estrada: singers, ensembles, song composers.
+- [Qarabağ xanəndələri: 24 səs, 1902-ci ildən](https://azadbilik.org/musiqi/qarabag/): Qarabağ muğam məktəbinin 24 xanəndəsi üç nəsildə: Cabbar Qaryağdıoğludan Mənsum İbrahimova, ilk qrammofon valından bu günə. 24 mugham singers of Karabakh in three generations, from the first gramophone records to today.
 - [Xanəndələr, tarzənlər, aşıqlar: ustad–şagird](https://azadbilik.org/musiqi/silsile/): Xanəndələrin, tarzənlərin və aşıqların ustad-şagird silsilələri: Wikidata-da yazılanlar və Vikipediya mətnlərindən çıxarılanlar ayrıca. Master–student lineages of Azerbaijani singers, tar players and ashiks, Wikidata and text-derived links kept apart.
 
 ## Şəbəkələr
@@ -61,7 +66,7 @@ Pages are in Azerbaijani; add ?lang=ru or ?lang=en for Russian or English. The t
 - [Tarixi Azərbaycanın insanları](https://azadbilik.org/sebeke/insanlar/): Wikidata-da tarixi Azərbaycan torpaqlarında doğulmuş insanlar: doğulduqları və öldükləri yerlər, köç yolları, peşələr. People of historical Azerbaijan on Wikidata: where they were born and died, migration routes, occupations.
 - [Azərbaycanın ixracı: məhsul fəzası, 1995–2024](https://azadbilik.org/sebeke/ixrac/): Azərbaycanın ixrac məhsul fəzası: 1995–2024 hansı məhsullar rəqabətqabiliyyətlidir, neft-qaz payı və mövcud istehsala yaxın imkanlar. Azerbaijan's export product space, 1995–2024, after the Harvard Growth Lab's Atlas of Economic Complexity.
 - [Nəzirə şəbəkəsi: klassik şairlər kimə cavab yazıb](https://azadbilik.org/sebeke/nezire/): Klassik şairlər bir-birinin şeirinə necə cavab yazıb: kitabxana.az mətnlərində nəzirə, təxmis və cavab əlaqələri. Who answered whose poem across eight centuries of Azerbaijani verse.
-- [Azərbaycan ədəbiyyatı qalaktikası: oxşar əsərlər](https://azadbilik.org/sebeke/qalaktika/): Kitabxana.az-dakı 60 000 əsərin hamısı bir nöqtə kimi: mətni oxşar olanlar yan-yana. All 60,000 works of the library as one point each, neighbours read alike.
+- [Azərbaycan ədəbiyyatı qalaktikası: oxşar əsərlər](https://azadbilik.org/sebeke/qalaktika/): Kitabxana.az-dakı 61 000 əsərin hamısı bir nöqtə kimi: mətni oxşar olanlar yan-yana. All 61,000 works of the library as one point each, neighbours read alike.
 - [Hüquqi aktlar şəbəkəsi](https://azadbilik.org/sebeke/qanunlar/): Azərbaycanın hüquqi aktları və aralarındakı əlaqələr: kim kimi dəyişdirib, icra edir, ləğv edib. Ədliyyə Nazirliyinin Hüquqi Aktların Dövlət Reyestri (e-qanun.az). The network of Azerbaijan's legal acts: which act amends, implements or repeals which.
 - [Şairlərin söz ehtiyatı: kim neçə söz işlədir](https://azadbilik.org/soz/): Şairlər neçə fərqli söz işlədir: kitabxana.az-dakı şairlərin ilk 10 000 şeir sözü, azərbaycanca və farsca ayrıca. How many different words a poet uses, in the first 10,000 words of their verse.
 

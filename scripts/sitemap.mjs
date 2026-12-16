@@ -40,7 +40,7 @@ ${urls.map((u) => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}<
 </urlset>
 `);
 
-const SECTIONS = [['Qalereya', 'qalereya/'], ['Ədəbi xəritələr', 'xeriteler/', 'xerite/'], ['Atlas', 'atlas/'], ['Gəzinti', 'gezinti/'], ['Musiqi', 'musiqi/'], ['Şəbəkələr', 'sebeke/', 'soz/'], ['Arxiv', 'arxiv/']];
+const SECTIONS = [['Qalereya', 'qalereya/'], ['Ədəbi xəritələr', 'xeriteler/', 'xerite/'], ['Atlas', 'atlas/'], ['Gəzinti', 'gezinti/'], ['Xalçalar', 'xalca/'], ['Musiqi', 'musiqi/'], ['Şəbəkələr', 'sebeke/', 'soz/'], ['Arxiv', 'arxiv/']];
 const home = urls.find((u) => u.loc === HOST);
 const line = (u) => `- [${u.title}](${u.loc})${u.about ? `: ${u.about}` : ''}`;
 const inSection = (u) => SECTIONS.find(([, ...ps]) => ps.some((p) => u.loc.startsWith(HOST + p)));

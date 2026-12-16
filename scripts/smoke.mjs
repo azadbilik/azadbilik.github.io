@@ -63,6 +63,8 @@ for (const [path, musts] of [
   ['/soz/', ['vocab.json']],
   ['/sebeke/', ['href="/sebeke/nezire/"', 'href="/sebeke/elm/"']],
   ['/musiqi/silsile/', ['href="/shared/graph.css"', 'data/lineage.json']],
+  ['/musiqi/qarabag/', ['href="/musiqi/#/a/Q4216454"', '/shared/header.js']],
+  ['/xalca/', ['id="qarabag"', '/qalereya/tarix/thumbs/', '/shared/header.js']],
   ['/musiqi/bestekarlar/', ['href="/shared/graph.css"', 'data/composers.json']],
   ['/musiqi/caz/', ['href="/shared/graph.css"', 'data/jazz.json']],
   ['/musiqi/estrada/', ['data/estrada.raw.json', 'data/recordings.json']],
