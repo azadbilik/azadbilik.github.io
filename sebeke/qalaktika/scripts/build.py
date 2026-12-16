@@ -4,7 +4,7 @@
 
 Reads  $EMBED_DIR/works.jsonl + emb-<MODEL>.npy
 Writes data/galaxy.json (what a point is), data/pos.bin (uint16 x,y per work), data/knn.bin (10 nearest
-works by cosine in the full embedding space, uint16 each), data/knnx.bin (the same, other authors only), data/sims*.bin and data/lines-<k>.json (first lines, 5000 works per file).
+works by cosine in the full embedding space; uint16 each, uint32 once there are more than 65,536 works), data/knnx.bin (the same, other authors only), data/sims*.bin and data/lines-<k>.json (first lines, 5000 works per file).
 With --eval it only reports how well each UMAP setting keeps the full-space neighbourhoods (and writes nothing).
 """
 import json, os, re, sys, argparse, time
@@ -22,7 +22,8 @@ rows = [json.loads(l) for l in open(f'{D}/works.jsonl')]
 E = np.load(f'{D}/emb-{MODEL}.npy').astype(np.float32)
 assert len(rows) == len(E)
 N = len(rows)
-assert N <= 65536, 'the neighbour files hold 16-bit indexes: widen them here, in index.html and in irs-az (apps/api similar)'
+# neighbour indexes: 16-bit while they fit, else 32-bit; the readers (index.html, irs-az apps/api similar) tell by the file's size
+INDEX = np.uint16 if N <= 65536 else np.uint32
 
 # nearest neighbours in the full space (exact, cosine = dot of unit vectors): any work, and works by other authors
 K = 10
@@ -72,8 +73,8 @@ sc = (hi - lo).max()
 q = np.clip((xy - lo) / sc, 0, 1)
 q16 = np.round(q * 65535).astype(np.uint16)
 open(f'{OUT}/pos.bin', 'wb').write(q16.tobytes())          # x0,y0,x1,y1 … little endian
-open(f'{OUT}/knn.bin', 'wb').write(knn.astype(np.uint16).tobytes())
-open(f'{OUT}/knnx.bin', 'wb').write(knnx.astype(np.uint16).tobytes())
+open(f'{OUT}/knn.bin', 'wb').write(knn.astype(INDEX).tobytes())
+open(f'{OUT}/knnx.bin', 'wb').write(knnx.astype(INDEX).tobytes())
 open(f'{OUT}/simsx.bin', 'wb').write(np.clip(np.round(ksimx * 255), 0, 255).astype(np.uint8).tobytes())
 open(f'{OUT}/sims.bin', 'wb').write(np.clip(np.round(ksim * 255), 0, 255).astype(np.uint8).tobytes())   # cosine of each neighbour, /255
 print('aspect', (hi - lo) / sc)

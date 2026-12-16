@@ -279,10 +279,12 @@ function legend() {
 function setMode(m) { mode = m; hiddenKeys = new Set(); buildCats(); document.querySelectorAll('[data-mode]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.mode === m)); legend(); recolor(); if (selected >= 0) card(selected); urlState(); }
 
 // ---- selection
+// ten indexes a work: 16-bit, or 32-bit once the library passes 65,536 works; the file's size tells
+const indexes = (b) => (b?.byteLength === N * 40 ? new Uint32Array(b) : new Uint16Array(b));
 async function loadKnn() {
   if (knn) return;
   const [a, b, c, d] = await Promise.all(['knn', 'sims', 'knnx', 'simsx'].map((f) => fetchBin(`data/${f}.bin`).catch(() => null)));
-  knn = new Uint16Array(a); sims = b && new Uint8Array(b); knnx = c ? new Uint16Array(c) : knn; simsx = d ? new Uint8Array(d) : sims;
+  knn = indexes(a); sims = b && new Uint8Array(b); knnx = c ? indexes(c) : knn; simsx = d ? new Uint8Array(d) : sims;
 }
 async function firstLines(i) {
   const sh = Math.floor(i / 5000);

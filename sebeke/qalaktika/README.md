@@ -7,7 +7,7 @@
 | `index.html` | The page (az, ru, en); points drawn with [cosmos.gl](https://github.com/cosmosgl/graph) 3.6.0 (MIT, from jsDelivr), fixed positions, no simulation |
 | `data/galaxy.json` | What a point is, as columns: slug, title, author, year (+ whether it is an estimate), genre/form, original language, word count; the authors' names |
 | `data/pos.bin` | Position of each work: two little-endian `uint16` (x, y) per work, in the order of `galaxy.json` |
-| `data/knn.bin`, `data/sims.bin` | The 10 nearest works of each work (`uint16` indexes) and their cosine similarity (`uint8`, divided by 255) |
+| `data/knn.bin`, `data/sims.bin` | The 10 nearest works of each work (`uint16` indexes; `uint32` once there are more than 65,536 works) and their cosine similarity (`uint8`, divided by 255) |
 | `data/knnx.bin`, `data/simsx.bin` | The same, counting only works by other authors |
 | `data/lines-<k>.json` | First lines of the works, 5,000 per file; the page fetches the one it needs when a card opens |
 | `scripts/export.sh` | Reads the library database (read only) into `works.jsonl` outside the repository |
@@ -26,7 +26,7 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 ~/.local/share/azadbilik-embed/venv/bin/python scripts/build.py      # UMAP, a few minutes
 ```
 
-When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes, so they take at most 65,536 works; `build.py` stops beyond that.
+When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes up to 65,536 works and 32-bit ones beyond that: `build.py` switches by itself, and the page and the library's `similar` script tell which by the file's size.
 
 The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 61,480 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
