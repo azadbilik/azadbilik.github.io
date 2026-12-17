@@ -1,6 +1,7 @@
 # Publishes the site. The files go out as they are in the repository, except that the shared
 # scripts and styles are minified on the way, at the same addresses: nothing to run before a push,
-# and the sources stay readable. Scripts inside pages are left alone: shared/theme.js reads their text.
+# and the sources stay readable. A page's own script (inline, or page.js beside it) is left alone:
+# shared/theme.js reads its text.
 # Pages' source is set to "GitHub Actions" in the repository's settings.
 name: Publish
 on:

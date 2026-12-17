@@ -51,15 +51,21 @@
   }
   const VARS = ['--paper', '--ink', '--muted', '--rule', '--frame', '--accent', '--second', '--third', '--fourth', '--panel', '--water', '--land'];
   // ...and every variable the page itself defines (a page's own palette: --e0, --c3, --sky …)
-  const pageVars = () => { const set = new Set(VARS); for (const st of document.querySelectorAll('style')) for (const m of st.textContent.matchAll(/(--[a-z0-9-]+)\s*:/gi)) set.add(m[1]); return [...set]; };
+  // A page's own script and stylesheet are files beside it (marked data-own): their text is fetched
+  // once (the browser has them already) and read with the page's inline ones
+  const own = { js: [], css: [] };
+  for (const el of document.querySelectorAll('script[data-own][src], link[data-own][href]'))
+    fetch(el.src || el.href).then((r) => r.ok ? r.text() : '').then((t) => own[el.tagName === 'LINK' ? 'css' : 'js'].push(t)).catch(() => {});
+  const scriptTexts = () => [...[...document.querySelectorAll('script:not([src])')].map((sc) => sc.textContent), ...own.js];
+  const pageVars = () => { const set = new Set(VARS); for (const t of [...[...document.querySelectorAll('style')].map((st) => st.textContent), ...own.css]) for (const m of t.matchAll(/(--[a-z0-9-]+)\s*:/gi)) set.add(m[1]); return [...set]; };
   const snap = (vars) => { const cs = getComputedStyle(root); return vars.map((v) => cs.getPropertyValue(v).trim()); };
   // `dark ? 'x' : 'y'` in the page's scripts: colours chosen once for the theme the page started in
   function scriptPairs() {
     const out = [];
-    for (const sc of document.querySelectorAll('script:not([src])'))
-      for (const m of sc.textContent.matchAll(/\bdark\s*\?\s*(['"])([^'"]+)\1\s*:\s*(['"])([^'"]+)\3/g)) out.push([m[2], m[4]]);
-    for (const sc of document.querySelectorAll('script:not([src])'))
-      for (const m of sc.textContent.matchAll(/\bdark\s*\?\s*\[([^\]]*)\]\s*:\s*\[([^\]]*)\]/g)) {
+    for (const text of scriptTexts())
+      for (const m of text.matchAll(/\bdark\s*\?\s*(['"])([^'"]+)\1\s*:\s*(['"])([^'"]+)\3/g)) out.push([m[2], m[4]]);
+    for (const text of scriptTexts())
+      for (const m of text.matchAll(/\bdark\s*\?\s*\[([^\]]*)\]\s*:\s*\[([^\]]*)\]/g)) {
         const q = (x) => [...x.matchAll(/(['"])([^'"]+)\1/g)].map((y) => y[2]), d = q(m[1]), l = q(m[2]);
         d.forEach((c, i) => { if (l[i]) out.push([c, l[i]]); });
       }
