@@ -285,6 +285,14 @@
   details.related small { margin-top: 0; font-size: .8125rem; }
   @media (max-width: 48rem) { details.related summary, details.related ul { padding-inline: 1rem; } details.related ul { max-height: 20svh; } }
 
+  /* About this map: how a map page is made, at the foot of its panel above See also */
+  details.about-map { flex: none; border-top: 1px solid var(--rule); }
+  details.about-map summary { padding: .7rem 1.5rem; font: 500 .8125rem/1.3 var(--sans); cursor: pointer; }
+  details.about-map summary:hover { color: var(--accent); }
+  details.about-map > div { max-height: 34svh; overflow-y: auto; padding: 0 1.5rem .75rem; }
+  details.about-map p { margin: 0; font: 400 .8125rem/1.55 var(--sans); color: var(--muted); }
+  @media (max-width: 48rem) { details.about-map summary, details.about-map > div { padding-inline: 1rem; } details.about-map > div { max-height: 20svh; } }
+
   /* Swatch: a colour and its token name (the design reference) */
   .ui-swatch { display: flex; flex-direction: column; gap: var(--s-1); font-size: var(--t-xs); }
   .ui-swatch i { display: block; height: 3rem; border: 1px solid var(--rule); border-radius: var(--r-2); background: var(--c); }
