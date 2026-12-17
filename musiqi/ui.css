@@ -55,7 +55,7 @@ svg .span { fill: var(--c); fill-opacity: .55; } svg .span.dead { fill-opacity: 
 .lin { margin-top: .75rem; display: grid; gap: 1.25rem; }
 .lin ul { list-style: none; padding-left: 1.1rem; border-left: 1px solid var(--rule); }
 .lin > div > ul { padding-left: 0; border: 0; }
-.lin li { padding: .15rem 0; } .lin li > span.who { display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.lin li { padding: .15rem 0; } .lin li > .who { display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
 .lin .dot { width: .6rem; height: .6rem; border-radius: 50%; background: var(--c); flex: none; }
 .lin .yr { color: var(--muted); font-size: .8125rem; font-variant-numeric: tabular-nums; }
 .lin .link { font-size: .6875rem; color: var(--muted); }

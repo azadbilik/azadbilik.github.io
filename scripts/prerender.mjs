@@ -75,6 +75,7 @@ async function take(path, source) {
   const found = await page.evaluate(({ source, MAX }) => {
     const was = new DOMParser().parseFromString(source, 'text/html');
     const KEEP = new Set('H1 H2 H3 H4 P UL OL LI A B I EM STRONG SPAN DIV SECTION ARTICLE NAV TABLE THEAD TBODY TR TH TD DL DT DD FIGCAPTION SMALL BDI TIME BR SUMMARY DETAILS BUTTON LABEL FIGURE BLOCKQUOTE CITE SUP SUB U MARK CODE HEADER FOOTER'.split(' '));
+    const SAY = [[/^(v|num|nn|k)$/, 'data'], [/^(yr|mt|sub)$/, 'small'], [/^(who|name|tt)$/, 'b']];
     const text = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const plain = (node) => {
       if (node.nodeType === 3) return text(node.data.replace(/\s+/g, ' '));
@@ -83,7 +84,11 @@ async function take(path, source) {
       if (node.tagName === 'BR') return '<br>';
       if (!inner.trim()) return '';
       // A control does nothing before the script runs: its words stay, as text
-      const tag = /^(BUTTON|LABEL)$/.test(node.tagName) ? (/<(h\d|p|div|ul)\b/.test(inner) ? 'div' : 'span') : node.tagName.toLowerCase();
+      let tag = /^(BUTTON|LABEL)$/.test(node.tagName) ? (/<(h\d|p|div|ul)\b/.test(inner) ? 'div' : 'span') : node.tagName.toLowerCase();
+      // A span that only groups is left out, and one that marks a value, a year or a name says so
+      // in HTML's own terms, for a reader that looks at the markup (the class stays, for the style)
+      if (tag === 'span' && !node.attributes.length) return ` ${inner} `;
+      if (tag === 'span') tag = SAY.find(([re]) => re.test(node.className))?.[1] ?? 'span';
       const attr = ['class', 'lang', 'dir', 'data-l', ...(tag === 'a' ? ['href'] : [])]
         .filter((a) => node.getAttribute(a)).map((a) => ` ${a}="${text(node.getAttribute(a)).replace(/"/g, '&quot;')}"`).join('');
       return `<${tag}${attr}>${inner}</${tag}>`;
