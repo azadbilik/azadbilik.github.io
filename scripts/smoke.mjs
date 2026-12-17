@@ -34,7 +34,14 @@ const sample = (xs, n) => [...xs].sort(() => Math.random() - 0.5).slice(0, n);
 async function page(url, musts) {
   const r = await get(url);
   if (r.status !== 200) return fail(`${url} → ${r.status || r.error}`);
-  const missing = musts.filter((m) => !(m instanceof RegExp ? m.test(r.body) : r.body.includes(m)));
+  // A page's own script is a file beside it (page.js, marked data-own): what it loads is named there
+  let body = r.body;
+  for (const [, src] of r.body.matchAll(/<script[^>]*\bsrc="([^"]+)"[^>]*\bdata-own\b/g)) {
+    const js = await get(new URL(src, url).href);
+    if (js.status !== 200) return fail(`${url}: ${src} → ${js.status || js.error}`);
+    body += js.body;
+  }
+  const missing = musts.filter((m) => !(m instanceof RegExp ? m.test(body) : body.includes(m)));
   check(missing.length === 0, `${url}${missing.length ? ` lacks ${missing.join(', ')}` : ''}`);
 }
 
