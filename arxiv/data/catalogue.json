@@ -710,7 +710,7 @@
   {
    "id": "siyahiyaalma-1926-zsfsr",
    "c": "statistika",
-   "ia": true,
+   "ia": "azadbilik-siyahiyaalma-1926-zsfsr",
    "src": "prlib/prlib-1638904",
    "thumb": 6,
    "az": "1926-cı il Ümumittifaq siyahıyaalması, c. 14: Zaqafqaziya SFSR",
@@ -719,13 +719,12 @@
    "lang": "ru",
    "holder": "prlib",
    "url": "https://www.prlib.ru/item/1638904",
-   "iaId": "azadbilik-siyahiyaalma-1926-zsfsr",
    "date": "1929"
   },
   {
    "id": "siyahiyaalma-1897-yelizavetpol",
    "c": "statistika",
-   "ia": true,
+   "ia": "azadbilik-siyahiyaalma-1897-yelizavetpol",
    "src": "prlib/prlib-436598",
    "az": "1897-ci il Ümumi siyahıyaalma: Yelizavetpol quberniyası",
    "ru": "Первая всеобщая перепись населения 1897 г.: Елисаветпольская губерния",
@@ -733,8 +732,7 @@
    "date": "1904",
    "lang": "ru",
    "holder": "prlib",
-   "url": "https://www.prlib.ru/item/436598",
-   "iaId": "azadbilik-siyahiyaalma-1897-yelizavetpol"
+   "url": "https://www.prlib.ru/item/436598"
   },
   {
    "id": "persia-sophorum-regnum",

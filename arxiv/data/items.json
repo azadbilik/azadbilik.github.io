@@ -699,14 +699,13 @@
   {
    "id": "siyahiyaalma-1926-zsfsr",
    "c": "statistika",
-   "ia": true,
+   "ia": "azadbilik-siyahiyaalma-1926-zsfsr",
    "az": "1926-cı il Ümumittifaq siyahıyaalması, c. 14: Zaqafqaziya SFSR",
    "ru": "Всесоюзная перепись населения 1926 года. Т. 14. Закавказская СФСР",
    "en": "All-Union census of 1926, vol. 14: Transcaucasian SFSR",
    "lang": "ru",
    "holder": "prlib",
    "url": "https://www.prlib.ru/item/1638904",
-   "iaId": "azadbilik-siyahiyaalma-1926-zsfsr",
    "date": "1929",
    "n": 0,
    "total": 259,
@@ -715,7 +714,7 @@
   {
    "id": "siyahiyaalma-1897-yelizavetpol",
    "c": "statistika",
-   "ia": true,
+   "ia": "azadbilik-siyahiyaalma-1897-yelizavetpol",
    "az": "1897-ci il Ümumi siyahıyaalma: Yelizavetpol quberniyası",
    "ru": "Первая всеобщая перепись населения 1897 г.: Елисаветпольская губерния",
    "en": "The 1897 census: Elisavetpol governorate",
@@ -723,7 +722,6 @@
    "lang": "ru",
    "holder": "prlib",
    "url": "https://www.prlib.ru/item/436598",
-   "iaId": "azadbilik-siyahiyaalma-1897-yelizavetpol",
    "n": 0,
    "total": 204,
    "ratio": 0.809
