@@ -81,10 +81,18 @@ print('aspect', (hi - lo) / sc)
 
 # ---- the table
 LANG = ['AZ_LATIN', 'FA', 'AZ_ARABIC', 'RU', 'DE', 'AR', 'EN', 'TR', 'AZ_CYRILLIC', 'XCL', 'OTK']   # index.html names them in this order
-GEN = ['ghazal', 'masnavi', 'rubai', 'qasida', 'verse', 'prose', 'play', 'essay', 'letter', 'memoir']   # verse = other poems
+GEN = ['ghazal', 'masnavi', 'rubai', 'qasida', 'qosma', 'gerayli', 'bayati', 'free', 'verse', 'prose', 'play', 'other']   # verse = other poems; other = essay, letter, memoir
+# Poems the library has no form for get one read from their shape (scripts/classify-forms.py → forms-inferred.csv)
+INFERRED = {}
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forms-inferred.csv')) as fh:
+    next(fh)
+    for line in fh:
+        s_, f_ = line.rstrip('\n').split(',', 1); INFERRED[s_] = f_
+FORM = {'GHAZAL': 0, 'MASNAVI': 1, 'RUBAI': 2, 'QASIDA': 3, 'FREE_VERSE': 7,
+        'ghazal': 0, 'masnavi': 1, 'rubai': 2, 'qasida': 3, 'qosma': 4, 'gerayli': 5, 'bayati': 6, 'free verse': 7}
 def gen(r):
-    if r['g'] == 'POEM': return {'GHAZAL': 0, 'MASNAVI': 1, 'RUBAI': 2, 'QASIDA': 3}.get(r['f'], 4)
-    return {'PROSE': 5, 'PLAY': 6, 'ESSAY': 7, 'PHILOSOPHY': 7, 'LETTER': 8, 'MEMOIR': 9}[r['g']]
+    if r['g'] == 'POEM': return FORM.get(r['f'], FORM.get(INFERRED.get(r['slug']), 8))
+    return {'PROSE': 9, 'PLAY': 10, 'ESSAY': 11, 'PHILOSOPHY': 11, 'LETTER': 11, 'MEMOIR': 11}[r['g']]
 authors, aidx = [], {}
 for r in rows:
     if r['a'] not in aidx:

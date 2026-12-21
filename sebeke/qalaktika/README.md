@@ -38,7 +38,7 @@ The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/a
 4. **Map.** UMAP (`metric=cosine`, `random_state=42`) to two dimensions; coordinates fitted into a 16-bit square (the 0.05% farthest points are clipped to the edge).
 5. **Nearest works.** The ten nearest by cosine similarity in the full 1,024-dimensional space, not in the 2-D map, so they are not distorted by the projection. Works with the same author are not excluded.
 6. **Time.** A work's own year where the library has one (about 12% of works); otherwise its author's birth year + 30, marked `approx` on the card and in the data (`e = 1`). Works with neither (about 10%, the folk literature among them) show only when the slider is at «all». Centuries are by that year; a Persian poet of the 13th century and an Azerbaijani one of the 20th share nothing but the axis.
-7. **Colours.** Century: before 1200, then one per century. Author: the twelve with most works, the rest grey. Genre: ghazal, masnavi, rubai, qasida, other verse (from the library's `form`; many verse works have none), prose, play, essay (with philosophy), letter, memoir. Language: the work's original language, which for a translation-only work is the original's, not the text shown.
+7. **Colours.** Century: before 1200, then one per century. Author: the twelve with most works, the rest grey. Genre: ghazal, masnavi, rubai, qasida, qoşma, gəraylı, bayatı, free verse, other verse, prose, play, and essay, letter and memoir together (with philosophy). A poem's form is the library's `form` where it has one; otherwise, for 12,714 poems, the form read from the poem's shape by `scripts/classify-forms.py` (line count, stanzas, which lines rhyme, syllables per line; list in `scripts/forms-inferred.csv`). The library's form list has no qoşma, gəraylı or bayatı, so those three come only from the shape. The rules find again 86–94% of the ghazals and 84–93% of the rubais the library labels, and send the rest to other verse rather than to a wrong form. A Persian four-line poem rhyming AA xA is taken as a rubai (except in Saib's «pərakəndə» section, where such pieces are ghazal fragments): only the metre would settle it. Language: the work's original language, which for a translation-only work is the original's, not the text shown.
 
 ## Model check
 
@@ -56,14 +56,14 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 - Two continents, **Persian verse** (18,600 works: Saib Tabrizi, Khaqani, Awhadi…) and **Azerbaijani**, with almost nothing between them: 97% of a work's ten nearest are in its own language.
 - The Persian continent is arranged by century and by form (ghazals, masnavis and quatrains in their own regions); the Azerbaijani one has 20th-century verse (Soviet and modern) as its large mass, with 19th-century and older verse along one side and the prose (novels, plays, stories) at one end. Which way up the map comes out changes from build to build (only Persian on the left is fixed).
 - **Islands:** Qazi Burhan al-Din's 1,454 ghazals (14th century, Old Anatolian Turkic spelling, `güneş toğısar`) sit alone, far from the other Azerbaijani verse; so do Sam Mirza's Persian prose tazkira, Zeyn al-Abedin Maraghei's prose, Chingiz Abdullayev's Russian detective stories, and Süleyman Rəhimov's prose (a spelling of its own).
-- Of a work's ten nearest, 31% are by the same author, 73% have the same genre/form, and 72% (of dated works) are of the same century.
+- Of a work's ten nearest, 31% are by the same author, 59% have the same genre/form (73% before the forms read from shape split the large «other verse» group, 2026-12-21), and 72% (of dated works) are of the same century.
 
 ## Caveats
 
 - Similarity is of text as typed: Persian originals with an Azerbaijani translation sit near each other, but old spellings, OCR slips and the library's transliterations also pull works together (or apart).
 - Poems by one poet cluster, partly through shared subject and form, partly through shared spelling. The map shows what the model reads as alike, not literary influence.
 - Only the first and a few later pages of a long work are read.
-- Approximate: all years from an author's birth year; the genre of verse without a `form`.
+- Approximate: all years from an author's birth year; the genre of verse without a `form`, read from its shape (about 23,800 poems still fit no form and stay «other verse»; modern Azerbaijani rhymed couplets and quatrains in syllabic metre are among them on purpose).
 - Close in the 2-D map is not a promise: UMAP keeps only about 3% of a work's exact ten nearest within its own ten nearest on the page, and about 9% within the nearest fifty. The nearest-works list is computed in the full space and is the reliable one.
 - Neighbour counts above come from the data in this folder at the date of the build (2026-12-21, 63,524 works).
 
