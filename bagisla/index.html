@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Mətn bağışla · Azad Bilik</title>
+<meta name="description" content="Öz yazdığınız məktubu, essesi, hekayəni və ya gündəliyi açıq Azərbaycan dili korpusuna bağışlayın. Donate your own writing to an open corpus of Azerbaijani, so that language technology learns how Azerbaijani is really written.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/bagisla/">
+<meta property="og:title" content="Mətn bağışla · Azad Bilik">
+<meta property="og:description" content="Öz yazdığınızı açıq Azərbaycan dili korpusuna bağışlayın.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  .text { max-width: var(--measure); margin-inline: auto; padding-block: 2rem 4rem; }
+  .text h1 { margin: 0 0 1.5rem; }
+  .text h2 { margin: 3rem 0 .75rem; font: 400 clamp(1.5rem, 1.3rem + 1vw, 2rem)/1.15 var(--serif); letter-spacing: -.015em; }
+  .text p, .text li { font: 400 var(--t-lg)/1.6 var(--serif); }
+  .text p { margin: 0 0 1rem; }
+  .text ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  .text p a { text-decoration-color: var(--muted); }
+  .text .note { margin: 2rem 0 0; font: 400 var(--t-sm)/1.55 var(--sans); color: var(--muted); }
+  .donate { display: grid; gap: var(--s-4); margin-top: var(--s-5); }
+  .donate .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s-4); }
+  .donate textarea { min-height: 18rem; font: 400 var(--t-md)/1.55 var(--serif); }
+  .donate fieldset { display: grid; gap: var(--s-3); margin: 0; padding: var(--s-4); border: 1px solid var(--rule); border-radius: var(--r-3); }
+  .donate legend { padding: 0 var(--s-2); }
+  .donate .ui-check { align-items: flex-start; line-height: 1.45; }
+  .donate .ui-check input { margin-top: .2rem; flex: none; }
+  .donate .count { justify-self: end; color: var(--muted); font-size: var(--t-xs); }
+  .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  .result { margin: 0 0 var(--s-5); }
+  .result[hidden] { display: none; }
+</style>
+</head>
+<body>
+<header class="hub-header"></header><script src="/shared/header.js"></script>
+
+<main class="ui-wrap">
+  <div class="text">
+    <h1 class="ui-title"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарите текст</span><span data-l="en">Donate your writing</span></h1>
+
+    <div class="result ui-note is-ok" id="sent" hidden role="status">
+      <span data-l="az">Sağ olun! Mətniniz çatdı. Redaktor oxuduqdan sonra korpusa daxil olacaq. İstinad nömrəsi:</span><span data-l="ru">Спасибо! Текст получен. Он войдёт в корпус после того, как его прочтёт редактор. Номер обращения:</span><span data-l="en">Thank you! Your text has arrived. It goes into the corpus once an editor has read it. Reference:</span> <code id="ref"></code>
+    </div>
+    <div class="result ui-note is-bad" id="failed" hidden role="alert">
+      <span data-err="text"><span data-l="az">Mətn ən azı 30 söz, ən çoxu 50 000 simvol olmalıdır.</span><span data-l="ru">Текст должен быть не короче 30 слов и не длиннее 50 000 знаков.</span><span data-l="en">The text needs at least 30 words and at most 50,000 characters.</span></span>
+      <span data-err="consent"><span data-l="az">Göndərmək üçün dörd razılığın hamısını işarələyin.</span><span data-l="ru">Чтобы отправить, отметьте все четыре согласия.</span><span data-l="en">Please tick all four agreements to send.</span></span>
+      <span data-err="version"><span data-l="az">Razılıq mətni yenilənib. Səhifəni yeniləyib yenidən göndərin.</span><span data-l="ru">Текст согласия обновился. Обновите страницу и отправьте снова.</span><span data-l="en">The agreement has changed. Please reload the page and send again.</span></span>
+      <span data-err="fields"><span data-l="az">Sahələrdən biri düz doldurulmayıb (il və ya e-poçt). Yoxlayıb yenidən göndərin.</span><span data-l="ru">Одно из полей заполнено неверно (год или e-mail). Проверьте и отправьте снова.</span><span data-l="en">One of the fields isn’t right (the year or the email). Please check and send again.</span></span>
+      <span data-err="other"><span data-l="az">Nəsə alınmadı. Bir azdan yenidən cəhd edin və ya bizə yazın: hello@azadbilik.org</span><span data-l="ru">Что-то пошло не так. Попробуйте чуть позже или напишите нам: hello@azadbilik.org</span><span data-l="en">Something went wrong. Please try again later, or write to hello@azadbilik.org</span></span>
+    </div>
+
+    <p><span data-l="az">Kompüterlər və süni intellekt Azərbaycan dilini pis bilir, çünki açıq yazılmış Azərbaycan mətni azdır: əsasən rəsmi sənədlər və xəbərlər. İnsanların həqiqətən necə yazdığı, məktubda, gündəlikdə, hekayədə, öz ləhcəsində, demək olar ki, yoxdur.</span><span data-l="ru">Компьютеры и искусственный интеллект плохо знают азербайджанский, потому что открытых азербайджанских текстов мало: в основном официальные документы и новости. Того, как люди пишут на самом деле, в письмах, дневниках, рассказах, на своём диалекте, почти нет.</span><span data-l="en">Computers and AI know Azerbaijani badly, because little Azerbaijani text is openly available, and most of it is official documents and news. How people actually write, in letters, diaries, stories and their own dialect, is almost missing.</span></p>
+    <p><span data-l="az">Öz yazdığınızı bağışlasanız, onu <a href="https://github.com/azadbilik">Azad Bilik</a>-in açıq korpusuna qatarıq. Korpusu hər kəs pulsuz götürə bilər: dil proqramları, orfoqrafiya yoxlayıcıları, tərcümə, tədqiqat üçün.</span><span data-l="ru">Если вы подарите свой текст, мы добавим его в открытый корпус <a href="https://github.com/azadbilik">Azad Bilik</a>. Корпус может бесплатно взять любой: для языковых программ, проверки орфографии, перевода, исследований.</span><span data-l="en">If you donate your writing, we add it to <a href="https://github.com/azadbilik">Azad Bilik</a>’s open corpus. Anyone may take the corpus for free: for language software, spell-checkers, translation and research.</span></p>
+
+    <h2><span data-l="az">Nə göndərmək olar</span><span data-l="ru">Что можно прислать</span><span data-l="en">What to send</span></h2>
+    <ul>
+      <li><span data-l="az">Yalnız öz sözlərinizi: məktub, esse, hekayə, gündəlik, şeir, xatirə, uzun mesaj.</span><span data-l="ru">Только свои слова: письмо, эссе, рассказ, дневник, стихи, воспоминания, длинное сообщение.</span><span data-l="en">Only your own words: a letter, an essay, a story, a diary, a poem, a memoir, a long message.</span></li>
+      <li><span data-l="az">Necə danışırsınızsa, elə yazın: ləhcə, danışıq dili, rus sözləri qarışıq, hamısı faydalıdır. Düzəltməyin.</span><span data-l="ru">Пишите, как говорите: диалект, разговорная речь, вперемешку с русскими словами, всё полезно. Не исправляйте.</span><span data-l="en">Write as you speak: dialect, everyday speech, mixed with Russian words, it all helps. Don’t tidy it up.</span></li>
+      <li><span data-l="az">Latın, kiril və ya ərəb əlifbası ilə.</span><span data-l="ru">Латиницей, кириллицей или арабским письмом.</span><span data-l="en">In the Latin, Cyrillic or Arabic script.</span></li>
+      <li><span data-l="az">Başqasının yazdığını, kitabdan və ya saytdan köçürüləni göndərməyin.</span><span data-l="ru">Не присылайте написанное другими, переписанное из книг или с сайтов.</span><span data-l="en">Don’t send what someone else wrote, or anything copied from a book or a website.</span></li>
+    </ul>
+    <p class="ui-note is-warn"><span data-l="az">Mətn hamıya açıq olacaq. Başqa insanların adlarını, telefon nömrələrini, ünvanlarını silin və ya dəyişin. Sizi və ya başqasını təhlükəyə sala biləcək heç nə yazmayın. Adınızı və e-poçtunuzu dərc etmirik, amma mətnin özü dərc olunur.</span><span data-l="ru">Текст будет открыт для всех. Удалите или замените имена других людей, телефоны, адреса. Не пишите ничего, что может подвергнуть опасности вас или кого-то ещё. Ваше имя и e-mail мы не публикуем, но сам текст публикуется.</span><span data-l="en">The text will be open to everyone. Remove or change other people’s names, phone numbers and addresses. Don’t write anything that could put you or anyone else at risk. We don’t publish your name or email, but the text itself is published.</span></p>
+
+    <form class="donate" method="post" action="https://kitabxana.az/api/donations" accept-charset="utf-8">
+      <input type="hidden" name="consent_version" value="2026-12-21">
+      <input type="hidden" name="lang" value="az">
+      <label class="trap" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+
+      <label class="ui-field">
+        <span><span data-l="az">Mətn</span><span data-l="ru">Текст</span><span data-l="en">Text</span></span>
+        <textarea class="ui-textarea" name="text" required minlength="150" maxlength="50000"></textarea>
+        <small class="count" id="count"></small>
+      </label>
+
+      <div class="row">
+        <label class="ui-field">
+          <span><span data-l="az">Nə yazmısınız</span><span data-l="ru">Что это</span><span data-l="en">What it is</span></span>
+          <select class="ui-select" name="kind" required>
+            <option value="letter" data-o="Məktub|Письмо|Letter">Məktub</option>
+            <option value="essay" data-o="Esse|Эссе|Essay">Esse</option>
+            <option value="story" data-o="Hekayə|Рассказ|Story">Hekayə</option>
+            <option value="diary" data-o="Gündəlik|Дневник|Diary">Gündəlik</option>
+            <option value="poem" data-o="Şeir|Стихи|Poem">Şeir</option>
+            <option value="memoir" data-o="Xatirə|Воспоминания|Memoir">Xatirə</option>
+            <option value="message" data-o="Mesaj|Сообщение|Message">Mesaj</option>
+            <option value="other" data-o="Başqa|Другое|Other">Başqa</option>
+          </select>
+        </label>
+        <label class="ui-field">
+          <span><span data-l="az">Əlifba</span><span data-l="ru">Письмо</span><span data-l="en">Script</span></span>
+          <select class="ui-select" name="script">
+            <option value="LATIN" data-o="Latın|Латиница|Latin">Latın</option>
+            <option value="CYRILLIC" data-o="Kiril|Кириллица|Cyrillic">Kiril</option>
+            <option value="ARABIC" data-o="Ərəb|Арабское|Arabic">Ərəb</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row">
+        <label class="ui-field">
+          <span><span data-l="az">Başlıq (istəyə görə)</span><span data-l="ru">Заголовок (по желанию)</span><span data-l="en">Title (optional)</span></span>
+          <input class="ui-input" name="title" maxlength="200">
+        </label>
+        <label class="ui-field">
+          <span><span data-l="az">Harada böyümüsünüz (istəyə görə)</span><span data-l="ru">Где вы выросли (по желанию)</span><span data-l="en">Where you grew up (optional)</span></span>
+          <input class="ui-input" name="region" maxlength="200">
+          <small><span data-l="az">Ləhcəni tanımaq üçün: şəhər və ya rayon</span><span data-l="ru">Чтобы узнать диалект: город или район</span><span data-l="en">To tell the dialect: a town or district</span></small>
+        </label>
+        <label class="ui-field">
+          <span><span data-l="az">Yazıldığı il (istəyə görə)</span><span data-l="ru">Год написания (по желанию)</span><span data-l="en">Year written (optional)</span></span>
+          <input class="ui-input" name="year" inputmode="numeric" pattern="(19|20)[0-9]{2}" maxlength="4">
+        </label>
+      </div>
+
+      <label class="ui-field">
+        <span><span data-l="az">E-poçt (istəyə görə)</span><span data-l="ru">E-mail (по желанию)</span><span data-l="en">Email (optional)</span></span>
+        <input class="ui-input" type="email" name="email" maxlength="200" autocomplete="email">
+        <small><span data-l="az">Yalnız bu mətnlə bağlı sizə yazmaq üçün. Dərc olunmur.</span><span data-l="ru">Только чтобы написать вам об этом тексте. Не публикуется.</span><span data-l="en">Only to write to you about this text. Never published.</span></small>
+      </label>
+
+      <fieldset>
+        <legend class="ui-label"><span data-l="az">Razılıq</span><span data-l="ru">Согласие</span><span data-l="en">Agreement</span></legend>
+        <label class="ui-check"><input type="checkbox" name="consent_own" required> <span><span data-l="az">Bu mətni özüm yazmışam və ona başqa heç kimin hüququ yoxdur.</span><span data-l="ru">Этот текст написал(а) я сам(а), и больше ни у кого нет прав на него.</span><span data-l="en">I wrote this text myself, and nobody else holds rights to it.</span></span></label>
+        <label class="ui-check"><input type="checkbox" name="consent_cc0" required> <span><span data-l="az">Onu ictimai mülkiyyətə verirəm (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.az">CC0</a>): hər kəs onu köçürə, dəyişə, dərc edə və istənilən məqsədlə, o cümlədən süni intellekt öyrətmək üçün işlədə bilər. Mətn dərc olunandan sonra bunu geri almaq olmur.</span><span data-l="ru">Я передаю его в общественное достояние (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ru">CC0</a>): любой может копировать, изменять, публиковать и использовать его для любых целей, в том числе для обучения ИИ. После публикации это нельзя отозвать.</span><span data-l="en">I give it to the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>): anyone may copy, change, publish and use it for any purpose, including training AI. Once it is published, this can’t be taken back.</span></span></label>
+        <label class="ui-check"><input type="checkbox" name="consent_private" required> <span><span data-l="az">Mətndə başqa insanların şəxsi məlumatları (ad, telefon, ünvan) yoxdur.</span><span data-l="ru">В тексте нет личных данных других людей (имён, телефонов, адресов).</span><span data-l="en">The text contains no one else’s personal details (names, phone numbers, addresses).</span></span></label>
+        <label class="ui-check"><input type="checkbox" name="consent_age" required> <span><span data-l="az">16 yaşım var və ya böyüyəm.</span><span data-l="ru">Мне 16 лет или больше.</span><span data-l="en">I am 16 or older.</span></span></label>
+      </fieldset>
+
+      <div><button class="ui-btn is-primary" type="submit"><span data-l="az">Bağışla</span><span data-l="ru">Подарить</span><span data-l="en">Donate</span></button></div>
+    </form>
+
+    <h2><span data-l="az">Mətnə nə olur</span><span data-l="ru">Что будет с текстом</span><span data-l="en">What happens to the text</span></h2>
+    <p><span data-l="az">Redaktor hər mətni oxuyur. Uyğun olanlar korpusun növbəti buraxılışına girir, adınız və e-poçtunuz olmadan, yalnız göstərdiyiniz növ, əlifba, bölgə və il ilə.</span><span data-l="ru">Редактор читает каждый текст. Подходящие входят в следующий выпуск корпуса, без вашего имени и e-mail, только с указанными вами видом, письмом, местом и годом.</span><span data-l="en">An editor reads every text. Those that fit go into the corpus’s next release, without your name or email, with only the kind, script, place and year you gave.</span></p>
+    <p><span data-l="az">Dərc olunana qədər fikrinizi dəyişə bilərsiniz: istinad nömrəsi ilə <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a> ünvanına yazın, mətni silərik.</span><span data-l="ru">До публикации вы можете передумать: напишите на <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a> с номером обращения, и мы удалим текст.</span><span data-l="en">Until it is published you can change your mind: write to <a href="mailto:hello@azadbilik.org">hello@azadbilik.org</a> with your reference and we delete the text.</span></p>
+    <p class="note"><span data-l="az">Saxladığımız: mətn, formada yazdıqlarınız və razılaşdığınız razılıq mətninin tarixi. IP ünvanınızı saxlamırıq. E-poçt yalnız sizinlə əlaqə üçündür və heç vaxt dərc olunmur və ya başqasına verilmir.</span><span data-l="ru">Что мы храним: текст, то, что вы указали в форме, и дату текста согласия. Ваш IP-адрес мы не храним. E-mail нужен только для связи с вами, никогда не публикуется и никому не передаётся.</span><span data-l="en">What we keep: the text, what you wrote in the form, and the date of the agreement you accepted. We don’t keep your IP address. Your email is only for reaching you, and is never published or passed on.</span></p>
+  </div>
+</main>
+<script>
+  const T = { az: 'Mətn bağışla', ru: 'Подарите текст', en: 'Donate your writing' };
+  const form = document.querySelector('.donate');
+  // Local preview posts to a local API (kitabxana: PORT=4055, DONATIONS_RETURN_URL=http://localhost:…/bagisla/)
+  if (['localhost', '127.0.0.1'].includes(location.hostname)) form.action = 'http://localhost:4055/api/donations';
+
+  function apply(l) {
+    document.documentElement.lang = l;
+    document.title = `${T[l]} · Azad Bilik`;
+    form.elements.lang.value = l;
+    const i = ['az', 'ru', 'en'].indexOf(l);
+    form.querySelectorAll('option[data-o]').forEach((o) => o.textContent = o.dataset.o.split('|')[i]);
+    document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
+  }
+  apply(document.documentElement.lang);
+  document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+    const l = b.dataset.lang;
+    try { localStorage.setItem('lang', l); } catch {}
+    const u = new URL(location.href);
+    if (l === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', l);
+    history.replaceState(null, '', u);
+    apply(l);
+  }));
+
+  // The answer from the API: ?sent=<reference> or ?error=<reason>
+  const q = new URLSearchParams(location.search);
+  if (q.get('sent')) {
+    document.getElementById('sent').hidden = false;
+    document.getElementById('ref').textContent = q.get('sent') === 'ok' ? '' : q.get('sent');
+    form.hidden = true;
+  } else if (q.get('error')) {
+    const box = document.getElementById('failed');
+    const reason = box.querySelector(`[data-err="${CSS.escape(q.get('error'))}"]`) ? q.get('error') : 'other';
+    box.querySelectorAll('[data-err]').forEach((e) => e.hidden = e.dataset.err !== reason);
+    box.hidden = false;
+  }
+
+  const text = form.elements.text;
+  const count = document.getElementById('count');
+  // A draft stays on this device only, so an error answer doesn't lose the text; sent, it is cleared
+  const DRAFT = 'bagisla-draft';
+  try {
+    if (q.get('sent')) localStorage.removeItem(DRAFT);
+    else if (!text.value) text.value = localStorage.getItem(DRAFT) ?? '';
+  } catch {}
+  text.addEventListener('input', () => { try { localStorage.setItem(DRAFT, text.value); } catch {} });
+  const words = () => text.value.split(/\s+/).filter(Boolean).length;
+  const show = () => count.textContent = `${words()} / 30+`;
+  text.addEventListener('input', () => { show(); text.setCustomValidity(''); });
+  form.addEventListener('submit', (e) => {
+    if (words() < 30) {
+      e.preventDefault();
+      text.setCustomValidity({ az: 'Ən azı 30 söz', ru: 'Не меньше 30 слов', en: 'At least 30 words' }[document.documentElement.lang] ?? 'At least 30 words');
+      text.reportValidity();
+    }
+  });
+  show();
+</script>
+</body>
+</html>
