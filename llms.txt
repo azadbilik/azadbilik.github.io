@@ -76,4 +76,5 @@ Pages are in Azerbaijani; add ?lang=ru or ?lang=en for Russian or English. The t
 
 ## Layihə
 
+- [Mətn bağışla](https://azadbilik.org/bagisla/): Öz yazdığınız məktubu, essesi, hekayəni və ya gündəliyi açıq Azərbaycan dili korpusuna bağışlayın. Donate your own writing to an open corpus of Azerbaijani, so that language technology learns how Azerbaijani is really written.
 - [Layihə haqqında](https://azadbilik.org/haqqinda/): Azad Bilik nədir və kimlərin əməyi üzərində qurulub: kitabxanalara, arxivlərə, muzeylərə və könüllülərə təşəkkür. What Azad Bilik is, and thanks to the libraries, archives, museums and volunteers it is built on.
