@@ -81,7 +81,7 @@
     "iskandar-enthroned"
    ],
    "note": {
-    "az": "Doğulur, Nikomaxdan dərs alır, atası Filqusun taxtına çıxır.",
+    "az": "İskəndər doğulur, Nikomaxdan dərs alır, sonra atası Filqusun taxtına çıxır.",
     "ru": "Рождение, учёба у Никомаха, восшествие на трон отца, Филикуса.",
     "en": "Born, taught by Nicomachus, takes his father Filqus's throne."
    }
@@ -204,7 +204,7 @@
     "iskandar-at-kaaba"
    ],
    "note": {
-    "az": "Həcc ziyarəti.",
+    "az": "Kəbəni ziyarət edir.",
     "ru": "Паломничество.",
     "en": "The pilgrimage."
    }
@@ -230,7 +230,7 @@
     "nushaba-feast"
    ],
    "note": {
-    "az": "Öz elçisi kimi Nüşabənin sarayına gəlir; Nüşabə ona öz şəklini göstərir.",
+    "az": "Nüşabənin sarayına elçi qılığında gəlir, Nüşabə onu şəklindən tanıyır.",
     "ru": "Под видом собственного посла приходит ко двору Нушабе; она показывает ему его портрет.",
     "en": "Comes to Nushaba’s court disguised as his own envoy; she shows him his portrait."
    }
@@ -298,7 +298,7 @@
    ],
    "scenes": [],
    "note": {
-    "az": "Xorasandan Hindistana yol.",
+    "az": "Xorasandan keçib Hindistana gedir.",
     "ru": "Через Хорасан — в Индию.",
     "en": "Through Khurasan, on to India."
    }
@@ -372,7 +372,7 @@
    ],
    "approx": true,
    "note": {
-    "az": "Xaqan özü elçi kimi gəlir; Rum və Çin rəssamlarının yarışı.",
+    "az": "Xaqan özü elçi qılığında gəlir, Rum və Çin rəssamları yarışır.",
     "ru": "Хакан сам приходит под видом посла; состязание румских и китайских художников.",
     "en": "The Khaqan comes as his own envoy; the contest of the Greek and Chinese painters."
    }
@@ -430,7 +430,7 @@
    ],
    "approx": true,
    "note": {
-    "az": "Səqlab və qıpçaq çöllərində ruslarla yeddi döyüş; Nüşabə azad olunur (yeri təxminidir).",
+    "az": "Ruslarla yeddi dəfə döyüşür, Nüşabəni azad edir. Yeri təxminidir.",
     "ru": "Семь битв с русами в славянских и кыпчакских степях; Нушабе освобождена (место приблизительно).",
     "en": "Seven battles with the Rus on the Slav and Kipchak steppes; Nushaba is freed (the place is approximate)."
    }
