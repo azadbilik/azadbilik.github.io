@@ -28,7 +28,7 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 
 When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes up to 65,536 works and 32-bit ones beyond that: `build.py` switches by itself, and the page and the library's `similar` script tell which by the file's size.
 
-The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 63,524 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
+The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 64,186 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
 ## Method
 
@@ -53,7 +53,7 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 
 ## What the map shows
 
-- Two continents, **Persian verse** (18,600 works: Saib Tabrizi, Khaqani, Awhadi…) and **Azerbaijani**, with almost nothing between them: 97% of a work's ten nearest are in its own language.
+- Two continents, **Persian verse** (18,700 works: Saib Tabrizi, Khaqani, Awhadi…) and **Azerbaijani**, with almost nothing between them: 96% of a work's ten nearest are in its own language.
 - The Persian continent is arranged by century and by form (ghazals, masnavis and quatrains in their own regions); the Azerbaijani one has 20th-century verse (Soviet and modern) as its large mass, with 19th-century and older verse along one side and the prose (novels, plays, stories) at one end. Which way up the map comes out changes from build to build (only Persian on the left is fixed).
 - **Islands:** Qazi Burhan al-Din's 1,454 ghazals (14th century, Old Anatolian Turkic spelling, `güneş toğısar`) sit alone, far from the other Azerbaijani verse; so do Sam Mirza's Persian prose tazkira, Zeyn al-Abedin Maraghei's prose, Chingiz Abdullayev's Russian detective stories, and Süleyman Rəhimov's prose (a spelling of its own).
 - Of a work's ten nearest, 31% are by the same author, 59% have the same genre/form (73% before the forms read from shape split the large «other verse» group, 2026-12-21), and 72% (of dated works) are of the same century.
@@ -65,7 +65,7 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 - Only the first and a few later pages of a long work are read.
 - Approximate: all years from an author's birth year; the genre of verse without a `form`, read from its shape (about 23,800 poems still fit no form and stay «other verse»; modern Azerbaijani rhymed couplets and quatrains in syllabic metre are among them on purpose).
 - Close in the 2-D map is not a promise: UMAP keeps only about 3% of a work's exact ten nearest within its own ten nearest on the page, and about 9% within the nearest fifty. The nearest-works list is computed in the full space and is the reliable one.
-- Neighbour counts above come from the data in this folder at the date of the build (2026-12-21, 63,524 works).
+- Neighbour counts above come from the data in this folder at the date of the build (2026-12-22, 64,186 works).
 
 ## Size
 
