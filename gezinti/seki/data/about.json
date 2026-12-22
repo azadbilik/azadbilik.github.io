@@ -1,56 +1,56 @@
 {
   "sekixanovlar-evi": {
-    "az": "XVIII əsrin ikinci yarısına aid iki mərtəbəli ev, Xan sarayından qərbdə. Şəki xanlarının qohumlarına məxsus olub, ona görə Şəkixanovlar sarayı da deyilir.",
+    "az": "Bu iki mərtəbəli evi XVIII əsrin ikinci yarısında tikiblər. Şəki xanlarının qohumlarının evi olub, ona görə Şəkixanovlar sarayı da deyirlər. Xan sarayından qərbdədir.",
     "ru": "Двухэтажный дом второй половины XVIII века, к западу от Ханского дворца. Принадлежал родственникам шекинских ханов, поэтому его называют и дворцом Шекихановых.",
     "en": "A two-storey house from the later 18th century, west of the Khan's Palace. It belonged to relatives of the Şəki khans, which is why it is also called the Shakikhanovs' palace."
   },
   "xan-mescidi": {
-    "az": "XVIII əsrə aid məscid, əvvəllər Birinci xan məscidi adlanırdı. Yanında xanların və onların nəslinin dəfn olunduğu Xan qəbiristanlığı var.",
+    "az": "XVIII əsrin məscididir. Xanları və onların nəslini yanındakı Xan qəbiristanlığında basdırıblar. Əvvəllər buna Birinci xan məscidi deyirdilər.",
     "ru": "Мечеть XVIII века, прежде называвшаяся Первой ханской мечетью. Рядом — Ханское кладбище, где хоронили ханов и их потомков.",
     "en": "An 18th-century mosque, once called the First Khan's Mosque. Beside it is the khans' cemetery, where the khans and their descendants were buried."
   },
   "asagi-karvansara": {
-    "az": "XVII əsrə aid karvansara, iti axan Qurcana çayının yanında, çətin relyefdə tikilib, buna görə planı trapesiyadır. Təxminən 8000 m² sahədə 242-yə yaxın otaq var, dörd tərəfdən darvazası var. Darvazalar bağlananda karvansara əlçatmaz qalaya dönürdü.",
+    "az": "XVII əsrdə tikilib, 242-yə yaxın otağı var. Darvazaları bağlananda qalaya dönürdü. Dörd tərəfdən darvazası var, sahəsi təxminən 8000 m²-dir. İti axan Qurcana çayının yanında, çətin yerdə tikiblər, ona görə planı trapesiyadır.",
     "ru": "Караван-сарай XVII века у быстрой реки Гурджана; из-за трудного рельефа он в плане трапеция. На площади около 8000 м² — примерно 242 комнаты, ворота с четырёх сторон. Когда их закрывали, караван-сарай становился неприступной крепостью.",
     "en": "A 17th-century caravanserai by the fast-flowing Gurjana river; the awkward ground gave it a trapezoid plan. It covers about 8,000 m², with some 242 rooms and gates on four sides. With the gates shut, it became a fortress."
   },
   "tagli-korpuler": {
-    "az": "XVIII əsrdə Qurcana çayının üstündə bişmiş kərpic və əhənglə tikilmiş tağlı körpülər; dördü salamat qalıb. Biri Yuxarı karvansaranın qarşısındadır və 2010-cu ildə bərpa olunub.",
+    "az": "Qurcana çayının üstündə XVIII əsrdə tikiblər, dördü salamat qalıb. Bişmiş kərpicdən və əhəngdəndir. Yuxarı karvansaranın qarşısındakını 2010-cu ildə bərpa ediblər.",
     "ru": "Арочные мосты XVIII века через Гурджану, из жжёного кирпича на извести; уцелели четыре. Один из них, перед Верхним караван-сараем, восстановлен в 2010 году.",
     "en": "Arched bridges of fired brick and lime over the Gurjana, built in the 18th century; four survive. One, in front of the Upper Caravanserai, was restored in 2010."
   },
   "yuxari-karvansara": {
-    "az": "XVII əsrə aid karvansara. Aşağı karvansara ilə birlikdə yerli ustaların tikdiyi bu iki karvansara ölçüsünə və ticarət üçün rahatlığına görə Cənubi Qafqazda qeydə alınmışların ən böyükləridir. Binanın bir hissəsi indi otel kimi işləyir.",
+    "az": "XVII əsrdə tikilib, bir hissəsi indi oteldir. Bunu da, Aşağı karvansaranı da yerli ustalar tikib. İkisi Cənubi Qafqazda qeydə alınmış karvansaraların ən böyükləridir, ticarət üçün də rahat olub.",
     "ru": "Караван-сарай XVII века. Вместе с Нижним, построенным теми же местными мастерами, это крупнейшие из известных караван-сараев Закавказья. Часть здания сейчас работает как гостиница.",
     "en": "A 17th-century caravanserai. With the Lower Caravanserai, also the work of local builders, it is among the largest recorded in the South Caucasus. Part of the building is now a hotel."
   },
   "imam-eli-mescidi": {
-    "az": "XVIII əsrdə tikilmiş məscid, karvansaraların yuxarısında. Şəkinin tarixi mərkəzi ilə birlikdə UNESCO-nun Ümumdünya irsi siyahısındadır.",
+    "az": "Karvansaralardan yuxarıdadır, XVIII əsrdə tikilib. Şəkinin tarixi mərkəzi ilə birlikdə UNESCO-nun Ümumdünya irsi siyahısındadır.",
     "ru": "Мечеть XVIII века, выше караван-сараев. Вместе с историческим центром Шеки входит в список Всемирного наследия ЮНЕСКО.",
     "en": "An 18th-century mosque above the caravanserais. It is part of Şəki's historic centre on the UNESCO World Heritage list."
   },
   "seki-qalasi": {
-    "az": "Şəki xanı Hacı Çələbinin qalası; şəhər Nuxa adlananda Nuxa qalası deyilirdi. Divarların içində Xan sarayı, tarix muzeyi və köhnə kilsə durur. Azərbaycanda dövrümüzə çatmış ən böyük orta əsr istehkamlarından biridir.",
+    "az": "Hacı Çələbi xanın qalasıdır. Xan sarayı da, tarix muzeyi də, köhnə kilsə də divarların içindədir. Şəhərin adı Nuxa olanda Nuxa qalası deyirdilər. Azərbaycanda dövrümüzə çatmış ən böyük orta əsr istehkamlarından biridir.",
     "ru": "Крепость шекинского хана Гаджи Челеби; когда город назывался Нуха, её звали Нухинской. За стенами стоят Ханский дворец, исторический музей и бывшая церковь. Одно из крупнейших сохранившихся средневековых укреплений Азербайджана.",
     "en": "The citadel of Haji Chalabi, Khan of Şəki; when the town was called Nukha, so was the fortress. Inside the walls are the Khan's Palace, the history museum and a former church. It is one of the largest medieval fortifications to survive in Azerbaijan."
   },
   "tarix-muzeyi": {
-    "az": "Şəkinin tarix-diyarşünaslıq muzeyi, 1925-ci ildən işləyir və maarifçi, etnoqraf Rəşid bəy Əfəndiyevin adını daşıyır. Qalanın içindədir.",
+    "az": "1925-ci ildən işləyir, maarifçi və etnoqraf Rəşid bəy Əfəndiyevin adını daşıyır. Qalanın içindədir.",
     "ru": "Историко-краеведческий музей Шеки, открыт в 1925 году и носит имя педагога и этнографа Рашид-бека Эфендиева. Находится в крепости.",
     "en": "Şəki's museum of history and local lore, open since 1925 and named after the teacher and ethnographer Rashid bey Efendiyev. It is inside the fortress."
   },
   "dairevi-mebed": {
-    "az": "Qalanın içində dairəvi bina, keçmiş pravoslav kilsəsi; ən gec 1853-cü ildə tikilib və XX əsrin əvvəlinədək işləyib. İndi burada Xalq tətbiqi sənəti muzeyi var.",
+    "az": "Əvvəllər pravoslav kilsəsi olub, indi xalq tətbiqi sənəti muzeyidir. Qalanın içindəki bu dairəvi binanı ən geci 1853-cü ildə tikiblər, kilsə XX əsrin əvvəlinə qədər işləyib.",
     "ru": "Круглое здание в крепости, бывшая православная Трёхсвятительская церковь; построена не позднее 1853 года и действовала до начала XX века. Сейчас здесь Музей народного прикладного искусства.",
     "en": "A round building inside the fortress, once the Orthodox Church of the Three Holy Hierarchs; built by 1853 at the latest, it served until the early 20th century. It now houses the Museum of Folk Applied Art."
   },
   "xan-sarayi": {
-    "az": "XVIII əsrdə tikilmiş Şəki xanlarının sarayı: iki mərtəbə, 6 otaq, 4 dəhliz və iki güzgülü eyvan. Fasadı ov və döyüş səhnələri, həndəsi və nəbati naxışlarla boyanıb; ortada rəngli şüşələrdən yığılmış iri şəbəkə-pəncərə var. Şəkinin tarixi mərkəzi ilə birlikdə 2019-cu ildən UNESCO-nun Ümumdünya irsi siyahısındadır.",
+    "az": "Divarlarında ov və döyüş səhnələri var, ortadakı iri şəbəkə pəncərəni rəngli şüşələrdən yığıblar. Şəki xanlarının sarayıdır, XVIII əsrdə tikilib: iki mərtəbəsi, 6 otağı, 4 dəhlizi və iki güzgülü eyvanı var. Fasadında həndəsi və nəbati naxışlar da var. Şəkinin tarixi mərkəzi ilə birlikdə 2019-cu ildən UNESCO-nun Ümumdünya irsi siyahısındadır.",
     "ru": "Дворец шекинских ханов, XVIII век: два этажа, 6 комнат, 4 коридора и два зеркальных балкона. Фасад расписан сценами охоты и войны, геометрическим и растительным орнаментом; в центре — огромное окно-шебеке из цветного стекла. Вместе с историческим центром Шеки с 2019 года в списке ЮНЕСКО.",
     "en": "The palace of the Şəki khans, 18th century: two floors, six rooms, four corridors and two mirrored balconies. The façade is painted with hunting and battle scenes and geometric and floral patterns; in the middle is a great shebeke window of coloured glass. With Şəki's historic centre, on the UNESCO list since 2019."
   },
   "xan-cinari": {
-    "az": "Xan sarayının qarşısında iki qoca şərq çinarı; təxminən beş əsr yaşları var. «Qırmızı kitab»a salınıblar.",
+    "az": "Sarayın qarşısında iki qoca şərq çinarı var, təxminən beş yüz yaşındadırlar. «Qırmızı kitab»a salınıblar.",
     "ru": "Два старых восточных платана перед Ханским дворцом; их возраст около пяти веков. Внесены в Красную книгу.",
     "en": "Two old oriental plane trees in front of the Khan's Palace, about five centuries old. They are listed in the Red Book."
   },
