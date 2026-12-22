@@ -8,18 +8,18 @@
       "en": "From Möminə Xatun to Javid's mausoleum"
     },
     "text": {
-      "az": "Atabəylərin XII əsr türbəsindən köhnə məhəllələrin məscidləri və hamamı ilə xanların sarayına, oradan Naxçıvanın iki böyük yazıçısı Cəlil Məmmədquluzadənin və Hüseyn Cavidin evlərinə.",
-      "ru": "От мавзолея Атабеков XII века мимо мечетей и бани старых кварталов к ханскому дворцу, а оттуда к домам двух больших писателей Нахчывана — Джалила Мамедкулизаде и Гусейна Джавида.",
-      "en": "From the Atabegs' 12th-century tomb, past the old quarters' mosques and bathhouse, to the khans' palace, and on to the houses of Nakhchivan's two great writers, Jalil Mammadguluzadeh and Huseyn Javid."
+      "az": "Möminə Xatun türbəsindən başlayırıq, xan sarayına baxırıq, köhnə məscidlərin yanından keçib Cəlil Məmmədquluzadənin, Hüseyn Cavidin evlərinə gedirik.",
+      "ru": "От мавзолея Атабеков XII века к ханскому дворцу рядом с ним, а оттуда мимо мечетей и бани старых кварталов к домам двух больших писателей Нахчывана — Джалила Мамедкулизаде и Гусейна Джавида.",
+      "en": "From the Atabegs' 12th-century tomb to the khans' palace beside it, then past the old quarters' mosques and bathhouse to the houses of Nakhchivan's two great writers, Jalil Mammadguluzadeh and Huseyn Javid."
     },
     "stops": [
       "momine-xatun-turbesi",
+      "xan-sarayi",
       "cume-mescidi",
       "came-mescidi",
       "zeviyye-mescidi",
       "ismayil-xan-hamami",
       "celil-memmedquluzade-ev-muzeyi",
-      "xan-sarayi",
       "behruz-kengerli-muzeyi",
       "cavid-ev-muzeyi",
       "cavid-meqberesi"

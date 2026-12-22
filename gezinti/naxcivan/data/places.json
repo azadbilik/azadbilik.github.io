@@ -7,7 +7,7 @@
   {"id": "came-mescidi", "qid": "Q12838098", "kind": "mosque", "name": {"az": "Came məscidi", "ru": "Мечеть Джаме", "en": "The Jame Mosque"}},
   {"id": "zeviyye-mescidi", "qid": "Q16418664", "kind": "mosque"},
   {"id": "ismayil-xan-hamami", "qid": "Q25540767", "kind": "bath"},
-  {"id": "xan-sarayi", "qid": "Q12843167", "kind": "palace"},
+  {"id": "xan-sarayi", "qid": "Q12843167", "kind": "palace", "at": [45.405347, 39.203983]},
   {"id": "cavid-meqberesi", "qid": "Q339168", "kind": "tomb"},
   {"id": "cavid-ev-muzeyi", "qid": "Q12840427", "kind": "museum", "name": {"az": "Hüseyn Cavidin ev-muzeyi", "ru": "Дом-музей Гусейна Джавида", "en": "Huseyn Javid's house museum"}},
   {"id": "behruz-kengerli-muzeyi", "qid": "Q25540715", "kind": "museum"},
