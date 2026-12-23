@@ -10,6 +10,9 @@ Build with `node gezinti/scripts/build.mjs gence`; how the data is made is in [.
 - **Uğurlu xan karvansarası (Q12847060):** left off the map. Its Wikidata point is the city's own centroid, and OSM has no feature for it; the Russian article puts it on Əlibəy Hüseynzadə street.
 - **Kiril-Mefodi kilsəsi:** the articles disagree on what it was built as (Lutheran, 1885, ru; Orthodox, 1902, en). The text says so.
 - **Cavad xan dəftərxanası:** the original building was demolished in 2012, and the text says so.
+- **Cavad xan türbəsi:** placed by hand. The Wikidata point is beside the bath; OpenStreetMap and a geotagged photo put the tomb just south of the mosque.
+- **Çökək hamam:** the sources disagree on its use since the 2013 restoration (bath, museum, reached through a hotel), so the text does not say.
+- **Şah Abbas karvansarası:** reopened on 24 June 2020 after restoration ([president.az](https://president.az/en/articles/view/39311)); a hotel since.
 - **Not on the map:**
   - the Armenian churches, whose attribution the articles dispute;
   - the destroyed khans' palace;

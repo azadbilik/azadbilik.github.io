@@ -1,7 +1,7 @@
 [
   {"id": "sah-abbas-mescidi", "qid": "Q2074754", "kind": "mosque"},
   {"id": "cokek-hamam", "qid": "Q12848616", "kind": "bath"},
-  {"id": "cavad-xan-turbesi", "qid": "Q12838148", "kind": "tomb"},
+  {"id": "cavad-xan-turbesi", "qid": "Q12838148", "kind": "tomb", "at": [46.35856, 40.67709]},
   {"id": "sah-abbas-karvansarasi", "qid": "Q65277347", "kind": "caravanserai"},
   {"id": "sah-abbas-meydani", "qid": "Q65275460", "kind": "other"},
   {"id": "gence-qalasi", "qid": "Q11006207", "kind": "fort"},
@@ -26,6 +26,6 @@
   {"id": "ziyadxanovlar-mulku", "qid": "Q12848354", "kind": "house"},
   {"id": "xalq-cumhuriyyeti-binasi", "qid": "Q12847459", "kind": "house"},
   {"id": "kisi-gimnaziyasi", "qid": "Q12840957", "kind": "house"},
-  {"id": "realni-mekteb", "qid": "Q12844981", "kind": "house"},
+  {"id": "realni-mekteb", "qid": "Q12844981", "kind": "house", "name": {"az": "Realnı məktəb"}},
   {"id": "filarmoniya", "qid": "Q43885213", "kind": "other"}
 ]
