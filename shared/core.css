@@ -297,3 +297,12 @@
   .ui-swatch { display: flex; flex-direction: column; gap: var(--s-1); font-size: var(--t-xs); }
   .ui-swatch i { display: block; height: 3rem; border: 1px solid var(--rule); border-radius: var(--r-2); background: var(--c); }
 }
+
+/* Fingers. Outside the layers and under :root, so these win over a page's own rules for the same
+   controls: on a touch screen the pages' compact buttons and rows (segmented switches, census
+   years, era chips, ranked lists) get a 40px target; the small text links get it as padding,
+   which widens what a finger hits without moving a line. A mouse keeps the compact sizes. */
+@media (pointer: coarse) {
+  :root .seg button, :root .rounds button, :root .eras button, :root .rank li button, :root .rks li button { min-height: 2.5rem; align-content: center; }
+  :root h2.sh a, :root .ends a, :root .knots a, :root .more a { padding-block: .7rem; }
+}

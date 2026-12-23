@@ -13,7 +13,7 @@
     en: { open: 'Search', ph: 'Author, musician, place, river, scene…', sections: 'Sections', maps: 'Maps and pages', none: 'Nothing found.', kx: (q) => `“${q}” on kitabxana.az`, close: 'Close', page: 'Pages', author: 'Authors', musician: 'Musicians', poet: 'Poets of the nəzirə network', place: 'Districts and shahrestans', river: 'Rivers', khanate: 'Khanates', scene: 'Miniature scenes', doc: 'Archive', data: 'Data', cite: 'Cite', copy: 'copy', copied: 'copied', hint: '↑↓ choose · Enter open · Esc close' },
   };
   const t = (k) => T[lang()][k];
-  const SECTIONS = ['https://kitabxana.az', '/qalereya/', '/qalereya/tarix/', '/xeriteler/', '/atlas/', '/musiqi/', '/sebeke/', 'https://github.com/azadbilik/data'];
+  const SECTIONS = ['https://kitabxana.az', '/qalereya/', '/qalereya/tarix/', '/xalca/', '/xeriteler/', '/atlas/', '/gezinti/', '/musiqi/', '/sebeke/', '/soz/', '/arxiv/', '/herfler/', '/bagisla/', 'https://github.com/azadbilik/data'];
   const KINDS = ['page', 'author', 'musician', 'poet', 'place', 'river', 'khanate', 'scene', 'doc'];
   const DOI = '10.5281/zenodo.24543369';
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -39,7 +39,8 @@
   .ab-search-btn:hover { opacity: 1; }
   .ab-search-btn svg { width: .95rem; height: .95rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
   header.hub-header .langs .ab-search-btn { min-width: 2rem; min-height: 2rem; }
-  @media (max-width: 40rem) { header.hub-header .langs .ab-search-btn { min-width: 2.25rem; min-height: 2.25rem; } }
+  @media (pointer: coarse) { .ab-search-btn { min-width: 2.25rem; min-height: 2.5rem; } }
+  @media (max-width: 56rem) { header.hub-header .langs .ab-search-btn { min-width: 2.25rem; min-height: 2.25rem; } }
   dialog.ab-search { width: min(40rem, calc(100vw - 2rem)); max-height: min(38rem, calc(100svh - 4rem)); margin: 8svh auto auto; padding: 0; border: 1px solid var(--rule); border-radius: 6px;
     background: var(--paper); color: var(--ink); box-shadow: 0 20px 60px rgb(0 0 0 / .25); font: 400 .9375rem/1.45 var(--sans, 'Inter', system-ui, sans-serif); overflow: hidden; }
   dialog.ab-search[open] { display: flex; flex-direction: column; }
@@ -177,5 +178,8 @@
     }).catch(() => {});
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
+  // A map page's panel becomes a bottom sheet on a phone (shared/sheet.js)
+  const sheet = () => { if (!document.querySelector('.panel') || document.querySelector('script[src="/shared/sheet.js"]')) return; const s = document.createElement('script'); s.src = '/shared/sheet.js'; s.async = true; document.head.appendChild(s); };
+  const start = () => { mount(); sheet(); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

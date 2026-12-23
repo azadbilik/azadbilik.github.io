@@ -92,10 +92,17 @@
     .legend svg { width: 1.25rem; }
     .maplibregl-ctrl-top-right { top: 2.5rem; }
     .panel { top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 55svh; border-radius: 12px 12px 0 0; border-bottom: 0; }
-    .head { padding: 1rem 1rem .75rem; }
-    h1 { margin-top: .75rem; font-size: 1.375rem; }
+    .head { padding: .5rem 1rem .75rem; }
+    h1 { margin-top: .35rem; font-size: 1.375rem; }
+    /* The panel's top row, sized for a finger */
+    .top .brand, .top nav a { display: inline-flex; align-items: center; min-height: 2.5rem; }
+    .top .langs button { min-width: 2.25rem; min-height: 2.5rem; }
     .sub { display: none; }
     .route h2, .route li button, .stop, .note { padding-inline: 1rem; }
     .maplibregl-ctrl-bottom-right, .maplibregl-ctrl-bottom-left { bottom: 55svh; }
+  }
+  /* A finger needs more than MapLibre's 29px buttons */
+  @media (pointer: coarse) {
+    .maplibregl-ctrl-group button { width: 40px; height: 40px; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

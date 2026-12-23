@@ -31,8 +31,9 @@ admin/                  local admin (Svelte); see admin/README.md
 | `shared/core.css` | The design core: colour, type, space and shape tokens (light and dark), a minimal base, and `ui-` components. Every page links it |
 | `shared/theme.js` | Light/dark switch (`localStorage.theme`), also re-colours maps in place; loads `hub.js` |
 | `shared/hub.js` | Site search (`/` or ⌘K) over `shared/search.json` |
-| `shared/header.js` + `hub.css` | The hub header of document pages |
+| `shared/header.js` + `hub.css` | The hub header of document pages: the sections, grouped (`NAV` in `header.js`), as menus on a wide screen and one menu behind a button on a phone |
 | `shared/story-map.{js,css}` | The panel-over-map frame of the map pages |
+| `shared/sheet.js` | On a phone, makes a map page's `.panel` a bottom sheet with three heights (peek, half, full); loaded by `hub.js` |
 | `shared/graph.{js,css}` | Network pages |
 
 ## A new page
@@ -54,6 +55,8 @@ admin/                  local admin (Svelte); see admin/README.md
 - What a script writes into an empty element is also kept in the HTML, between `<!--pre-->` and `<!--/pre-->`, for crawlers that run no scripts. Never edit it: `scripts/prerender.mjs` writes it, so run that again after changing a page's text or data. A script must overwrite the element (`innerHTML =`), not add to it.
 - Give it a `<title>` that says what it is to someone who has never seen the site, and the same in the script's `doc` strings (the script overwrites the tag).
 - Add it to `RELATED` in `scripts/related.mjs`, with the pages it belongs with, and to theirs; run that after the search index. It writes the "See also" links into every page.
+- A new section goes into `NAV` in `shared/header.js` (and `SECTIONS` in `shared/hub.js`, the list the search opens with); then run `node scripts/prerender.mjs`, which rewrites the header's text in every page.
+- Controls sized for a mouse get a finger-sized target on touch screens from the last block of `core.css`: give a new compact control one of those class names, or add its own to that block.
 - Then run `node scripts/search-index.mjs`, `node scripts/sitemap.mjs` (also writes `llms.txt`) and `node scripts/prerender.mjs /your-page/`, and check the page in the admin's Status tab.
 
 ## Run locally

@@ -1,18 +1,19 @@
 /* The hub's header: one bar, the same on every page of azadbilik.org that is not a map's panel
    (home, the indexes, the gallery and art catalogue, music, Söz, the Şəbəkə pages). Full width,
-   the brand at the gutter, so it never jumps between sections; Kitabxana · Qalereya · Ədəbi
-   xəritələr · Atlas · Musiqi · Şəbəkələr · Arxiv, then the theme switch and the languages. Its markup is
-   written by /shared/header.js (pages carry an empty <header class="hub-header"> and the script). On a phone the switch and
-   languages share the brand's line and the sections take the line below. Pages set --ink, --muted
-   and --accent; the selectors are specific enough to win over a page's own header rules. */
+   the brand at the gutter, so it never jumps between sections; then the sections (some of them
+   groups that open a menu), the search, the theme switch and the languages. Its markup is written
+   by /shared/header.js (pages carry an empty <header class="hub-header"> and the script). On a
+   phone it is one line: brand, search, switch, languages and a button that opens all the sections
+   as one menu, the groups laid open. Pages set --ink, --muted, --accent, --paper and --rule; the
+   selectors are specific enough to win over a page's own header rules. */
 header.hub-header {
-  position: relative; z-index: 2;
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem;
+  position: relative; z-index: 20;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .5rem 1.25rem;
   max-width: none; height: auto; margin: 0; padding: 1.5rem clamp(1rem, 4vw, 3rem);
   font-family: var(--sans, 'Inter', system-ui, sans-serif);
 }
 header.hub-header .brand {
-  display: inline-flex; align-items: center; gap: .6rem; margin: 0;
+  display: inline-flex; align-items: center; gap: .6rem; min-height: 2rem; margin: 0 auto 0 0;
   font-size: .9375rem; font-weight: 600; letter-spacing: -.005em; line-height: 1;
   color: var(--ink); text-decoration: none; white-space: nowrap;
 }
@@ -20,24 +21,65 @@ header.hub-header .brand svg { width: 1.375rem; height: 1.375rem; }
 header.hub-header .star { fill: currentColor; }
 header.hub-header .gem { fill: var(--accent); }
 header.hub-header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0 1.25rem; margin: 0; font-size: inherit; }
-header.hub-header nav > a {
-  padding: .5rem 0; font-size: .875rem; line-height: 1.4; font-weight: 400;
-  color: var(--muted); text-decoration: none; box-shadow: none;
+header.hub-header nav > a, header.hub-header .grp > button {
+  padding: .5rem 0; font: inherit; font-size: .875rem; line-height: 1.4; font-weight: 400;
+  color: var(--muted); text-decoration: none; box-shadow: none; white-space: nowrap;
 }
-header.hub-header nav > a:hover, header.hub-header nav > a[aria-current] { color: var(--ink); }
-header.hub-header nav > a[aria-current] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .4em; }
-header.hub-header .langs { display: inline-flex; align-items: center; gap: .1rem; margin: 0 0 0 .25rem; position: static; }
+header.hub-header .grp { position: relative; }
+header.hub-header .grp > button { display: inline-flex; align-items: center; gap: .35rem; margin: 0; border: 0; background: none; cursor: pointer; }
+header.hub-header .grp > button svg { width: .5rem; height: .3rem; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
+header.hub-header nav > a:hover, header.hub-header nav > a[aria-current],
+header.hub-header .grp > button:hover, header.hub-header .grp.here > button, header.hub-header .grp[data-open] > button { color: var(--ink); }
+header.hub-header nav > a[aria-current], header.hub-header .grp.here > button span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .4em; }
+header.hub-header .menu {
+  display: none; position: absolute; top: 100%; left: -1rem; min-width: 12rem; padding: .4rem 0;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 12px 32px rgb(0 0 0 / .12);
+}
+header.hub-header .grp:last-of-type .menu { left: auto; right: -1rem; }
+header.hub-header .grp[data-open] > .menu { display: block; }
+header.hub-header .menu a {
+  display: block; padding: .55rem 1rem; font-size: .875rem; line-height: 1.4;
+  color: var(--ink); text-decoration: none; white-space: nowrap; border: 0; box-shadow: none;
+}
+header.hub-header .menu a:hover, header.hub-header .menu a:focus-visible { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+header.hub-header .menu a[aria-current] { color: var(--accent); }
+header.hub-header .langs { display: inline-flex; align-items: center; gap: .1rem; margin: 0; position: static; }
 header.hub-header .langs button {
   min-width: 2rem; min-height: 2rem; padding: 0 .3rem; border: 0; border-radius: 2px; background: none; cursor: pointer;
   font: inherit; font-size: .75rem; letter-spacing: .04em; color: var(--muted);
 }
 header.hub-header .langs button[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -1px currentColor; }
 header.hub-header .langs .theme-toggle { min-width: 2rem; min-height: 2rem; }
+header.hub-header .menu-btn { display: none; }
 html:not([lang="az"]) header.hub-header [data-l="az"], html:not([lang="ru"]) header.hub-header [data-l="ru"], html:not([lang="en"]) header.hub-header [data-l="en"] { display: none !important; }
-@media (max-width: 40rem) {
-  header.hub-header { padding: .9rem clamp(1rem, 4vw, 3rem) .25rem; row-gap: 0; }
-  header.hub-header nav { width: 100%; justify-content: flex-start; gap: 0 1rem; }
-  header.hub-header nav > a { padding: .65rem 0; font-size: .8125rem; }
-  header.hub-header .langs { position: absolute; top: .5rem; right: clamp(1rem, 4vw, 3rem); margin: 0; }
-  header.hub-header .langs button, header.hub-header .langs .theme-toggle { min-width: 2.25rem; min-height: 2.25rem; }
+/* A mouse opens a group by resting on it; the click still works, and is what a keyboard uses */
+@media (hover: hover) and (min-width: 56.0625rem) {
+  header.hub-header .grp:hover > .menu { display: block; }
 }
+@media (max-width: 56rem) {
+  header.hub-header { flex-wrap: nowrap; gap: .25rem; padding: .5rem clamp(.75rem, 4vw, 3rem); }
+  header.hub-header .brand { min-height: 2.75rem; }
+  header.hub-header .langs button, header.hub-header .langs .theme-toggle { min-width: 2.25rem; min-height: 2.75rem; }
+  header.hub-header .menu-btn {
+    display: inline-grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; margin: 0 -.5rem 0 0; padding: 0;
+    border: 0; border-radius: 2px; background: none; color: var(--ink); cursor: pointer;
+  }
+  header.hub-header .menu-btn svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+  header.hub-header nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100svh - 4rem); overflow-y: auto; overscroll-behavior: contain;
+    columns: 2; column-gap: 1rem; padding: .75rem clamp(.75rem, 4vw, 3rem) 1.25rem;
+    background: var(--paper); border-block: 1px solid var(--rule); box-shadow: 0 16px 32px rgb(0 0 0 / .12);
+  }
+  header.hub-header[data-menu] nav { display: block; }
+  header.hub-header nav > a, header.hub-header .grp { break-inside: avoid; margin-bottom: .75rem; }
+  header.hub-header nav > a, header.hub-header .grp > button {
+    display: flex; align-items: center; min-height: 2.75rem; padding: 0; font-size: 1.0625rem; font-weight: 500; color: var(--ink);
+  }
+  header.hub-header .grp > button { pointer-events: none; min-height: 2rem; font-size: .6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  header.hub-header .grp > button svg { display: none; }
+  header.hub-header .grp.here > button span { text-decoration: none; }
+  header.hub-header .menu, header.hub-header .grp:last-of-type .menu { display: block; position: static; min-width: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
+  header.hub-header .menu a { display: flex; align-items: center; min-height: 2.75rem; padding: 0; font-size: 1.0625rem; font-weight: 500; white-space: normal; }
+}
+/* The narrowest phones: the star alone is the brand */
+@media (max-width: 22rem) { header.hub-header .brand span { display: none; } }
