@@ -42,6 +42,7 @@ add('/musiqi/caz/', ['Caz', 'Джаз', 'Jazz'], ['Muğamdan cazadək: kim kiml�
 add('/musiqi/estrada/', ['Estrada', 'Эстрада', 'Estrada'], ['Sovet dövrünün müğənniləri', 'Певцы советской эпохи', 'Singers of the Soviet era']);
 add('/qalereya/rassamlar/', ['Rəssamlar şəbəkəsi', 'Сеть художников', 'Painters’ network'], ['Miniatürləri kim kiminlə, kimin üçün və harada çəkib', 'Кто с кем, для кого и где писал миниатюры', 'Who painted the miniatures with whom, for whom and where']);
 add('/arxiv/', ['Arxiv', 'Архив', 'Archive'], ['Plakatlar, xəritələr, əlyazmalar, kitablar', 'Плакаты, карты, рукописи, книги', 'Posters, maps, manuscripts, books']);
+add('/sexsler/', ['Şəxslər', 'Персоналии', 'People'], ['Bir şəxs haqqında saytda olan hər şey bir səhifədə', 'Всё, что есть на сайте об одном человеке', 'Everything the site holds about one person']);
 add('/soz/', ['Söz ehtiyatı', 'Словарь поэтов', 'Poets’ vocabulary'], ['Şair neçə söz işlədir?', 'Сколько слов у поэта?', 'How many words does a poet use?']);
 add('/sebeke/elm/', ['Elm şəbəkəsi', 'Сеть науки', 'Science network'], ['Azərbaycan elmi kimlərlə birgə yazır?', 'С кем в соавторстве пишет наука Азербайджана?', 'Who Azerbaijani science writes with']);
 add('/sebeke/ixrac/', ['İxrac məhsul fəzası', 'Пространство экспорта', 'Export product space'], ['Azərbaycan nə satır, nəyi satmağa yaxındır?', 'Что Азербайджан продаёт и что мог бы', 'What Azerbaijan sells, and what it is close to selling']);
@@ -66,25 +67,33 @@ for (const p of pages) {
 }
 
 const items = [];
-const push = (k, n, s, u) => items.push({ k, n, s, u });
+// Someone with a page of their own (/sexsler/, built by sexsler/scripts/build.mjs) is listed once, and leads there
+const PEOPLE = existsSync(new URL('sexsler/data/people.json', here)) ? await json(here, 'sexsler/data/people.json') : [];
+const personOf = new Map(PEOPLE.flatMap((p) => [[p.slug, p.id], [p.qid, p.id]]).filter(([k]) => k));
+const met = new Set();
+const push = (k, n, s, u, who) => {
+  const id = personOf.get(who);
+  if (id) { if (met.has(id)) return; met.add(id); u = `/sexsler/${id}/`; }
+  items.push({ k, n, s, u });
+};
 const years = (a, b) => (a || b ? `${a ?? '?'}–${b ?? ''}` : '');
 
 // Authors on the literary map
 for (const a of await json(sib('xerite'), 'data/authors.json'))
-  push('author', [a.az, a.ru, a.en], [a.birth?.az, a.birth?.ru, a.birth?.en].map((pl) => [years(a.born, a.died), pl].filter(Boolean).join(' · ')), `/xerite/?author=${a.slug}`);
+  push('author', [a.az, a.ru, a.en], [a.birth?.az, a.birth?.ru, a.birth?.en].map((pl) => [years(a.born, a.died), pl].filter(Boolean).join(' · ')), `/xerite/?author=${a.slug}`, a.slug);
 // Musicians: those with a page in the player link there; the others of the music list (khanendes, tar players, ashiqs without a
 // recording) link to their Wikipedia article, since the old map page is gone
 const CAT = await json(here, 'musiqi/data/catalog.json'), playable = new Map(CAT.artists.map((a) => [a.q, a]));
 const listed = new Set();
 for (const m of await json(here, 'musiqi/data/musicians.json')) {
   const u = playable.has(m.qid) ? `/musiqi/#/a/${m.qid}` : m.wiki; if (!u) continue; listed.add(m.qid);
-  push('musician', [m.az, m.ru ?? m.az, m.en ?? m.az], [m.place?.az, m.place?.ru, m.place?.en].map((pl) => [years(m.born, m.died), pl].filter(Boolean).join(' · ')), u);
+  push('musician', [m.az, m.ru ?? m.az, m.en ?? m.az], [m.place?.az, m.place?.ru, m.place?.en].map((pl) => [years(m.born, m.died), pl].filter(Boolean).join(' · ')), u, m.qid);
 }
 // …and the player's composers, jazz and estrada musicians, who are not on that list
-for (const a of CAT.artists) if (!listed.has(a.q)) push('musician', [a.az, a.ru || a.az, a.en || a.az], [years(a.b, a.d), years(a.b, a.d), years(a.b, a.d)], `/musiqi/#/a/${a.q}`);
+for (const a of CAT.artists) if (!listed.has(a.q)) push('musician', [a.az, a.ru || a.az, a.en || a.az], [years(a.b, a.d), years(a.b, a.d), years(a.b, a.d)], `/musiqi/#/a/${a.q}`, a.q);
 // Poets of the answer-poem network (who also have a page there)
 for (const p of (await json(here, 'sebeke/nezire/data/nezire.json')).poets)
-  push('poet', [p.az, p.ru, p.en], [years(p.born, p.died)] .concat([years(p.born, p.died), years(p.born, p.died)]), `/sebeke/nezire/?poet=${p.slug}`);
+  push('poet', [p.az, p.ru, p.en], [years(p.born, p.died)] .concat([years(p.born, p.died), years(p.born, p.died)]), `/sebeke/nezire/?poet=${p.slug}`, p.slug);
 // The archive's items (posters, maps, manuscripts, books)
 for (const it of (await json(here, 'arxiv/data/items.json')).items)
   push('doc', [it.az, it.ru, it.en], [it.date, it.date, it.date].map((d) => (typeof d === 'object' ? d?.az : d) ?? ''), `/arxiv/?i=${it.id}`);

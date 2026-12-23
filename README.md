@@ -15,6 +15,7 @@ The admin (`admin/`) is the one exception: a local Svelte app for editing data a
 ```
 index.html              home
 <section>/index.html    a page: atlas/, musiqi/, sebeke/, xeriteler/, arxiv/, soz/ and their sub-pages
+sexsler/                one generated page per person found in two or more sections; see sexsler/README.md
 <section>/data/         what the page reads (data/raw/ is git-ignored downloads)
 <section>/scripts/      what builds data/ (each script describes itself in its header comment)
 <section>/README.md     sources, licences, how to rebuild

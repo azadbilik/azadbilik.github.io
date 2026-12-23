@@ -24,6 +24,7 @@
     [null, 'Şəbəkələr', 'Сети', 'Networks', [
       ['/sebeke/', 'Şəbəkələr', 'Сети', 'Networks'],
       ['/soz/', 'Söz ehtiyatı', 'Словарь поэтов', 'Poets’ vocabulary'],
+      ['/sexsler/', 'Şəxslər', 'Персоналии', 'People'],
     ]],
     ['/arxiv/', 'Arxiv', 'Архив', 'Archive'],
     [null, 'Alətlər', 'Инструменты', 'Tools', [

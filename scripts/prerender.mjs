@@ -137,7 +137,9 @@ async function take(path, source) {
 }
 
 const only = process.argv.slice(2);
-const paths = [...(await readFile(new URL('sitemap.xml', here), 'utf8')).matchAll(/<loc>https:\/\/azadbilik\.org([^<]+)/g)].map((m) => m[1]).filter((p) => !only.length || only.includes(p));
+const paths = [...(await readFile(new URL('sitemap.xml', here), 'utf8')).matchAll(/<loc>https:\/\/azadbilik\.org([^<]+)/g)].map((m) => m[1])
+  .filter((p) => !/^\/sexsler\/./.test(p)) // a person's page is written whole by sexsler/scripts/build.mjs: nothing for a script to fill
+  .filter((p) => !only.length || only.includes(p));
 let bad = 0;
 for (const path of paths) {
   const now = await readFile(fileOf(path), 'utf8');

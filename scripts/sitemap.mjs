@@ -46,6 +46,7 @@ ${urls.map((u) => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}<
 const SECTIONS = [['Qalereya', 'qalereya/'], ['Ədəbi xəritələr', 'xeriteler/', 'xerite/'], ['Atlas', 'atlas/'], ['Gəzinti', 'gezinti/'], ['Xalçalar', 'xalca/'], ['Musiqi', 'musiqi/'], ['Şəbəkələr', 'sebeke/', 'soz/'], ['Arxiv', 'arxiv/']];
 const home = urls.find((u) => u.loc === HOST);
 const line = (u) => `- [${u.title}](${u.loc})${u.about ? `: ${u.about}` : ''}`;
+// llms.txt names the index of people, not each of their pages (sitemap.xml has them all)
 const inSection = (u) => SECTIONS.find(([, ...ps]) => ps.some((p) => u.loc.startsWith(HOST + p)));
 await writeFile(new URL('llms.txt', here), `# Azad Bilik
 
@@ -57,6 +58,6 @@ ${SECTIONS.map((s) => `## ${s[0]}\n\n${urls.filter((u) => inSection(u) === s).ma
 
 ## Layihə
 
-${urls.filter((u) => u !== home && !inSection(u)).map(line).join('\n')}
+${urls.filter((u) => u !== home && !inSection(u) && !/\/sexsler\/./.test(u.loc)).map(line).join('\n')}
 `);
 console.log(`sitemap.xml, llms.txt: ${urls.length} pages`);
