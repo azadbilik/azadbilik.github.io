@@ -1500,6 +1500,58 @@
    }
   },
   {
+   "id": "ekinci-1875-1877",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-ekinci-1875-1877",
+   "src": "dovri-arxiv/ekinci-1875-1877",
+   "thumb": 1,
+   "total": 232,
+   "az": "«Əkinçi», 1875–1877 (56 nömrə)",
+   "ru": "«Экинчи», 1875–1877 (56 номеров)",
+   "en": "«Əkinçi», 1875–1877 (56 issues)",
+   "date": "1875–1877",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Azərbaycan dilində ilk qəzet: Həsən bəy Zərdabi onu Bakıda 1875-ci il iyulun 22-dən 1877-ci il sentyabrın 29-dək çıxarıb. Kitabxanada saxlanılan 56 nömrə (1875-dən 12, 1876-dan 24, 1877-dən 20), tarix sırası ilə bir yerdə, 232 səhifə.",
+    "ru": "Первая газета на азербайджанском языке: Гасан-бек Зардаби издавал её в Баку с 22 июля 1875 по 29 сентября 1877 г. 56 номеров из фонда библиотеки (12 за 1875, 24 за 1876, 20 за 1877), по порядку дат, 232 страницы.",
+    "en": "The first newspaper in Azerbaijani: Hasan bey Zardabi published it in Baku from 22 July 1875 to 29 September 1877. The 56 issues the library holds (12 of 1875, 24 of 1876, 20 of 1877), in order of date, 232 pages."
+   }
+  },
+  {
+   "id": "fuyuzat-1906-1907",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-fuyuzat-1906-1907",
+   "src": "dovri-arxiv/fuyuzat-1906-1907",
+   "thumb": 1,
+   "total": 95,
+   "az": "«Füyuzat», 1906–1907 (№ 1–6, 9–10, 19)",
+   "ru": "«Фиюзат», 1906–1907 (№ 1–6, 9–10, 19)",
+   "en": "«Füyuzat», 1906–1907 (nos. 1–6, 9–10, 19)",
+   "date": "1906–1907",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=F%C3%BCyuzat",
+   "note": {
+    "az": "Əli bəy Hüseynzadənin Bakıda çıxardığı ədəbi-ictimai həftəlik jurnal; cəmi 32 nömrəsi çıxıb. Kitabxanada saxlanılan 9 nömrə, nömrə sırası ilə bir yerdə, 95 səhifə.",
+    "ru": "Литературно-общественный еженедельник, который издавал в Баку Али-бек Гусейнзаде; всего вышло 32 номера. 9 номеров из фонда библиотеки, по порядку, 95 страниц.",
+    "en": "The literary and social weekly Ali bey Huseynzade edited in Baku; 32 issues came out in all. The 9 issues the library holds, in order, 95 pages."
+   }
+  },
+  {
    "id": "molla-nesreddin-1906",
    "c": "dovri",
    "ia": "azadbilik-molla-nesreddin-1906",
