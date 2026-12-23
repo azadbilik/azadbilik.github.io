@@ -46,6 +46,9 @@ const RELATED = {
   '/soz/': ['/sebeke/qalaktika/', '/sebeke/nezire/', '/xerite/', '/sebeke/insanlar/'],
   '/xalca/': ['/qalereya/tarix/', '/atlas/xalqlar/', '/gezinti/naxcivan/', '/musiqi/qarabag/'],
   '/arxiv/': ['/atlas/baki/', '/atlas/serhedler/', '/qalereya/tarix/', '/musiqi/estrada/'],
+  '/herfler/': ['/orfoqrafiya/', '/bagisla/'],
+  '/orfoqrafiya/': ['/herfler/', '/bagisla/'],
+  '/bagisla/': ['/herfler/', '/orfoqrafiya/'],
 };
 const H = ['Bununla əlaqəli', 'По теме', 'See also'];
 

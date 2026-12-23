@@ -28,6 +28,7 @@
     ['/arxiv/', 'Arxiv', 'Архив', 'Archive'],
     [null, 'Alətlər', 'Инструменты', 'Tools', [
       ['/herfler/', 'Hərfləri qaytar', 'Вернуть буквы', 'Restore letters'],
+      ['/orfoqrafiya/', 'Orfoqrafiya lüğəti', 'Проверка орфографии', 'Spell-checker'],
       ['/bagisla/', 'Mətn bağışla', 'Подарить текст', 'Donate a text'],
     ]],
   ];
