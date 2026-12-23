@@ -10,7 +10,8 @@
 // Per place: name from Wikidata, position from OpenStreetMap when an OSM feature carries the
 // place's Wikidata id (Wikidata's own points are often rounded or shared by a whole complex), else
 // Wikidata, else the place's own "at". Text: the opening of the Wikipedia article in each language.
-// Photo: the Wikidata image (P18), with author and licence from Commons. Walks follow the streets:
+// Photo: the place's own "img" (a Commons file name) if it has one, else the Wikidata image (P18),
+// with author and licence from Commons. Walks follow the streets:
 // the shortest way on OpenStreetMap's footways and streets between consecutive stops.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -100,7 +101,8 @@ function opening(text, max = 340) {
 }
 
 // ---- Commons: a 640px picture, its author and licence
-const files = [...new Set(qids.map((q) => W[q]?.img).filter(Boolean))];
+const imgOf = (p) => p.img ?? W[p.qid]?.img;
+const files = [...new Set(places.map(imgOf).filter(Boolean))];
 const commons = await cached('commons.json', async () => {
   const out = {};
   for (let i = 0; i < files.length; i += 40) {
@@ -188,7 +190,9 @@ const out = places.map((p) => {
     const s = wiki[`${p.qid}/${l}`];
     if (s) { text[l] = opening(s.extract); title[l] = s.title; }
   }
-  const img = w.img && commons[w.img] ? { file: w.img, ...commons[w.img] } : null;
+  const file = imgOf(p);
+  if (p.img && !commons[p.img]) throw new Error(`no Commons data for ${p.img}: remove data/raw/commons.json and build again`);
+  const img = file && commons[file] ? { file, ...commons[file] } : null;
   return {
     id: p.id, qid: p.qid, kind: p.kind,
     at: at.map((v) => +v.toFixed(6)),

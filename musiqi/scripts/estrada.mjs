@@ -17,6 +17,8 @@ const L = (v) => `OPTIONAL { ${v} rdfs:label ?${v.slice(1)}_az FILTER(lang(?${v.
 const nm = (b, v) => Object.fromEntries(['az', 'ru', 'en'].map((l) => [l, b[`${v}_${l}`]?.value]).filter(([, x]) => x));
 const SEEDS = { Q714776: 'singer', Q1131312: 'singer', Q558799: 'singer', Q498137: 'singer', Q2507445: 'singer', Q112651: 'singer', Q12839912: 'singer', Q434919: 'singer', Q2035105: 'singer', Q12835981: 'singer', Q12839110: 'singer',
   Q4134373: 'ensemble', Q110104536: 'ensemble', Q2399466: 'composer', Q12844922: 'composer', Q2564419: 'composer', Q2072216: 'composer', Q447256: 'composer', Q4131531: 'composer' };
+// Wikidata's 1972 for Qaya is the year it became a State Ensemble; the quartet has sung since 1961 (az and ru Wikipedia)
+const BORN = { Q4134373: 1961 };
 const V = Object.keys(SEEDS).map((q) => 'wd:' + q).join(' ');
 const out = new Map();
 for (const b of await sparql(`SELECT ?p ?p_az ?p_ru ?p_en ?born ?died ?bp ?bp_az ?bp_ru ?bp_en ?wa ?wr ?we ?aw ?aw_en ?genre ?genre_en WHERE { VALUES ?p { ${V} } ${L('?p')} OPTIONAL{?p wdt:P569 ?born} OPTIONAL{?p wdt:P570 ?died} OPTIONAL{?p wdt:P571 ?born}
@@ -29,5 +31,6 @@ for (const b of await sparql(`SELECT ?p ?p_az ?p_ru ?p_en ?born ?died ?bp ?bp_az
   for (const [k, l] of [['wa', 'az'], ['wr', 'ru'], ['we', 'en']]) if (b[k]) p.wiki[l] ??= decodeURIComponent(b[k].value.split('/wiki/')[1]);
   out.set(q, p);
 }
+for (const [q, y] of Object.entries(BORN)) if (out.has(q)) out.get(q).born = y;
 await writeFile(new URL('../estrada/data/estrada.raw.json', import.meta.url), JSON.stringify({ built: new Date().toISOString().slice(0, 10), people: [...out.values()] }));
 console.log([...out.values()].map((p) => `${p.az ?? p.en} ${p.born}-${p.died} ${p.kind} g=${p.genres.length} a=${p.awards.length}`).join('\n'));
