@@ -1,5 +1,5 @@
 // Keeps the page and the model on the device after the first visit, so it works offline.
-const CACHE = 'herfler-1';
+const CACHE = 'herfler-2';
 const FILES = ['./', './restorer.js', './worker.js', './model/restorer.json', './model/restorer.bin', './manifest.webmanifest', '/shared/core.css', '/shared/hub.css', '/fonts/fonts.css'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('herfler-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
