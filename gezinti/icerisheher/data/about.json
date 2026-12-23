@@ -40,9 +40,9 @@
     "en": "Baku's oldest surviving mosque, built in the 11th century. It has two floors, one below ground and one above. Its other name, Sınıqqala ('the broken tower'), is said to date from 1723, when cannon fire from Russian ships damaged the minaret."
   },
   "sirvansahlar-sarayi": {
-    "az": "Paytaxtı Şamaxıdan Bakıya köçürən Şirvanşahların iqamətgahı. Sarayın özü XV əsrin əvvəlində, I Xəlilullahın dövründə tikilib. Ətrafında, pillə-pillə enən həyətlərdə Divanxana, Seyid Yəhyanın türbəsi, 1441-ci il məscidi, şahların türbəsi, hamam və Murad darvazası durur. 1964-cü ildən muzeydir, Qız qalası ilə birlikdə UNESCO siyahısındadır.",
-    "ru": "Резиденция ширваншахов, перенёсших столицу из Шемахи в Баку. Сам дворец построен в начале XV века при Халил-улле I. Вокруг, на дворах, спускающихся уступами, стоят Диван-хане, мавзолей Сейида Яхьи, мечеть 1441 года, усыпальница шахов, баня и ворота Мурада. С 1964 года здесь музей; вместе с Девичьей башней дворец в списке ЮНЕСКО.",
-    "en": "The seat of the Shirvanshahs, who moved their capital here from Shamakhi. The palace itself was built in the early 15th century under Khalilullah I. Around it, on courts that step down the hill, stand the Divankhana, Seyid Yahya's mausoleum, the mosque of 1441, the shahs' tomb, the bath and Murad's Gate. A museum since 1964, and with the Maiden Tower on the UNESCO list."
+    "az": "Şirvanşahlar paytaxtı Şamaxıdan Bakıya köçürəndən sonra burada yaşayıblar. Saray XV əsrin əvvəlində tikilib, amma nə vaxt başlandığı mübahisəlidir: I İbrahimin, yoxsa oğlu I Xəlilullahın vaxtında. 1964-cü ildən muzeydir, Qız qalası ilə birlikdə UNESCO siyahısındadır.",
+    "ru": "Резиденция ширваншахов, перенёсших столицу из Шемахи в Баку. Сам дворец построен в начале XV века; начали его при Ибрагиме I или при его сыне Халил-улле I, учёные спорят. Вокруг, на дворах, спускающихся уступами, стоят Диван-хане, мавзолей Сейида Яхьи, мечеть 1441 года, усыпальница шахов, баня и ворота Мурада. С 1964 года здесь музей; вместе с Девичьей башней дворец в списке ЮНЕСКО.",
+    "en": "The seat of the Shirvanshahs, who moved their capital here from Shamakhi. The palace itself was built in the early 15th century; whether it was begun under Ibrahim I or his son Khalilullah I is disputed. Around it, on courts that step down the hill, stand the Divankhana, Seyid Yahya's mausoleum, the mosque of 1441, the shahs' tomb, the bath and Murad's Gate. A museum since 1964, and with the Maiden Tower on the UNESCO list."
   },
   "miniatur-kitab-muzeyi": {
     "az": "Miniatür kitabların özəl muzeyi, Şirvanşahlar sarayının yaxınlığında; 2002-ci ildə açılıb. Burada dünyanın müxtəlif ölkələrindən balaca kitablar toplanıb. Ginnesin Rekordlar Kitabı onu bu cür kitabların ən böyük kolleksiyası kimi qeyd edib.",
@@ -55,37 +55,37 @@
     "en": "The gate in the south-west wall of the fortress, a vaulted passage. Outside, it opens into the garden by the Azneft building."
   },
   "divanxana": {
-    "az": "Hündür özül üzərində səkkizguşəli pavilyon. Üstündə on iki tərəfli günbəz, qarşısında nazik sütunlar üstündə açıq eyvan var. XV əsrdə, deyilənə görə, Fərrux Yasarın sifarişi ilə tikilib. Burada məhkəmə qurulduğu, qəbullar keçirildiyi, şuranın toplaşdığı və ya bunun türbə olduğu hələ də mübahisəlidir. Naxışların bir hissəsi yarımçıqdır: ola bilər, iş Səfəvilər Bakını alanda dayanıb.",
+    "az": "Nə üçün tikildiyi hələ də dəqiq bilinmir: kimi deyir məhkəmə olub, kimi deyir qəbul otağı, kimi də deyir türbə. Səkkizguşəli binadır, qarşısında nazik sütunlu eyvan var. XV əsrdə, deyilənə görə, Fərrux Yasar tikdirib. Naxışlarının bir hissəsi yarımçıq qalıb: ola bilər, Səfəvilər Bakını alanda iş dayanıb.",
     "ru": "Восьмигранный павильон на высоком основании под двенадцатигранным куполом, перед ним открытая галерея на тонких колоннах. Построен в XV веке, как считается, по заказу Фаррух Ясара. Был ли он залом суда, приёмов, совета или гробницей, спорят до сих пор. Часть резьбы не закончена: возможно, работу прервало взятие Баку Сефевидами.",
     "en": "An octagonal pavilion on a high base under a twelve-sided dome, fronted by an open arcade on slender columns. It was built in the 15th century, by tradition for Farrukh Yasar. Whether it served as a court, a reception hall, a council chamber or a tomb is still argued. Some of the carving is unfinished; work may have stopped when the Safavids took Baku."
   },
   "seyid-yehya-turbesi": {
-    "az": "I Xəlilullahın saray alimi, sufi Seyid Yəhya Bakuvinin türbəsi, təxminən 1457–1463-cü illərdə tikilib. Xalq arasında «Dərviş türbəsi» deyilir. İçəridəki rəngli suvaq saray kompleksində dövrümüzə çatmış yeganə boyalı bəzəkdir.",
-    "ru": "Мавзолей Сейида Яхьи Бакуви, учёного и суфия при дворе Халил-уллы I, построен около 1457–1463 годов. В народе его зовут мавзолеем дервиша. Цветная штукатурка внутри — единственная уцелевшая роспись во всём дворцовом комплексе.",
-    "en": "The tomb of Seyid Yahya Bakuvi, scholar and Sufi at Khalilullah I's court, built around 1457–63. Locally it is called the dervish's mausoleum. The coloured plaster inside is the only painted decoration to survive anywhere in the palace complex."
+    "az": "Çoxları bunu saray alimi, sufi Seyid Yəhya Bakuvinin türbəsi sayır, amma üstündə adı yazılmayıb. Camaat «Dərviş türbəsi» deyir. Təxminən 1457–1463-cü illərdə tikilib. İçəridəki rəngli suvağa baxın: bütün sarayda boyalı bəzək təkcə burada qalıb.",
+    "ru": "Мавзолей, построенный около 1457–1463 годов. Большинство исследователей считает его гробницей Сейида Яхьи Бакуви, учёного и суфия при дворе Халил-уллы I, но надписи с именем на нём нет. В народе его зовут мавзолеем дервиша. Цветная штукатурка внутри — единственная уцелевшая роспись во всём дворцовом комплексе.",
+    "en": "A mausoleum of around 1457–63. Most scholars take it for the tomb of Seyid Yahya Bakuvi, scholar and Sufi at Khalilullah I's court, though no inscription names him. Locally it is called the dervish's mausoleum. The coloured plaster inside is the only painted decoration to survive anywhere in the palace complex."
   },
   "keyqubad-mescidi": {
-    "az": "Seyid Yəhyanın türbəsinin qarşısında Şirvanşah Keyqubadın (1317–1348) adını daşıyan məscidin qalıqları. Məscid düzbucaqlı ibadət zalından ibarət idi; günbəzi zalın ortasındakı dörd sütuna söykənirdi. İndi yalnız divarların aşağı hissəsi qalıb.",
+    "az": "Dərviş türbəsinə bitişik məscid olub, indi divarlarının ancaq aşağısı qalıb. Şirvanşah Keyqubadın (1317–1348) adını daşıyır. Günbəzi zalın ortasındakı dörd sütunun üstündə dururdu. 1918-ci ildə yanıb.",
     "ru": "Остатки мечети, названной по ширваншаху Кей-Кубаду (1317–1348), перед мавзолеем Сейида Яхьи. Это был прямоугольный молельный зал с куполом на четырёх колоннах посередине. Сейчас от неё остались только нижние части стен.",
     "en": "The remains of the mosque named after Shirvanshah Keyqubad (1317–48), in front of Seyid Yahya's tomb. It was a rectangular prayer hall whose dome rested on four columns in the middle. Only the lower parts of its walls remain."
   },
   "saray-mescidi": {
-    "az": "1441–1442-ci illərdə I Xəlilullahın sifarişi ilə tikilmiş saray məscidi. Ucları azca sivri iki günbəzin altında böyük ibadət zalı, qadınlar üçün kiçik zal və xidməti otaqlar var. Şimal-şərq küncündə nazik minarə ucalır.",
+    "az": "1441–1442-ci illərdə I Xəlilullah tikdirib, minarəsinin üstündə belə yazılıb. İki günbəzin altında böyük ibadət zalı, qadınlar üçün də ayrıca kiçik zal var. Nazik minarəsi uzaqdan görünür.",
     "ru": "Дворцовая мечеть, построенная в 1441–1442 годах по заказу Халил-уллы I. Под двумя слегка заострёнными куполами — большой молельный зал, малый зал для женщин и служебные комнаты. В северо-восточном углу поднимается стройный минарет.",
     "en": "The palace mosque, built in 1441–42 for Khalilullah I. Under two slightly pointed domes are a large prayer hall, a small hall for women and service rooms. A slender minaret rises at the north-east corner."
   },
   "sirvansahlar-turbesi": {
-    "az": "Şirvanşah ailəsinin türbəsi, aşağı həyətdə, məscid və hamamla yanaşı. Altıbucaqlı günbəzi ulduz şəkilli oyuqlarla bəzədilib; orta əsrlərdə bu oyuqlarda mavi kaşı vardı. Portalı zəngin oyma naxışlarla örtülüb.",
-    "ru": "Усыпальница семьи ширваншахов в нижнем дворе, рядом с мечетью и баней. Шестигранный купол прорезан звёздами; в Средние века в них была вставлена голубая плитка. Портал покрыт богатой резьбой.",
-    "en": "The tomb of the Shirvanshah family, in the lower court beside the mosque and the bath. Its six-sided dome is cut with star-shaped openings that once held blue tiles. The portal is richly carved."
+    "az": "Xəlilullah bunu anası və yeddi yaşlı oğlu üçün tikdirib (1435–1436). Sonra ailənin başqa üzvlərini də burada basdırıblar. Günbəzində ulduz şəkilli oyuqlar var, vaxtilə içində mavi kaşı olub. Qapısının üstü başdan-başa oymadır.",
+    "ru": "Усыпальница семьи ширваншахов в нижнем дворе, рядом с мечетью и баней. Халил-улла I построил её в 1435–1436 годах для матери и семилетнего сына. Шестигранный купол прорезан звёздами; в Средние века в них была вставлена голубая плитка. Портал покрыт богатой резьбой.",
+    "en": "The tomb of the Shirvanshah family, in the lower court beside the mosque and the bath. Khalilullah I built it in 1435–36 for his mother and his seven-year-old son. Its six-sided dome is cut with star-shaped openings that once held blue tiles. The portal is richly carved."
   },
   "saray-hamami": {
-    "az": "Saray hamamı İçərişəhərin bütün hamamları kimi istini saxlamaq üçün yerin içində tikilib. Əsrlər boyu üstünü torpaq basıb, 1939-cu ildə təsadüfən tapılıb. Su divarın yanındakı ovdandan qazanxanaya, oradan da günbəzli otaqlara axırdı. Küncdəki kaşı ilə üzlənmiş otaqların şahın özünə məxsus olduğu güman edilir.",
+    "az": "Əsrlərlə torpağın altında qalıb, 1939-cu ildə təsadüfən tapılıb. İçərişəhərin o biri hamamları kimi bunu da yerin içində tikiblər ki, isti qalsın. Su yandakı ovdandan qazanxanaya, oradan da otaqlara gedirdi. Küncdəki kaşılı otaqlar, yəqin, şahın özününkü olub.",
     "ru": "Дворцовая баня, как и все бани Старого города, построена в земле, чтобы держать тепло. За века её засыпало, и нашли её случайно в 1939 году. Вода шла из водохранилища у стены в котельную, а оттуда в купольные комнаты. Облицованные плиткой комнаты в углу, вероятно, были личными покоями шаха.",
     "en": "Like all the Old City's baths, the palace bath was built into the ground to hold its heat. Earth covered it over the centuries, and it was found by chance in 1939. Water ran from a cistern by the wall to the boiler room, and from there to the domed rooms. The tiled rooms in the corner may have been the shah's own."
   },
   "murad-qapisi": {
-    "az": "Saray kompleksində XVI əsrdən qalan yeganə tikili, 1585–1586-cı illərə aid portal. Kitabədə Bakı o vaxt hakimiyyətində olan Osmanlı sultanı III Muradın adı və memar Əmirşah Təbrizinin adı var.",
+    "az": "Sarayda XVI əsrdən qalan tək tikili budur, 1585–1586-cı illərindir. Onda Bakı Osmanlıların əlində idi: üstündə sultan III Muradın və memar Əmirşah Təbrizinin adı yazılıb.",
     "ru": "Портал 1585–1586 годов, единственная постройка XVI века в комплексе. Надпись называет османского султана Мурада III, которому тогда принадлежал Баку, и зодчего Амиршаха Тебризи.",
     "en": "A portal of 1585–86, the only 16th-century building in the complex. Its inscription names Sultan Murad III, whose Ottomans held Baku at the time, and the builder, Amirshah of Tabriz."
   },
