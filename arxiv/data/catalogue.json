@@ -1502,8 +1502,7 @@
   {
    "id": "ekinci-1875-1877",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-ekinci-1875-1877",
+   "ia": "azadbilik-ekinci-1875-1877",
    "src": "dovri-arxiv/ekinci-1875-1877",
    "thumb": 1,
    "total": 232,
@@ -1528,8 +1527,7 @@
   {
    "id": "fuyuzat-1906-1907",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-fuyuzat-1906-1907",
+   "ia": "azadbilik-fuyuzat-1906-1907",
    "src": "dovri-arxiv/fuyuzat-1906-1907",
    "thumb": 1,
    "total": 95,
@@ -1549,6 +1547,156 @@
     "az": "Əli bəy Hüseynzadənin Bakıda çıxardığı ədəbi-ictimai həftəlik jurnal; cəmi 32 nömrəsi çıxıb. Kitabxanada saxlanılan 9 nömrə, nömrə sırası ilə bir yerdə, 95 səhifə.",
     "ru": "Литературно-общественный еженедельник, который издавал в Баку Али-бек Гусейнзаде; всего вышло 32 номера. 9 номеров из фонда библиотеки, по порядку, 95 страниц.",
     "en": "The literary and social weekly Ali bey Huseynzade edited in Baku; 32 issues came out in all. The 9 issues the library holds, in order, 95 pages."
+   }
+  },
+  {
+   "id": "debistan-1906-1908",
+   "c": "dovri",
+   "ia": "azadbilik-debistan-1906-1908",
+   "src": "dovri-arxiv/debistan-1906-1908",
+   "thumb": 1,
+   "total": 257,
+   "az": "«Dəbistan», 1906–1908 (28 nömrə)",
+   "ru": "«Дебистан», 1906–1908 (28 номеров)",
+   "en": "«Dəbistan», 1906–1908 (28 issues)",
+   "date": "1906–1908",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=D%C9%99bistan",
+   "note": {
+    "az": "Uşaqlar və müəllimlər üçün jurnal; Bakıda 1906–1908-ci illərdə çıxıb. Kitabxanada saxlanılan 28 nömrə (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), nömrə sırası ilə bir yerdə, 257 səhifə.",
+    "ru": "Журнал для детей и учителей; выходил в Баку в 1906–1908 гг. 28 номеров из фонда библиотеки (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), по порядку, 257 стр.",
+    "en": "A magazine for children and teachers, published in Baku in 1906–1908. The 28 issues the library holds (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), in order, 257 pages."
+   }
+  },
+  {
+   "id": "zenbur-1909",
+   "c": "dovri",
+   "ia": "azadbilik-zenbur-1909",
+   "src": "dovri-arxiv/zenbur-1909",
+   "thumb": 1,
+   "total": 316,
+   "az": "«Zənbur», 1909 (№ 1–3, 5–41)",
+   "ru": "«Занбур», 1909 (№ 1–3, 5–41)",
+   "en": "«Zənbur», 1909 (nos. 1–3, 5–41)",
+   "date": "1909",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Z%C9%99nbur",
+   "note": {
+    "az": "Bakıda 1909–1910-cu illərdə çıxan satirik həftəlik jurnal; rəngli karikaturaları var. Kitabxanada saxlanılan 40 nömrə, nömrə sırası ilə bir yerdə, 316 səhifə.",
+    "ru": "Сатирический еженедельник, выходивший в Баку в 1909–1910 гг.; с цветными карикатурами. 40 номеров из фонда библиотеки, по порядку, 316 стр.",
+    "en": "A satirical weekly published in Baku in 1909–1910, with coloured caricatures. The 40 issues the library holds, in order, 316 pages."
+   }
+  },
+  {
+   "id": "zenbur-1910",
+   "c": "dovri",
+   "ia": "azadbilik-zenbur-1910",
+   "src": "dovri-arxiv/zenbur-1910",
+   "thumb": 1,
+   "total": 222,
+   "az": "«Zənbur», 1910 (№ 1–28)",
+   "ru": "«Занбур», 1910 (№ 1–28)",
+   "en": "«Zənbur», 1910 (nos. 1–28)",
+   "date": "1910",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Z%C9%99nbur",
+   "note": {
+    "az": "Bakıda 1909–1910-cu illərdə çıxan satirik həftəlik jurnal; rəngli karikaturaları var. Kitabxanada saxlanılan 28 nömrə, nömrə sırası ilə bir yerdə, 222 səhifə.",
+    "ru": "Сатирический еженедельник, выходивший в Баку в 1909–1910 гг.; с цветными карикатурами. 28 номеров из фонда библиотеки, по порядку, 222 стр.",
+    "en": "A satirical weekly published in Baku in 1909–1910, with coloured caricatures. The 28 issues the library holds, in order, 222 pages."
+   }
+  },
+  {
+   "id": "mekteb-1911-1920",
+   "c": "dovri",
+   "ia": "azadbilik-mekteb-1911-1920",
+   "src": "dovri-arxiv/mekteb-1911-1920",
+   "thumb": 1,
+   "total": 403,
+   "az": "«Məktəb», 1911–1920 (35 nömrə)",
+   "ru": "«Мектеб», 1911–1920 (35 номеров)",
+   "en": "«Məktəb», 1911–1920 (35 issues)",
+   "date": "1911–1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=M%C9%99kt%C9%99b",
+   "note": {
+    "az": "Bakıda 1911-ci ildən çıxan uşaq jurnalı. Kitabxanada saxlanılan 35 nömrə (1911 № 1–3; 1912 № 10, 14; 1913 № 4, 11; 1914 № 2, 5; 1915 № 1–15; 1916 № 1–6, 9–11; 1918 № 3; 1920 № 1), nömrə sırası ilə bir yerdə, 403 səhifə.",
+    "ru": "Детский журнал, выходивший в Баку с 1911 г. 35 номеров из фонда библиотеки (1911 № 1–3; 1912 № 10, 14; 1913 № 4, 11; 1914 № 2, 5; 1915 № 1–15; 1916 № 1–6, 9–11; 1918 № 3; 1920 № 1), по порядку, 403 стр.",
+    "en": "A children's magazine published in Baku from 1911. The 35 issues the library holds (1911 № 1–3; 1912 № 10, 14; 1913 № 4, 11; 1914 № 2, 5; 1915 № 1–15; 1916 № 1–6, 9–11; 1918 № 3; 1920 № 1), in order, 403 pages."
+   }
+  },
+  {
+   "id": "tuti-1914-1916",
+   "c": "dovri",
+   "ia": "azadbilik-tuti-1914-1916",
+   "src": "dovri-arxiv/tuti-1914-1916",
+   "thumb": 1,
+   "total": 304,
+   "az": "«Tuti», 1914–1916 (61 nömrə)",
+   "ru": "«Тути», 1914–1916 (61 номер)",
+   "en": "«Tuti», 1914–1916 (61 issues)",
+   "date": "1914–1916",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Tuti",
+   "note": {
+    "az": "Bakıda 1914-cü ilin dekabrından çıxan həftəlik yumoristik jurnal; redaktoru və naşiri Cəfər Bünyadzadə. Kitabxanada saxlanılan 61 nömrə (1914 № 1; 1915 № 2–45; 1916 № 10–12, 14–15, 18–20, 22, 24–26, 29, 31–33), nömrə sırası ilə bir yerdə, 304 səhifə.",
+    "ru": "Еженедельный юмористический журнал, выходивший в Баку с декабря 1914 г.; редактор и издатель Джафар Буниятзаде. 61 номер из фонда библиотеки (1914 № 1; 1915 № 2–45; 1916 № 10–12, 14–15, 18–20, 22, 24–26, 29, 31–33), по порядку, 304 стр.",
+    "en": "A humorous weekly published in Baku from December 1914; editor and publisher Jafar Bunyadzade. The 61 issues the library holds (1914 № 1; 1915 № 2–45; 1916 № 10–12, 14–15, 18–20, 22, 24–26, 29, 31–33), in order, 304 pages."
+   }
+  },
+  {
+   "id": "babayi-emir-1915-1916",
+   "c": "dovri",
+   "ia": "azadbilik-babayi-emir-1915-1916",
+   "src": "dovri-arxiv/babayi-emir-1915-1916",
+   "thumb": 1,
+   "total": 288,
+   "az": "«Babayi-Əmir», 1915–1916 (56 nömrə)",
+   "ru": "«Бабаи-Эмир», 1915–1916 (56 номеров)",
+   "en": "«Babayi-Əmir», 1915–1916 (56 issues)",
+   "date": "1915–1916",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Babayi-%C6%8Fmir",
+   "note": {
+    "az": "Bakıda 1915–1916-cı illərdə çıxan həftəlik yumoristik jurnal. Kitabxanada saxlanılan 56 nömrə (1915 № 1–31; 1916 № 1–25), nömrə sırası ilə bir yerdə, 288 səhifə.",
+    "ru": "Еженедельный юмористический журнал, выходивший в Баку в 1915–1916 гг. 56 номеров из фонда библиотеки (1915 № 1–31; 1916 № 1–25), по порядку, 288 стр.",
+    "en": "A humorous weekly published in Baku in 1915–1916. The 56 issues the library holds (1915 № 1–31; 1916 № 1–25), in order, 288 pages."
    }
   },
   {
