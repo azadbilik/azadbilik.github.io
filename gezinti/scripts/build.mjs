@@ -46,7 +46,7 @@ async function fetchJSON(url, opts = {}) {
 const overpass = (q) => fetchJSON('https://overpass-api.de/api/interpreter', { method: 'POST', body: new URLSearchParams({ data: q }) });
 
 await mkdir(RAW, { recursive: true });
-const { bbox: BBOX, outlineWay: OUTLINE_WAY } = await json(ROOT + 'data/city.json');
+const { bbox: BBOX, outlineWay: OUTLINE_WAY, walkTrunk: WALK_TRUNK } = await json(ROOT + 'data/city.json');
 const places = await json(ROOT + 'data/places.json');
 const walks = await json(ROOT + 'data/walks.json');
 // our own short texts (by hand, from the articles), for the walks' stops first; where a place has
@@ -138,11 +138,12 @@ const dist = (a, b) => {
   const x = (b[0] - a[0]) * rad * Math.cos(((a[1] + b[1]) / 2) * rad), y = (b[1] - a[1]) * rad;
   return Math.hypot(x, y) * R;
 };
+// a town's main street can be tagged trunk: city.json "walkTrunk" lets the walks use it
 const NO_WALK = /^(motorway|trunk|raceway|construction|proposed)/;
 const nodes = new Map(); // "lon,lat" → { p, edges: [[key, m]] }
 for (const e of osm.elements) {
   const h = e.tags?.highway;
-  if (!h || NO_WALK.test(h) || e.tags.foot === 'no' || e.tags.access === 'private') continue;
+  if (!h || (NO_WALK.test(h) && !(WALK_TRUNK && h === 'trunk')) || e.tags.foot === 'no' || e.tags.access === 'private') continue;
   const pts = e.geometry.map((p) => [p.lon, p.lat]);
   for (let i = 1; i < pts.length; i++) {
     const [a, b] = [pts[i - 1], pts[i]], ka = a.join(), kb = b.join(), m = dist(a, b);

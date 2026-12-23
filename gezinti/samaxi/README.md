@@ -16,4 +16,5 @@ The 1667, 1859 and 1902 earthquakes left little of Shirvan's old capital, so thi
 - **İmamzadə türbəsi:** placed by hand. The Wikidata and Wikipedia point is 800 m west, among houses; OpenStreetMap and satellite images show the shrine north of the Friday mosque.
 - **Sabir's house-museum:** taken down in 2017 to be rebuilt; its staff were active in November 2025, but no report of a reopening was found (December 2026).
 - **Yeddi Gümbəz:** sources give three or four surviving tombs, so the text gives no number.
-- **The Gülüstan walk** starts at the Şaxəndan mausoleum and is a 4.9 km hike along OSM roads and tracks.
+- **The Gülüstan walk** starts at the Şaxəndan mausoleum and is a 5.9 km hike along OSM roads and tracks.
+- **Main road:** Bəhyəddin Mirzəyev street is tagged as a trunk road. `walkTrunk` in `city.json` lets the routes follow it; without it three legs were straight lines and the walks came out too short.
