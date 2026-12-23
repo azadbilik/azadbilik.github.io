@@ -78,3 +78,4 @@ Pages are in Azerbaijani; add ?lang=ru or ?lang=en for Russian or English. The t
 
 - [Mətn bağışla](https://azadbilik.org/bagisla/): Öz yazdığınız məktubu, essesi, hekayəni və ya gündəliyi açıq Azərbaycan dili korpusuna bağışlayın. Donate your own writing to an open corpus of Azerbaijani, so that language technology learns how Azerbaijani is really written.
 - [Layihə haqqında](https://azadbilik.org/haqqinda/): Azad Bilik nədir və kimlərin əməyi üzərində qurulub: kitabxanalara, arxivlərə, muzeylərə və könüllülərə təşəkkür. What Azad Bilik is, and thanks to the libraries, archives, museums and volunteers it is built on.
+- [Hərfləri qaytar](https://azadbilik.org/herfler/): ə, ı, ö, ü, ş, ç, ğ hərfləri olmadan yazılmış Azərbaycan mətnində hərfləri geri qaytarır. Puts ə ı ö ü ş ç ğ back into Azerbaijani text typed without them, on your own device: the text is sent nowhere.
