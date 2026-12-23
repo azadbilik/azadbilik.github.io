@@ -20,6 +20,7 @@ Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxi
   - «Azərbaycan» was a monthly in Arabic script for readers in Iran: 15 issues, August 1945 to November–December 1946. It names no place or publisher, so the cards give none.
   - It is not out of copyright: `"rights": "cover"` shows the cover, the contents and a link to the library's scan. Do not add its pages.
   - `contents` was typed from the scans into Latin script. Known authors have their usual names (حسین مهدی is Mehdi Hüseyn). Other initials are a reading: ا can be A, Ə or İ, and ع Ə or A.
+- **Internet Archive** (collection russian-online-libraries): the «Акты» of the Caucasus Archaeographic Commission and 25 years of the «Кавказский календарь» (for 1846–1872, 1886, 1892, 1905, 1906, 1911). Cards only (`"ia": "<their item id>"`): the books open in the Archive's reader. The card picture is the title page, kept in `~/kitabxana-scans/kavkaz-kalendar/<item id>/p0001.jpg`.
 - The two Russian sites answer only from some networks. Over-fast reading gets throttled, at about 250 pages in a row on RusNEB.
 
 ## Build
