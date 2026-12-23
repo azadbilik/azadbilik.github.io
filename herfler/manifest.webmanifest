@@ -1,0 +1,38 @@
+{
+  "name": "Hərfləri qaytar · Azad Bilik",
+  "short_name": "Hərflər",
+  "description": "Puts ə ı ö ü ş ç ğ back into Azerbaijani text typed without them. Runs on the device.",
+  "start_url": "/herfler/",
+  "scope": "/herfler/",
+  "display": "standalone",
+  "background_color": "#F4EFE6",
+  "theme_color": "#F4EFE6",
+  "lang": "az",
+  "icons": [
+    {
+      "src": "/herfler/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/herfler/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "share_target": {
+    "action": "/herfler/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    },
+    "enctype": "application/x-www-form-urlencoded"
+  }
+}

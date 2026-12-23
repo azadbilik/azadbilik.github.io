@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Hərfləri qaytar · Azad Bilik</title>
+<meta name="description" content="ə, ı, ö, ü, ş, ç, ğ hərfləri olmadan yazılmış Azərbaycan mətnində hərfləri geri qaytarır. Puts ə ı ö ü ş ç ğ back into Azerbaijani text typed without them, on your own device: the text is sent nowhere.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/herfler/manifest.webmanifest">
+<link rel="canonical" href="https://azadbilik.org/herfler/">
+<meta property="og:title" content="Hərfləri qaytar · Azad Bilik">
+<meta property="og:description" content="«Seher seherinde» yazdınız? «Səhər şəhərində» olsun. ə ı ö ü ş ç ğ hərflərini geri qaytarın.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  .text { max-width: var(--measure); margin-inline: auto; padding-block: 2rem 4rem; }
+  .text h1 { margin: 0 0 1rem; }
+  .text h2 { margin: 3rem 0 .75rem; font: 400 clamp(1.5rem, 1.3rem + 1vw, 2rem)/1.15 var(--serif); letter-spacing: -.015em; }
+  .text p, .text li { font: 400 var(--t-lg)/1.6 var(--serif); }
+  .text p { margin: 0 0 1rem; }
+  .text ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  .text p a, .text li a { text-decoration-color: var(--muted); }
+  .text .note { margin: 2rem 0 0; font: 400 var(--t-sm)/1.55 var(--sans); color: var(--muted); }
+  .fix { display: grid; gap: var(--s-4); margin-top: var(--s-5); }
+  .fix textarea { min-height: 10rem; font: 400 var(--t-md)/1.55 var(--serif); }
+  .out { min-height: 10rem; padding: var(--s-3) var(--s-4); border: 1px solid var(--rule); border-radius: var(--r-3); font: 400 var(--t-md)/1.55 var(--serif); white-space: pre-wrap; overflow-wrap: anywhere; }
+  .out:empty::before { content: attr(data-empty); color: var(--muted); }
+  .out mark { all: unset; text-decoration: underline 2px var(--accent); text-underline-offset: .2em; }
+  .out .wait { color: var(--muted); }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
+  .bar .status { margin-left: auto; color: var(--muted); font: 400 var(--t-xs)/1.4 var(--sans); }
+</style>
+</head>
+<body>
+<header class="hub-header"></header><script src="/shared/header.js"></script>
+
+<main class="ui-wrap">
+  <div class="text">
+    <h1 class="ui-title"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Put the letters back</span></h1>
+    <p class="ui-lede"><span data-l="az">ə, ı, ö, ü, ş, ç, ğ yerinə e, i, o, u, s, c, g yazmısınız? Mətni bura qoyun, hərflər yerinə qayıdacaq. Hər şey sizin cihazınızda işləyir: mətn heç yerə göndərilmir.</span><span data-l="ru">Написали e, i, o, u, s, c, g вместо ə, ı, ö, ü, ş, ç, ğ? Вставьте текст сюда, и буквы вернутся на место. Всё работает на вашем устройстве: текст никуда не отправляется.</span><span data-l="en">Typed e, i, o, u, s, c, g for ə, ı, ö, ü, ş, ç, ğ? Paste the text here and the letters come back. It all runs on your own device: the text is sent nowhere.</span></p>
+
+    <div class="fix">
+      <label class="ui-field">
+        <span class="ui-label"><span data-l="az">Mətn</span><span data-l="ru">Текст</span><span data-l="en">Text</span></span>
+        <textarea class="ui-textarea" id="in" spellcheck="false" autocapitalize="off" placeholder="Seher seherinde gozel bir gun idi."></textarea>
+      </label>
+      <div>
+        <span class="ui-label"><span data-l="az">Düzəldilmiş</span><span data-l="ru">Исправлено</span><span data-l="en">Fixed</span></span>
+        <div class="out" id="out" aria-live="polite" data-empty="Səhər şəhərində gözəl bir gün idi."></div>
+      </div>
+      <div class="bar">
+        <button class="ui-btn is-primary" type="button" id="copy"><span data-l="az">Kopyala</span><span data-l="ru">Скопировать</span><span data-l="en">Copy</span></button>
+        <button class="ui-btn" type="button" id="clear"><span data-l="az">Təmizlə</span><span data-l="ru">Очистить</span><span data-l="en">Clear</span></button>
+        <span class="status" id="status" role="status"></span>
+      </div>
+    </div>
+
+    <h2><span data-l="az">Necə işləyir</span><span data-l="ru">Как это работает</span><span data-l="en">How it works</span></h2>
+    <p><span data-l="az">Kiçik bir neyron şəbəkə hər e, i, o, u, s, c, g hərfinə baxıb onun ə, ı, ö, ü, ş, ç, ğ olub-olmadığına qərar verir. O, <a href="https://huggingface.co/datasets/azadbilik/korpus">açıq Azərbaycan dili korpusunda</a> öyrədilib: ədəbiyyat, qanunlar və Milli Məclisin mətnləri. Başqa heç nəyi dəyişmir.</span><span data-l="ru">Небольшая нейросеть смотрит на каждую e, i, o, u, s, c, g и решает, не должна ли она быть ə, ı, ö, ü, ş, ç, ğ. Она обучена на <a href="https://huggingface.co/datasets/azadbilik/korpus">открытом корпусе азербайджанского языка</a>: литература, законы и тексты Милли Меджлиса. Больше она ничего не меняет.</span><span data-l="en">A small neural network looks at every e, i, o, u, s, c, g and decides whether it should be ə, ı, ö, ü, ş, ç, ğ. It was trained on the <a href="https://huggingface.co/datasets/azadbilik/korpus">open corpus of Azerbaijani</a>: literature, laws and the texts of the Milli Majlis. It changes nothing else.</span></p>
+    <p><span data-l="az">Çətin sözlərdə, iki düzgün yazılışı olanlarda («seher»: səhər və ya şəhər), 100 sözdən təxminən 93-nü düz tapır. Köhnə ədəbi dildə daha çox səhv edir. Göndərməzdən əvvəl oxuyun.</span><span data-l="ru">В трудных словах, у которых два правильных написания («seher»: səhər или şəhər), она угадывает около 93 из 100. В старом литературном языке ошибается чаще. Перечитайте перед отправкой.</span><span data-l="en">On the hard words, those with two real spellings («seher»: səhər or şəhər), it gets about 93 in 100 right. It slips more in older literary language. Read it through before you send it.</span></p>
+    <p><span data-l="az">«sh», «ch» kimi yazılışları («shaher») düzəltmir: yalnız hərfin üstünə və altına işarə qoyur.</span><span data-l="ru">Написания вроде «sh», «ch» («shaher») она не исправляет: она только ставит знаки над буквами и под ними.</span><span data-l="en">It doesn’t undo spellings like «sh» and «ch» («shaher»): it only adds the marks above and below letters.</span></p>
+
+    <h2><span data-l="az">Telefonda</span><span data-l="ru">На телефоне</span><span data-l="en">On a phone</span></h2>
+    <p><span data-l="az">Səhifəni ana ekrana əlavə edin. İlk açılışdan sonra internetsiz də işləyir (model 6 MB-dır). Android-də istənilən proqramdan mətni seçib «Paylaş» → «Hərflər» ilə birbaşa bura göndərə bilərsiniz.</span><span data-l="ru">Добавьте страницу на главный экран. После первого открытия она работает и без интернета (модель весит 6 МБ). На Android можно выделить текст в любом приложении и отправить его сюда через «Поделиться» → «Hərflər».</span><span data-l="en">Add the page to your home screen. After the first visit it works offline too (the model is 6 MB). On Android you can select text in any app and send it here with Share → Hərflər.</span></p>
+
+    <p class="note"><span data-l="az">Model və kodu açıqdır (MIT): <a href="https://huggingface.co/azadbilik/diacritics-restorer">azadbilik/diacritics-restorer</a>, <a href="https://github.com/azadbilik/korpus">github.com/azadbilik/korpus</a>. Səhv görsəniz, bizə yazın: hello@azadbilik.org</span><span data-l="ru">Модель и код открыты (MIT): <a href="https://huggingface.co/azadbilik/diacritics-restorer">azadbilik/diacritics-restorer</a>, <a href="https://github.com/azadbilik/korpus">github.com/azadbilik/korpus</a>. Заметили ошибку? Напишите нам: hello@azadbilik.org</span><span data-l="en">The model and code are open (MIT): <a href="https://huggingface.co/azadbilik/diacritics-restorer">azadbilik/diacritics-restorer</a>, <a href="https://github.com/azadbilik/korpus">github.com/azadbilik/korpus</a>. Seen a mistake? Write to hello@azadbilik.org</span></p>
+  </div>
+</main>
+<script type="module">
+  const T = { az: 'Hərfləri qaytar', ru: 'Вернуть буквы', en: 'Put the letters back' };
+  const S = {
+    loading: { az: 'Model yüklənir…', ru: 'Загружается модель…', en: 'Loading the model…' },
+    working: { az: 'Düzəldilir…', ru: 'Исправляется…', en: 'Fixing…' },
+    ready: { az: 'Hazırdır', ru: 'Готово', en: 'Ready' },
+    copied: { az: 'Kopyalandı', ru: 'Скопировано', en: 'Copied' },
+    failed: { az: 'Model yüklənmədi. Səhifəni yeniləyin.', ru: 'Модель не загрузилась. Обновите страницу.', en: 'The model didn’t load. Please reload the page.' },
+  };
+  const lang = () => document.documentElement.lang;
+  const input = document.getElementById('in');
+  const out = document.getElementById('out');
+  const status = document.getElementById('status');
+  let state = 'loading';
+  const say = (k) => { state = k; status.textContent = S[k][lang()] ?? S[k].en; };
+
+  function apply(l) {
+    document.documentElement.lang = l;
+    document.title = `${T[l]} · Azad Bilik`;
+    document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
+    say(state);
+  }
+  apply(lang());
+  document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+    const l = b.dataset.lang;
+    try { localStorage.setItem('lang', l); } catch {}
+    const u = new URL(location.href);
+    if (l === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', l);
+    history.replaceState(null, '', u);
+    apply(l);
+  }));
+
+  // Each line is fixed once and kept, so editing one line redoes only that line
+  const done = new Map();
+  const pending = new Map();
+  const queue = [];
+  let busy = false, nextId = 0;
+  const worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
+  worker.onmessage = ({ data }) => {
+    if (data.ready) { say('ready'); pump(); return; }
+    if (data.failed) { say('failed'); return; }
+    done.set(pending.get(data.id), data.output);
+    pending.delete(data.id);
+    busy = false;
+    render();
+    pump();
+  };
+
+  function pump() {
+    if (busy || state === 'loading' || state === 'failed') return;
+    const wanted = new Set(input.value.split('\n'));
+    while (queue.length && (!wanted.has(queue[0]) || done.has(queue[0]))) queue.shift();
+    if (!queue.length) { say('ready'); return; }
+    const line = queue.shift();
+    const id = nextId++;
+    pending.set(id, line);
+    busy = true;
+    say('working');
+    worker.postMessage({ id, text: line });
+  }
+
+  const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  /** The fixed text, with every changed letter marked */
+  function render() {
+    const html = input.value.split('\n').map((line) => {
+      const fixed = done.get(line);
+      if (fixed == null) return `<span class="wait">${esc(line)}</span>`;
+      const a = [...line], b = [...fixed];
+      return b.map((c, i) => (c !== a[i] ? `<mark>${esc(c)}</mark>` : esc(c))).join('');
+    }).join('\n');
+    out.innerHTML = input.value ? html : '';
+  }
+
+  function update() {
+    for (const line of input.value.split('\n')) if (!done.has(line) && !queue.includes(line)) queue.push(line);
+    render();
+    pump();
+  }
+  input.addEventListener('input', update);
+
+  const fixedText = () => input.value.split('\n').map((l) => done.get(l) ?? l).join('\n');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(fixedText()); say('copied'); } catch {}
+  });
+  document.getElementById('clear').addEventListener('click', () => { input.value = ''; update(); input.focus(); });
+
+  // Text shared from another app (Android: Share → Hərflər) arrives as ?text=
+  const q = new URLSearchParams(location.search);
+  const shared = [q.get('title'), q.get('text'), q.get('url')].filter(Boolean).join('\n');
+  if (shared) { input.value = shared; history.replaceState(null, '', location.pathname + (q.get('lang') ? `?lang=${q.get('lang')}` : '')); }
+  say('loading');
+  update();
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/herfler/sw.js', { scope: '/herfler/' });
+</script>
+</body>
+</html>
