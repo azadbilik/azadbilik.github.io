@@ -5,6 +5,8 @@
 #  - "pages": [1, 2] picks pages, "all" takes them all, "maps" keeps the coloured sheets of a folder
 #    (drops its covers, forms and blank backs); "ia": true items are too big for the site and get only a
 #    card (their pages go to the Internet Archive), from page "thumb" or the most colourful early page;
+#  - "max": 1200 makes an item's pages smaller; "rights": "cover" marks one still in copyright, of which
+#    only the cover and the contents ("contents": [title, author, page]) are shown;
 #  - writes data/items.json for index.html.
 #   python3 scripts/build.py [id …]      (Pillow, numpy)
 import json, os, sys
@@ -44,7 +46,7 @@ for it in cat['items']:
     elif sel == 'all': pick = fs
     elif sel == 'maps': pick = [f for f in fs if (lambda c: c[0] > 22 and c[1] < .08)(colour(f))]
     else: pick = [fs[i - 1] for i in sel]
-    rec = {k: v for k, v in it.items() if k not in ('src', 'pages', 'thumb')}
+    rec = {k: v for k, v in it.items() if k not in ('src', 'pages', 'thumb', 'max')}
     rec['n'] = 0 if it.get('ia') else len(pick)
     rec['total'] = it.get('total') or len(fs)   # a book read on the Internet Archive states its own page count
     if not only or it['id'] in only:
@@ -53,7 +55,7 @@ for it in cat['items']:
         for i, f in enumerate(pick, 1):
             im = ImageOps.exif_transpose(Image.open(f)).convert('RGB')
             if not it.get('ia'):
-                big = im.copy(); big.thumbnail((2000, 2000), Image.LANCZOS)
+                big = im.copy(); big.thumbnail((it.get('max', 2000),) * 2, Image.LANCZOS)
                 big.save(d / f'{i}.webp', quality=80, method=5)
             if i == 1:
                 th = im.copy(); th.thumbnail((480, 640), Image.LANCZOS)

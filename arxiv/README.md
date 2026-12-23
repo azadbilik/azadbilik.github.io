@@ -1,6 +1,6 @@
 # Arxiv · Archive
 
-Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxiv. Everything here is out of copyright, and every scan names the library or archive that holds it, its call number and a link back.
+Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxiv. Every scan here is out of copyright, except the covers of «Azərbaycan» 1945–46 (below), and each names the library or archive that holds it, its call number and a link back.
 
 ## Sources
 - **НЭБ «Книжные памятники»** (kp.rusneb.ru, Russian State Library and National Library of Russia):
@@ -16,7 +16,11 @@ Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxi
   - maps of the Caucasus region, 1864–1869;
   - the Black City plan.
   - Its viewer serves IIPImage tiles. Whole pages come from `&WID=…&CVT=jpeg`, up to about 1700 px.
-- Both sites answer only from some networks. Over-fast reading gets throttled, at about 250 pages in a row on RusNEB.
+- **National Library of Azerbaijan** (millikitabxana.az): «Molla Nəsrəddin», and «Azərbaycan» 1945–46.
+  - «Azərbaycan» was a monthly in Arabic script for readers in Iran: 15 issues, August 1945 to November–December 1946. It names no place or publisher, so the cards give none.
+  - It is not out of copyright: `"rights": "cover"` shows the cover, the contents and a link to the library's scan. Do not add its pages.
+  - `contents` was typed from the scans into Latin script. Known authors have their usual names (حسین مهدی is Mehdi Hüseyn). Other initials are a reading: ا can be A, Ə or İ, and ع Ə or A.
+- The two Russian sites answer only from some networks. Over-fast reading gets throttled, at about 250 pages in a row on RusNEB.
 
 ## Build
 Scans live outside the repo, in `~/kitabxana-scans` (`SCANS=` to change). `data/catalogue.json` is edited by hand: titles in az/ru/en, date, place, language, holder, call number, source URL.
