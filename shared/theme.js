@@ -183,13 +183,13 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 // Visits are counted by Cloudflare Web Analytics: no cookies, nothing stored on the reader's device,
-// no personal profile. Only on the live site, and only once CF_TOKEN holds the site's beacon token
-// (Cloudflare dashboard → Analytics & Logs → Web Analytics → the site → "Manage site" → JS snippet).
+// no personal profile. Only on the live site. CF_TOKEN is the site's beacon token, public by nature
+// (Cloudflare dashboard → Web Analytics → azadbilik.org → Manage site → "Install JS Snippet").
 (() => {
-  const CF_TOKEN = '';
+  const CF_TOKEN = '7db32591a54e42a28d9153cd2078c4d2';
   if (!CF_TOKEN || location.hostname !== 'azadbilik.org') return;
   const s = document.createElement('script');
-  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
   s.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_TOKEN }));
   document.head.appendChild(s);
 })();
