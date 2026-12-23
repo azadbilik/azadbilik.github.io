@@ -1,6 +1,6 @@
 {
   "qosa-qala-qapilari": {
-    "az": "Qalanın əsas girişi, Şamaxıdan gələn karvan yolunun üstündə, buna görə Şamaxı qapısı da deyilir. Qapılardan biri XII əsrdə qala divarları ilə birlikdə tikilib. İkincisi XVII əsrdə, Şah I Abbasın dövründə xarici divarda ucaldılıb və o divar sökülərkən 1886-cı ildə bura köçürülüb. Yuxarıda müdafiəçilərin aşağıya atəş açdığı mazğallar görünür.",
+    "az": "Şamaxıdan gələn karvan şəhərə buradan girirdi. Qapının biri XII əsrdəndir, o birini 1886-cı ildə bura köçürüblər.",
     "ru": "Главный вход в крепость, на караванной дороге из Шемахи, поэтому их зовут и Шемахинскими воротами. Одни ворота построены в XII веке вместе со стенами. Вторые поставлены в XVII веке, при шахе Аббасе I, во внешней стене, а когда её сносили, в 1886 году их перенесли сюда. Над проёмами видны машикули, через которые защитники стреляли вниз.",
     "en": "The fortress's main way in, on the caravan road from Shamakhi, which is why they are also called the Shamakhi Gate. One gate went up with the walls in the 12th century. Its twin was built in the outer wall in the 17th century, under Shah Abbas I, and was moved here in 1886 when that wall came down. Above the arches are the machicolations the defenders fired down through."
   },
@@ -10,14 +10,14 @@
     "en": "The houses of the Baku khans' family, just inside the Shamakhi Gate, begun in 1754. Of their five courtyards, only the buildings along Böyük Qala Street and two in the yard survive. Digs from 1985 on found water channels and an underground bath; restoration has been under way since 2018."
   },
   "multani-karvansarasi": {
-    "az": "XIV əsrə aid karvansara, Multandan (indiki Pakistan) ticarətə gələn tacirlər üçün. Onların arasında atəşpərəstlər də vardı və Suraxanıdakı Atəşgahı onların tikdiyi güman edilir. Otaqlar kvadrat həyətin ətrafındakı eyvanlara açılır. İndi burada restoran var.",
+    "az": "XIV əsrdəndir. Hindistan tərəfdən, Multandan gələn tacirlər burada qalırdı.",
     "ru": "Караван-сарай XIV века для купцов из Мултана (ныне Пакистан), приезжавших торговать. Среди них были огнепоклонники; считается, что это они построили храм Атешгях в Сураханах. Комнаты выходят на галереи вокруг квадратного двора. Сейчас здесь ресторан.",
     "en": "A 14th-century inn for merchants from Multan, now in Pakistan, who came to Baku to trade. Some of them were fire-worshippers, and they are thought to have built the Ateshgah temple at Surakhani. The rooms open onto balconies round a square courtyard. It is a restaurant today."
   },
   "buxara-karvansarasi": {
-    "az": "Multanı karvansarasının qarşısında, XV əsrin sonunda Şamaxı qapısından gələn ticarət yolunun üstündə tikilib; burada əsasən Orta Asiya tacirləri qalırdı. Bina kvadratdır, ortasında tağlarla əhatələnmiş səkkizguşəli həyət var. 1964-cü il bərpası onu sonradan bitişdirilmiş tikililərdən ayırıb. İndi o da restorandır.",
-    "ru": "Напротив Мултани; построен в конце XV века на торговом пути от Шемахинских ворот, останавливались здесь в основном купцы из Средней Азии. Здание квадратное, в середине — восьмиугольный двор в кольце арок. Реставрация 1964 года отделила его от поздних пристроек. Сейчас здесь тоже ресторан.",
-    "en": "Across the street from the Multani, built in the late 15th century on the trade road from the Shamakhi Gate; its guests were mostly merchants from Central Asia. The building is square, with an octagonal courtyard ringed by arches. The 1964 restoration freed it from later buildings that had grown onto it. It is a restaurant too now."
+    "az": "Orta Asiyadan gələn tacirlər burada düşürdü. 2026-cı ildə bərpadan sonra açılıb, indi içində sənətkarlar işləyir.",
+    "ru": "Напротив Мултани; построен в конце XV века на торговом пути от Шемахинских ворот, останавливались здесь в основном купцы из Средней Азии. Здание квадратное, в середине — восьмиугольный двор в кольце арок. Реставрация 1964 года отделила его от поздних пристроек. В марте 2026 года он снова открылся после реставрации, теперь внутри мастерские ремесленников.",
+    "en": "Across the street from the Multani, built in the late 15th century on the trade road from the Shamakhi Gate; its guests were mostly merchants from Central Asia. The building is square, with an octagonal courtyard ringed by arches. The 1964 restoration freed it from later buildings that had grown onto it. It reopened in March 2026 after another restoration, with craftsmen's workshops inside."
   },
   "qiz-qalasi": {
     "az": "Bakının rəmzi: bir vaxtlar dəniz sahili olan yerdə, qaya üstündə 28 metrlik daş qüllə; bir tərəfində boyu uzunu çıxıntı var. Onun yaşı və nə üçün tikildiyi mübahisəlidir, çox vaxt XII əsrə aid edilir. İçəridə daş tağbəndlərlə örtülmüş səkkiz mərtəbə var; 1964-cü ildən muzeydir, damından İçərişəhər və buxta görünür. Şirvanşahlar sarayı ilə birlikdə 2000-ci ildən UNESCO-nun Ümumdünya irsi siyahısındadır.",
@@ -25,7 +25,7 @@
     "en": "Baku's emblem: a 28-metre stone tower on a rock at what was once the shore, with a buttress running almost its full height. Its age and purpose are argued over; it is most often dated to the 12th century. Inside are eight floors under stone vaults. It has been a museum since 1964, and the roof looks out over the Old City and the bay. With the Shirvanshahs' palace it has been a UNESCO World Heritage site since 2000."
   },
   "haci-qayib-hamami": {
-    "az": "Güman ki, XV əsrə aid hamam, Qız qalasının qarşısında. Soyunma və yuyunma otaqları kiçik hücrələrlə əhatələnmiş səkkizguşəli zallardır; ortada isti və soyuq sulu hovuz var. Su qızdırılarkən yaranan isti hava daş döşəmənin altındakı saxsı borularla gəzirdi.",
+    "az": "Qız qalasının qarşısındadır, XV əsrə aid edirlər. İsti hava daş döşəmənin altındakı borularla gedirdi.",
     "ru": "Баня, предположительно XV века, напротив Девичьей башни. Раздевальня и купальня — восьмиугольные залы в кольце маленьких комнат, в центре бассейн с горячей и холодной водой. Горячий воздух от нагрева воды шёл по глиняным трубам под каменным полом.",
     "en": "A bathhouse thought to date from the 15th century, opposite the Maiden Tower. The dressing room and the bathing hall are octagonal halls ringed by small rooms, with a pool of hot and cold water in the middle. Hot air from heating the water ran through clay pipes under the stone floor."
   },
@@ -50,7 +50,7 @@
     "en": "A private museum of miniature books near the Shirvanshahs' palace, opened in 2002. It holds tiny books from all over the world. Guinness World Records listed it as the largest collection of miniature books."
   },
   "salyan-qapisi": {
-    "az": "Qala divarının cənub-qərb tərəfindəki qapı, tağbəndli keçid. Bayırda, Azneft binasının yanındakı bağa açılır.",
+    "az": "Gəzinti burada bitir. Qapıdan çıxanda Azneftin yanındakı bağa düşürsünüz.",
     "ru": "Ворота в юго-западной стене крепости, со сводчатым проходом. Снаружи они выходят в сад у здания Азнефти.",
     "en": "The gate in the south-west wall of the fortress, a vaulted passage. Outside, it opens into the garden by the Azneft building."
   },
@@ -90,32 +90,32 @@
     "en": "A portal of 1585–86, the only 16th-century building in the complex. Its inscription names Sultan Murad III, whose Ottomans held Baku at the time, and the builder, Amirshah of Tabriz."
   },
   "yeralti-hamam": {
-    "az": "XVII əsrin əvvəlinə aid hamam, Bakı xan sarayının ərazisində tapılıb və yalnız 2015–2016-cı illərdə torpaqdan təmizlənib. Sahəsi təxminən 340 m²-dir. Divarları əhənglə suvanıb, döşəməsi və içəri divarları aqlay daşı ilə üzlənib.",
+    "az": "XVII əsrin hamamıdır. Uzun müddət torpağın altında qalıb, 2015–2016-cı illərdə üzə çıxarıblar.",
     "ru": "Баня начала XVII века, найденная на территории дворца бакинских ханов и очищенная от земли только в 2015–2016 годах. Её площадь около 340 м². Стены оштукатурены известью, пол и внутренние стены облицованы камнем.",
     "en": "An early 17th-century bath found in the grounds of the khans' palace and only cleared of earth in 2015–16. It covers about 340 m². The walls are lime-plastered, and the floors and inner walls are faced with stone."
   },
   "aga-zeynal-hamami": {
-    "az": "XIX əsrin ikinci yarısında Hacı Ağa Zeynalın tikdirdiyi hamam; o, milyonçu Ramazanovun babası idi. Bina yaşayış evlərinin arasında yerləşir, bayırdan onlardan seçilmir. İçəridə soyunma və yuyunma otaqları, isti və soyuq su anbarı və odluq var. İndi də hamam kimi işləyir.",
+    "az": "XIX əsrdə Hacı Ağa Zeynal tikdirib. Evlərin arasındadır, bayırdan hamama oxşamır.",
     "ru": "Баня второй половины XIX века, построенная Гаджи Ага Зейналом, дедом миллионера Рамазанова. Она стоит среди жилых домов и снаружи от них не отличается. Внутри раздевальня, купальня, резервуар горячей и холодной воды и топка. Баня работает до сих пор.",
     "en": "A bath built in the later 19th century by Haji Agha Zeynal, grandfather of the millionaire Ramazanov. It sits among the houses and looks like one of them from the street. Inside are a dressing room, a bathing room, a tank of hot and cold water and a furnace. It still works as a bath."
   },
   "ikimerte-karvansaray": {
-    "az": "Qız qalasının cənub-şərqində, qədim ticarət küçəsində XV əsrə aid karvansara. Bakı Rusiyaya birləşdiriləndən sonra Bakı bəylərindən Qasım bəyə verilib, ikinci adı da buradandır. Bir-birinin qarşısında iki qapısı var. Aşağıda otaqlar kiçik eyvanlarla həyətə açılır, yuxarıda isə ümumi açıq dəhlizə.",
-    "ru": "Караван-сарай XV века на старой торговой улице, к юго-востоку от Девичьей башни. После присоединения Баку к России его отдали Касум-беку, одному из бакинских беков, отсюда второе название. Два входа расположены друг напротив друга. Внизу комнаты выходят во двор маленькими лоджиями, наверху — на общую открытую галерею.",
-    "en": "A 15th-century caravanserai on the old trading street south-east of the Maiden Tower. After Russia annexed Baku it was given to Gasim bey, one of the town's beys, hence its other name. Its two gates face each other across the building. Downstairs the rooms open onto the courtyard through little loggias; upstairs they share an open gallery."
+    "az": "Qasım bəyin karvansarası da deyirlər. Nə vaxt tikildiyi mübahisəlidir: kimi XV əsr deyir, kimi XVII.",
+    "ru": "Караван-сарай на старой торговой улице, к юго-востоку от Девичьей башни. О его возрасте спорят: называют и XV, и XVII век. После присоединения Баку к России его отдали Касум-беку, одному из бакинских беков, отсюда второе название. Два входа расположены друг напротив друга. Внизу комнаты выходят во двор маленькими лоджиями, наверху — на общую открытую галерею.",
+    "en": "A caravanserai on the old trading street south-east of the Maiden Tower. Its date is disputed: some say the 15th century, others the 17th. After Russia annexed Baku it was given to Gasim bey, one of the town's beys, hence its other name. Its two gates face each other across the building. Downstairs the rooms open onto the courtyard through little loggias; upstairs they share an open gallery."
   },
   "kicik-karvansaray": {
-    "az": "İçərişəhərin orta əsr ticarət kompleksinin ən böyük tikilisi; Xan karvansarası da deyilir. Kvadrat bina, həyəti də dördkünc, küncləri kəsik. Bir qapısı dənizə, digəri əsas ticarət küçəsinə açılırdı, ona görə həyət şəhərdən sahilə keçid idi. İndi burada qalereyalar, sənətkar emalatxanaları və restoran var.",
+    "az": "Bir qapısı dənizə açılırdı, biri ticarət küçəsinə. Tacir malı sahildən birbaşa şəhərə keçirirdi.",
     "ru": "Самое большое здание средневекового торгового квартала Ичеришехера, его называют и Ханским караван-сараем. Квадратное здание, двор тоже четырёхугольный, со срезанными углами. Одни ворота выходили к морю, другие на главную торговую улицу, так что двор служил проходом из города к берегу. Сейчас здесь галереи, мастерские ремесленников и ресторан.",
     "en": "The largest building of the Old City's medieval trading quarter, also called the Khan's caravanserai. The building is square, and so is its courtyard, with the corners cut off. One gate opened to the sea and the other to the main trading street, so the courtyard was a passage from the town to the shore. It now holds galleries, craft workshops and a restaurant."
   },
   "qasimbey-hamami": {
-    "az": "Salyan qapısının yanında yarımyeraltı hamam, XVIII əsrin sonu–XIX əsrin əvvəlinə aiddir. Çayın yanında şirniyyat verildiyi üçün xalq arasında «Şirin hamam» adlanırdı. 1970-ci ildə bərpadan sonra burada «Yaşıl aptek» açılıb.",
-    "ru": "Полуподземная баня у Сальянских ворот, конца XVIII — начала XIX века. В народе её звали «Сладкой баней», потому что к чаю здесь подавали сладости. После реставрации 1970 года в ней открылась «Зелёная аптека».",
-    "en": "A half-sunken bath by the Salyan Gate, from the late 18th or early 19th century. People called it the 'Sweet Bath' because sweets were served with the tea. After its restoration in 1970 it became the 'Green Pharmacy'."
+    "az": "Çayın yanında şirniyyat verirdilər, ona görə «Şirin hamam» deyirdilər. Sonra uzun illər burada «Yaşıl aptek» olub.",
+    "ru": "Полуподземная баня у Сальянских ворот; её датируют и XV веком, и рубежом XVIII–XIX веков. В народе её звали «Сладкой баней», потому что к чаю здесь подавали сладости. После реставрации 1970 года в ней много лет работала «Зелёная аптека».",
+    "en": "A half-sunken bath by the Salyan Gate, dated to the 15th century by some and to around 1800 by others. People called it the 'Sweet Bath' because sweets were served with the tea. After its restoration in 1970 it was for many years the 'Green Pharmacy'."
   },
   "aga-mikayil-hamami": {
-    "az": "XVIII əsrdə Kiçik Qala küçəsində şamaxılı Hacı Ağa Mikayılın tikdirdiyi hamam. Bu yerə xalq arasında indi də Hamamçılar məhəlləsi deyilir. Başqa hamamlardan fərqli olaraq tamamilə yerin üstündədir və zalları divarlarla yox, sütunlarla bölünür. «O olmasın, bu olsun» filminin bəzi səhnələri burada çəkildiyi üçün ona Məşədi İbad hamamı da deyirlər.",
+    "az": "«O olmasın, bu olsun» filminin bəzi hamam səhnələrini burada çəkiblər, ona görə Məşədi İbad hamamı da deyirlər. Hamam indi də işləyir.",
     "ru": "Баня XVIII века на улице Кичик Гала, построенная шемахинцем Гаджи Ага Микаилом. Этот квартал в народе до сих пор зовут кварталом банщиков. В отличие от других бань она целиком стоит над землёй, а её залы разделены колоннами, а не стенами. Здесь снимали сцены фильма «Не та, так эта», поэтому её зовут и баней Мешади Ибада.",
     "en": "An 18th-century bath on Kiçik Qala Street, built by Haji Agha Mikayil of Shamakhi. People still call this part of town the bathkeepers' quarter. Unlike the other baths it stands wholly above ground, and its halls are divided by columns rather than walls. Scenes of the film 'If Not This One, Then That One' were shot here, so it is also known as Mashadi Ibad's bath."
   }
