@@ -1657,6 +1657,32 @@
    "ratio": 0.667
   },
   {
+   "id": "selale-1913-1914",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-selale-1913-1914",
+   "total": 475,
+   "az": "«Şəlalə», 1913–1914 (56 nömrə)",
+   "ru": "«Шелале», 1913–1914 (56 номеров)",
+   "en": "«Şəlalə», 1913–1914 (56 issues)",
+   "date": "1913–1914",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99lal%C9%99",
+   "note": {
+    "az": "Bakıda 1913-cü ilin yanvarından 1914-cü ilə qədər çıxan şəkilli ədəbi-ictimai jurnal; naşiri İsa bəy Aşurbəyov. Kitabxanada saxlanılan 56 nömrə (1913 № 1–47; 1914 № 1–9), nömrə sırası ilə bir yerdə, 475 skan; çoxu qoşa səhifədir.",
+    "ru": "Иллюстрированный литературно-общественный журнал, выходивший в Баку с января 1913 до 1914 г.; издатель Иса-бек Ашурбеков. 56 номеров из фонда библиотеки (1913 № 1–47; 1914 № 1–9), по порядку, 475 сканов, большей частью разворотами.",
+    "en": "An illustrated literary and social magazine published in Baku from January 1913 into 1914; publisher Isa bey Ashurbeyov. The 56 issues the library holds (1913 № 1–47; 1914 № 1–9), in order, 475 scans, most of them double-page spreads."
+   },
+   "n": 0,
+   "ratio": 0.653
+  },
+  {
    "id": "tuti-1914-1916",
    "c": "dovri",
    "ia": "azadbilik-tuti-1914-1916",
@@ -2046,6 +2072,406 @@
    },
    "n": 0,
    "ratio": 0.658
+  },
+  {
+   "id": "serq-qadini-1923",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1923 (2 nömrə)",
+   "ru": "«Шарг гадыны», 1923 (2 номера)",
+   "en": "«Şərq qadını», 1923 (2 issues)",
+   "date": "1923",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1923",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. İlk nömrəsi 1923-cü ilin noyabrında çıxıb. Kitabxanada bu ilin 2 nömrəsi var (№ 1, 2), cəmi 50 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. Первый номер вышел в ноябре 1923 г. В библиотеке за этот год 2 номера (№ 1, 2), всего 50 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. Its first issue came out in November 1923. The library holds 2 issues of this year (№ 1, 2), 50 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.691
+  },
+  {
+   "id": "serq-qadini-1924",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1924 (12 nömrə)",
+   "ru": "«Шарг гадыны», 1924 (12 номеров)",
+   "en": "«Şərq qadını», 1924 (12 issues)",
+   "date": "1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1924",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 12 nömrəsi var (№ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), cəmi 340 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 12 номеров (№ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), всего 340 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 12 issues of this year (№ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), 340 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.647
+  },
+  {
+   "id": "serq-qadini-1925",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1925 (8 nömrə)",
+   "ru": "«Шарг гадыны», 1925 (8 номеров)",
+   "en": "«Şərq qadını», 1925 (8 issues)",
+   "date": "1925",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1925",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 8 nömrəsi var (№ 1–2, 3, 4, 5–6, 7–8, 9–10, 11, 12), cəmi 249 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 8 номеров (№ 1–2, 3, 4, 5–6, 7–8, 9–10, 11, 12), всего 249 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 8 issues of this year (№ 1–2, 3, 4, 5–6, 7–8, 9–10, 11, 12), 249 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.658
+  },
+  {
+   "id": "serq-qadini-1926",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1926 (11 nömrə)",
+   "ru": "«Шарг гадыны», 1926 (11 номеров)",
+   "en": "«Şərq qadını», 1926 (11 issues)",
+   "date": "1926",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1926",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 11 nömrəsi var (№ 1, 2–3, 4, 5, 6, 7, 8, 9, 10, 11, 12), cəmi 260 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 11 номеров (№ 1, 2–3, 4, 5, 6, 7, 8, 9, 10, 11, 12), всего 260 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 11 issues of this year (№ 1, 2–3, 4, 5, 6, 7, 8, 9, 10, 11, 12), 260 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.688
+  },
+  {
+   "id": "serq-qadini-1927",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1927 (8 nömrə)",
+   "ru": "«Шарг гадыны», 1927 (8 номеров)",
+   "en": "«Şərq qadını», 1927 (8 issues)",
+   "date": "1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1927",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 8 nömrəsi var (№ 1, 2–3, 4, 5, 6–7, 8–9, 10–11, 12), cəmi 252 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 8 номеров (№ 1, 2–3, 4, 5, 6–7, 8–9, 10–11, 12), всего 252 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 8 issues of this year (№ 1, 2–3, 4, 5, 6–7, 8–9, 10–11, 12), 252 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 1.364
+  },
+  {
+   "id": "serq-qadini-1928",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1928 (9 nömrə)",
+   "ru": "«Шарг гадыны», 1928 (9 номеров)",
+   "en": "«Şərq qadını», 1928 (9 issues)",
+   "date": "1928",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1928",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 9 nömrəsi var (№ 1, 2, 3, 4, 5–6, 7–8, 9–10, 11, 12), cəmi 204 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 9 номеров (№ 1, 2, 3, 4, 5–6, 7–8, 9–10, 11, 12), всего 204 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 9 issues of this year (№ 1, 2, 3, 4, 5–6, 7–8, 9–10, 11, 12), 204 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.689
+  },
+  {
+   "id": "serq-qadini-1929",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1929 (11 nömrə)",
+   "ru": "«Шарг гадыны», 1929 (11 номеров)",
+   "en": "«Şərq qadını», 1929 (11 issues)",
+   "date": "1929",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1929",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 11 nömrəsi var (№ 1–2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), cəmi 144 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 11 номеров (№ 1–2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), всего 144 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 11 issues of this year (№ 1–2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), 144 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.695
+  },
+  {
+   "id": "serq-qadini-1930",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1930 (4 nömrə)",
+   "ru": "«Шарг гадыны», 1930 (4 номера)",
+   "en": "«Şərq qadını», 1930 (4 issues)",
+   "date": "1930",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1930",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 4 nömrəsi var (№ 1, 2, 3, 4), cəmi 52 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 4 номера (№ 1, 2, 3, 4), всего 52 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 4 issues of this year (№ 1, 2, 3, 4), 52 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.7
+  },
+  {
+   "id": "serq-qadini-1931",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1931 (13 nömrə)",
+   "ru": "«Шарг гадыны», 1931 (13 номеров)",
+   "en": "«Şərq qadını», 1931 (13 issues)",
+   "date": "1931",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1931",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 13 nömrəsi var (№ 1, 2, 3–4, 5, 6, 7–8, 9, 10, 11–12, 13–14, 15–16, 17–18, 19–20), cəmi 171 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 13 номеров (№ 1, 2, 3–4, 5, 6, 7–8, 9, 10, 11–12, 13–14, 15–16, 17–18, 19–20), всего 171 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 13 issues of this year (№ 1, 2, 3–4, 5, 6, 7–8, 9, 10, 11–12, 13–14, 15–16, 17–18, 19–20), 171 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.73
+  },
+  {
+   "id": "serq-qadini-1932",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1932 (13 nömrə)",
+   "ru": "«Шарг гадыны», 1932 (13 номеров)",
+   "en": "«Şərq qadını», 1932 (13 issues)",
+   "date": "1932",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1932",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 13 nömrəsi var (№ 1–4, 5–6, 7–8, 9, 11–12, 13, 14, 15–16, 17, 18–19, 20–21, 22, 23–24), cəmi 173 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 13 номеров (№ 1–4, 5–6, 7–8, 9, 11–12, 13, 14, 15–16, 17, 18–19, 20–21, 22, 23–24), всего 173 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 13 issues of this year (№ 1–4, 5–6, 7–8, 9, 11–12, 13, 14, 15–16, 17, 18–19, 20–21, 22, 23–24), 173 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.708
+  },
+  {
+   "id": "serq-qadini-1933",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1933 (17 nömrə)",
+   "ru": "«Шарг гадыны», 1933 (17 номеров)",
+   "en": "«Şərq qadını», 1933 (17 issues)",
+   "date": "1933",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1933",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 17 nömrəsi var (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21, 22, 23–24), cəmi 216 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 17 номеров (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21, 22, 23–24), всего 216 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 17 issues of this year (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21, 22, 23–24), 216 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.763
+  },
+  {
+   "id": "serq-qadini-1934",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1934 (14 nömrə)",
+   "ru": "«Шарг гадыны», 1934 (14 номеров)",
+   "en": "«Şərq qadını», 1934 (14 issues)",
+   "date": "1934",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1934",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 14 nömrəsi var (№ 1–2, 3, 4, 5, 6, 7, 8, 9–10, 11–12, 13, 15–16, 17–18, 19–20, 23–24), cəmi 175 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 14 номеров (№ 1–2, 3, 4, 5, 6, 7, 8, 9–10, 11–12, 13, 15–16, 17–18, 19–20, 23–24), всего 175 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 14 issues of this year (№ 1–2, 3, 4, 5, 6, 7, 8, 9–10, 11–12, 13, 15–16, 17–18, 19–20, 23–24), 175 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.767
+  },
+  {
+   "id": "serq-qadini-1935",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1935 (16 nömrə)",
+   "ru": "«Шарг гадыны», 1935 (16 номеров)",
+   "en": "«Şərq qadını», 1935 (16 issues)",
+   "date": "1935",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1935",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 16 nömrəsi var (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21–22, 23–24), cəmi 200 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 16 номеров (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21–22, 23–24), всего 200 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 16 issues of this year (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11, 12, 13–14, 15–16, 17, 18, 19–20, 21–22, 23–24), 200 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.717
+  },
+  {
+   "id": "serq-qadini-1936",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1936 (17 nömrə)",
+   "ru": "«Шарг гадыны», 1936 (17 номеров)",
+   "en": "«Şərq qadını», 1936 (17 issues)",
+   "date": "1936",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1936",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 17 nömrəsi var (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11–12, 13, 14, 15–16, 17, 18, 19–20, 21, 22, 23–24), cəmi 215 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 17 номеров (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11–12, 13, 14, 15–16, 17, 18, 19–20, 21, 22, 23–24), всего 215 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 17 issues of this year (№ 1, 2, 3–4, 5, 6, 7–8, 9–10, 11–12, 13, 14, 15–16, 17, 18, 19–20, 21, 22, 23–24), 215 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.786
+  },
+  {
+   "id": "serq-qadini-1937",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1937 (19 nömrə)",
+   "ru": "«Шарг гадыны», 1937 (19 номеров)",
+   "en": "«Şərq qadını», 1937 (19 issues)",
+   "date": "1937",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1937",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 19 nömrəsi var (№ 1, 2, 3, 4, 5–6, 7, 8, 9, 10, 11–12, 13, 14, 15, 16, 17–18, 19–20, 21, 22, 23–24), cəmi 236 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 19 номеров (№ 1, 2, 3, 4, 5–6, 7, 8, 9, 10, 11–12, 13, 14, 15, 16, 17–18, 19–20, 21, 22, 23–24), всего 236 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 19 issues of this year (№ 1, 2, 3, 4, 5–6, 7, 8, 9, 10, 11–12, 13, 14, 15, 16, 17–18, 19–20, 21, 22, 23–24), 236 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.708
+  },
+  {
+   "id": "serq-qadini-1938",
+   "c": "dovri",
+   "az": "«Şərq qadını», 1938 (3 nömrə)",
+   "ru": "«Шарг гадыны», 1938 (3 номера)",
+   "en": "«Şərq qadını», 1938 (3 issues)",
+   "date": "1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20qad%C4%B1n%C4%B1&date=1938",
+   "rights": "cover",
+   "note": {
+    "az": "Bakıda 1923-cü ildən çıxan qadın jurnalı; Azərbaycan Kommunist Partiyası Mərkəzi Komitəsinin qadınlar şöbəsinin nəşri. Kitabxanada bu ilin 3 nömrəsi var (№ 1, 2, 3), cəmi 41 skan. Burada ilin ilk nömrəsinin üz qabığıdır.",
+    "ru": "Женский журнал, выходивший в Баку с 1923 г.; издание женского отдела ЦК Компартии Азербайджана. В библиотеке за этот год 3 номера (№ 1, 2, 3), всего 41 сканов. Здесь обложка первого номера года.",
+    "en": "A women's magazine published in Baku from 1923 by the women's department of the Central Committee of the Communist Party of Azerbaijan. The library holds 3 issues of this year (№ 1, 2, 3), 41 scans in all. Shown here is the cover of the year's first issue."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.684
   },
   {
    "id": "azerbaycan-1945-1",
