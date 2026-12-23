@@ -68,7 +68,7 @@
 
   // Menus. One group open at a time; Escape, a click elsewhere or leaving with Tab closes it.
   // On a phone the groups lie open inside the one menu, so their buttons do nothing there.
-  const phone = matchMedia('(max-width: 56rem)');
+  const phone = matchMedia('(max-width: 62rem)');
   const btn = h.querySelector('.menu-btn');
   const groups = [...h.querySelectorAll('.grp')];
   const shut = (but) => groups.forEach((g) => { if (g !== but) { g.removeAttribute('data-open'); g.firstElementChild.setAttribute('aria-expanded', 'false'); } });

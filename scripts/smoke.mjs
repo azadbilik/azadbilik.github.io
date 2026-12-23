@@ -68,6 +68,7 @@ for (const [path, musts] of [
   ['/gezinti/naxcivan/', ['maplibre-gl', '/gezinti/shared/gezinti.js']],
   ['/gezinti/lahic/', ['maplibre-gl', '/gezinti/shared/gezinti.js']],
   ['/soz/', ['vocab.json']],
+  ['/axin/', ['cards.json', '/shared/header.js']],
   ['/sexsler/', ['href="/sexsler/fuzuli/"', '/shared/header.js']],
   ['/sexsler/fuzuli/', ['id="nezire"', 'id="kitabxana"', '/sexsler/person.css']],
   ['/sebeke/', ['href="/sebeke/nezire/"', 'href="/sebeke/elm/"']],

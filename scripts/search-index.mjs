@@ -43,6 +43,7 @@ add('/musiqi/estrada/', ['Estrada', 'Эстрада', 'Estrada'], ['Sovet dövr�
 add('/qalereya/rassamlar/', ['Rəssamlar şəbəkəsi', 'Сеть художников', 'Painters’ network'], ['Miniatürləri kim kiminlə, kimin üçün və harada çəkib', 'Кто с кем, для кого и где писал миниатюры', 'Who painted the miniatures with whom, for whom and where']);
 add('/arxiv/', ['Arxiv', 'Архив', 'Archive'], ['Plakatlar, xəritələr, əlyazmalar, kitablar', 'Плакаты, карты, рукописи, книги', 'Posters, maps, manuscripts, books']);
 add('/sexsler/', ['Şəxslər', 'Персоналии', 'People'], ['Bir şəxs haqqında saytda olan hər şey bir səhifədə', 'Всё, что есть на сайте об одном человеке', 'Everything the site holds about one person']);
+add('/axin/', ['Axın', 'Лента', 'Stream'], ['Günün kartları: şeir, səs, miniatür, arxiv', 'Карточки дня: стихи, записи, миниатюры, архив', 'Today’s cards: verse, sound, miniatures, archive']);
 add('/soz/', ['Söz ehtiyatı', 'Словарь поэтов', 'Poets’ vocabulary'], ['Şair neçə söz işlədir?', 'Сколько слов у поэта?', 'How many words does a poet use?']);
 add('/sebeke/elm/', ['Elm şəbəkəsi', 'Сеть науки', 'Science network'], ['Azərbaycan elmi kimlərlə birgə yazır?', 'С кем в соавторстве пишет наука Азербайджана?', 'Who Azerbaijani science writes with']);
 add('/sebeke/ixrac/', ['İxrac məhsul fəzası', 'Пространство экспорта', 'Export product space'], ['Azərbaycan nə satır, nəyi satmağa yaxındır?', 'Что Азербайджан продаёт и что мог бы', 'What Azerbaijan sells, and what it is close to selling']);

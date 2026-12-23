@@ -53,10 +53,10 @@ header.hub-header .langs .theme-toggle { min-width: 2rem; min-height: 2rem; }
 header.hub-header .menu-btn { display: none; }
 html:not([lang="az"]) header.hub-header [data-l="az"], html:not([lang="ru"]) header.hub-header [data-l="ru"], html:not([lang="en"]) header.hub-header [data-l="en"] { display: none !important; }
 /* A mouse opens a group by resting on it; the click still works, and is what a keyboard uses */
-@media (hover: hover) and (min-width: 56.0625rem) {
+@media (hover: hover) and (min-width: 62.0625rem) {
   header.hub-header .grp:hover > .menu { display: block; }
 }
-@media (max-width: 56rem) {
+@media (max-width: 62rem) {
   header.hub-header { flex-wrap: nowrap; gap: .25rem; padding: .5rem clamp(.75rem, 4vw, 3rem); }
   header.hub-header .brand { min-height: 2.75rem; }
   header.hub-header .langs button, header.hub-header .langs .theme-toggle { min-width: 2.25rem; min-height: 2.75rem; }
