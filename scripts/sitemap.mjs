@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const HOST = 'https://azadbilik.org/';
 const here = new URL('../', import.meta.url);
 const repos = [
-  { dir: here, prefix: '', skip: /^(admin|axin)\// },
+  { dir: here, prefix: '', skip: /^admin\// },
   { dir: new URL('../xerite/', here), prefix: 'xerite/', skip: /^$/ },
   { dir: new URL('../qalereya/', here), prefix: 'qalereya/', skip: /^p\// },
 ];
