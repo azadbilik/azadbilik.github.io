@@ -153,5 +153,45 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
 })();
+// Languages, for search engines. A page is one file in three languages: Azerbaijani at its address,
+// Russian and English at ?lang=ru and ?lang=en. Its HTML names only the Azerbaijani address as
+// canonical, so here the canonical link (and og:url) follow the language in the address, and the
+// three addresses are named as each other's alternates (hreflang; sitemap.xml says the same to
+// crawlers that run no scripts). A language kept only in localStorage does not change the address,
+// so it does not change these either.
+(() => {
+  const sync = () => {
+    const c = document.querySelector('link[rel="canonical"]');
+    if (!c || document.querySelector('meta[name="robots"][content*="noindex"]')) return;
+    const base = (c.dataset.base ??= c.href.split(/[?#]/)[0]);
+    const q = new URLSearchParams(location.search).get('lang');
+    const of = (l) => (l === 'ru' || l === 'en' ? `${base}?lang=${l}` : base);
+    c.href = of(q);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', of(q));
+    if (document.querySelector('link[hreflang]')) return;
+    for (const l of ['az', 'ru', 'en', 'x-default']) {
+      const a = document.createElement('link');
+      a.rel = 'alternate'; a.hreflang = l; a.href = of(l);
+      document.head.appendChild(a);
+    }
+  };
+  const start = () => {
+    sync();
+    // a language switch rewrites the address a moment after it sets <html lang>
+    new MutationObserver(() => setTimeout(sync, 0)).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+// Visits are counted by Cloudflare Web Analytics: no cookies, nothing stored on the reader's device,
+// no personal profile. Only on the live site, and only once CF_TOKEN holds the site's beacon token
+// (Cloudflare dashboard → Analytics & Logs → Web Analytics → the site → "Manage site" → JS snippet).
+(() => {
+  const CF_TOKEN = '';
+  if (!CF_TOKEN || location.hostname !== 'azadbilik.org') return;
+  const s = document.createElement('script');
+  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_TOKEN }));
+  document.head.appendChild(s);
+})();
 // The site's search (and a map page's data line) come with the theme script, so every page has them
 (() => { if (document.querySelector('script[src="/shared/hub.js"]')) return; const s = document.createElement('script'); s.src = '/shared/hub.js'; s.async = true; document.head.appendChild(s); })();

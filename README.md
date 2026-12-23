@@ -29,7 +29,7 @@ admin/                  local admin (Svelte); see admin/README.md
 | File | Role |
 |---|---|
 | `shared/core.css` | The design core: colour, type, space and shape tokens (light and dark), a minimal base, and `ui-` components. Every page links it |
-| `shared/theme.js` | Light/dark switch (`localStorage.theme`), also re-colours maps in place; loads `hub.js` |
+| `shared/theme.js` | Light/dark switch (`localStorage.theme`), also re-colours maps in place; names a page's three language addresses to search engines (canonical and `hreflang` follow `?lang=`); loads `hub.js` |
 | `shared/hub.js` | Site search (`/` or ⌘K) over `shared/search.json` |
 | `shared/header.js` + `hub.css` | The hub header of document pages: the sections, grouped (`NAV` in `header.js`), as menus on a wide screen and one menu behind a button on a phone |
 | `shared/story-map.{js,css}` | The panel-over-map frame of the map pages |

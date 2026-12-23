@@ -34,9 +34,12 @@ for (const { dir, prefix, skip } of repos) {
   }
 }
 urls.sort((a, b) => (a.loc < b.loc ? -1 : 1));
+// Each page is also in Russian and English, at ?lang= (shared/theme.js names the same alternates in the page)
+const alternates = (loc) => [['az', loc], ['ru', `${loc}?lang=ru`], ['en', `${loc}?lang=en`], ['x-default', loc]]
+  .map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${h}"/>`).join('');
 await writeFile(new URL('sitemap.xml', here), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.map((u) => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${alternates(u.loc)}</url>`).join('\n')}
 </urlset>
 `);
 
