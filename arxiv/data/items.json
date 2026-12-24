@@ -1809,8 +1809,7 @@
   {
    "id": "tereqqi-1908-1909",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-tereqqi-1908-1909",
+   "ia": "azadbilik-tereqqi-1908-1909",
    "total": 577,
    "az": "«Tərəqqi», 1908–1909 (144 nömrə)",
    "ru": "«Тарагги», 1908–1909 (144 номера)",
@@ -2397,6 +2396,1561 @@
    },
    "n": 0,
    "ratio": 0.658
+  },
+  {
+   "id": "molla-nesreddin-1929",
+   "c": "dovri",
+   "az": "«Molla Nəsrəddin», 1929 (№ 7–13)",
+   "ru": "«Молла Насреддин», 1929 (№ 7–13)",
+   "en": "«Molla Nasreddin», 1929 (nos. 7–13)",
+   "date": "1929",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Molla+N%C9%99sr%C9%99ddin&date=1929",
+   "rights": "cover",
+   "note": {
+    "az": "Jurnalın sovet dövrü, latın əlifbası ilə. Kitabxanada bu ilin 7 nömrəsi var (№ 7–13), cəmi 39 skan. Burada № 7-nin (14 fevral 1929) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Советский период журнала, латинским алфавитом. В библиотеке за этот год 7 номеров (№ 7–13), всего 39 сканов. Здесь обложка № 7 (14 февраля 1929); остальное — на сайте библиотеки.",
+    "en": "The journal's Soviet period, in Latin script. The library holds 7 issues of this year (nos. 7–13), 39 scans in all. Shown here is the cover of no. 7 (14 February 1929); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.703
+  },
+  {
+   "id": "mekteb-1925",
+   "c": "dovri",
+   "az": "«Məktəb», 1925 (№ 1)",
+   "ru": "«Мектеб», 1925 (№ 1)",
+   "en": "«Məktəb», 1925 (no. 1)",
+   "date": "1925",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=M%C9%99kt%C9%99b&date=1925",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün uşaq jurnalı; üz qabığında yazıldığı kimi, on beş gündə bir çıxan şəkilli ədəbi, fənni, elmi məcmuə. 1911–1920-ci illərin «Məktəb»i deyil, yeni nəşrdir: birinci il, № 1, 5 dekabr 1925. Kitabxanada bircə bu nömrəsi var, 11 skan. Burada üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Детский журнал советского времени; как сказано на обложке, иллюстрированный литературный и научный сборник, выходящий раз в пятнадцать дней. Это не «Мектеб» 1911–1920 гг., а новое издание: первый год, № 1, 5 декабря 1925. В библиотеке только этот номер, 11 сканов. Здесь обложка; остальное — на сайте библиотеки.",
+    "en": "A Soviet-era children's journal; as its cover says, an illustrated literary and scientific miscellany appearing every fifteen days. It is not the «Məktəb» of 1911–1920 but a new publication: first year, no. 1, 5 December 1925. The library holds only this issue, 11 scans. Shown here is the cover; the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.666
+  },
+  {
+   "id": "exbar-1920",
+   "c": "dovri",
+   "az": "«Azərbaycan Müvəqqəti Hərbi İnqilab Komitəsinin Əxbarı», 1920 (3 nömrə)",
+   "ru": "«Ахбар Азербайджанского Временного военно-революционного комитета», 1920 (3 номера)",
+   "en": "«Azərbaycan Müvəqqəti Hərbi İnqilab Komitəsinin Əxbarı», 1920 (3 issues)",
+   "date": "1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1920-ci ildən 3 nömrəsi var. Burada kitabxanadakı ilk nömrənin (23 may 1920) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 3 номера за 1920 г. Здесь первая страница самого раннего из них (23 мая 1920); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 3 issues from 1920. Shown here is the first page of the earliest one (23 May 1920); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.681
+  },
+  {
+   "id": "azerbaycan-fuqerasi-1920-1926",
+   "c": "dovri",
+   "az": "«Azərbaycan füqərası», 1920–1926 (21 nömrə)",
+   "ru": "«Азербайджан фюгерасы», 1920–1926 (21 номер)",
+   "en": "«Azərbaycan füqərası», 1920–1926 (21 issues)",
+   "date": "1920–1926",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1920–1926 illərindən 21 nömrəsi var (1920: 19, 1926: 2). Burada kitabxanadakı ilk nömrənin (29 sentyabr 1920) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 21 номер за 1920–1926 гг. (1920: 19, 1926: 2). Здесь первая страница самого раннего из них (29 сентября 1920); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 21 issues from 1920–1926 (1920: 19, 1926: 2). Shown here is the first page of the earliest one (29 September 1920); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.67
+  },
+  {
+   "id": "qirmizi-gence-1920",
+   "c": "dovri",
+   "az": "«Qırmızı Gəncə», 1920 (2 nömrə)",
+   "ru": "«Гырмызы Гяндже», 1920 (2 номера)",
+   "en": "«Qırmızı Gəncə», 1920 (2 issues)",
+   "date": "1920",
+   "place": {
+    "az": "Gəncə",
+    "ru": "Гянджа",
+    "en": "Ganja"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1920-ci ildən 2 nömrəsi var. Burada kitabxanadakı ilk nömrənin (9 iyul 1920) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 2 номера за 1920 г. Здесь первая страница самого раннего из них (9 июля 1920); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 2 issues from 1920. Shown here is the first page of the earliest one (9 July 1920); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.733
+  },
+  {
+   "id": "azerbaycan-xeberleri-1921",
+   "c": "dovri",
+   "az": "«Azərbaycan xəbərləri», 1921 (4 nömrə)",
+   "ru": "«Азербайджан хеберлери», 1921 (4 номера)",
+   "en": "«Azərbaycan xəbərləri», 1921 (4 issues)",
+   "date": "1921",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1921-ci ildən 4 nömrəsi var. Burada kitabxanadakı ilk nömrənin (18 dekabr 1921) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 4 номера за 1921 г. Здесь первая страница самого раннего из них (18 декабря 1921); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 4 issues from 1921. Shown here is the first page of the earliest one (18 December 1921); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.619
+  },
+  {
+   "id": "kommunist-1921-1945",
+   "c": "dovri",
+   "az": "«Kommunist», 1921–1945 (2020 nömrə)",
+   "ru": "«Коммунист», 1921–1945 (2020 номеров)",
+   "en": "«Kommunist», 1921–1945 (2020 issues)",
+   "date": "1921–1945",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb, latın və kiril əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1921–1945 illərindən 2020 nömrəsi var. Burada kitabxanadakı ilk nömrənin (4 fevral 1921) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 2020 номеров за 1921–1945 гг. Здесь первая страница самого раннего из них (4 февраля 1921); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 2020 issues from 1921–1945. Shown here is the first page of the earliest one (4 February 1921); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.652
+  },
+  {
+   "id": "bakinskiy-rabochiy-1921-1940",
+   "c": "dovri",
+   "az": "«Бакинский рабочий», 1921–1940 (1453 nömrə)",
+   "ru": "«Бакинский рабочий», 1921–1940 (1453 номера)",
+   "en": "«Бакинский рабочий», 1921–1940 (1453 issues)",
+   "date": "1921–1940",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1921–1940 illərindən 1453 nömrəsi var. Burada kitabxanadakı ilk nömrənin (5 iyun 1921) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 1453 номера за 1921–1940 гг. Здесь первая страница самого раннего из них (5 июня 1921); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 1453 issues from 1921–1940. Shown here is the first page of the earliest one (5 June 1921); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.633
+  },
+  {
+   "id": "yeni-yol-1922-1937",
+   "c": "dovri",
+   "az": "«Yeni yol», 1922–1937 (80 nömrə)",
+   "ru": "«Ени йол», 1922–1937 (80 номеров)",
+   "en": "«Yeni yol», 1922–1937 (80 issues)",
+   "date": "1922–1937",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın və ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1922–1937 illərindən 80 nömrəsi var (1922: 14, 1923: 39, 1924: 22, 1926: 1, 1928: 1, 1930: 1, 1931: 1, 1937: 1). Burada kitabxanadakı ilk nömrənin (21 sentyabr 1922) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 80 номеров за 1922–1937 гг. (1922: 14, 1923: 39, 1924: 22, 1926: 1, 1928: 1, 1930: 1, 1931: 1, 1937: 1). Здесь первая страница самого раннего из них (21 сентября 1922); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 80 issues from 1922–1937 (1922: 14, 1923: 39, 1924: 22, 1926: 1, 1928: 1, 1930: 1, 1931: 1, 1937: 1). Shown here is the first page of the earliest one (21 September 1922); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.734
+  },
+  {
+   "id": "isiq-yol-1924",
+   "c": "dovri",
+   "az": "«İşıq yol», 1924 (4 nömrə)",
+   "ru": "«Ишыг йол», 1924 (4 номера)",
+   "en": "«İşıq yol», 1924 (4 issues)",
+   "date": "1924",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1924-cü ildən 4 nömrəsi var. Burada kitabxanadakı ilk nömrənin (27 iyun 1924) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 4 номера за 1924 г. Здесь первая страница самого раннего из них (27 июня 1924); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 4 issues from 1924. Shown here is the first page of the earliest one (27 June 1924); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.616
+  },
+  {
+   "id": "yeni-fikir-1925-1926",
+   "c": "dovri",
+   "az": "«Yeni fikir», 1925–1926 (93 nömrə)",
+   "ru": "«Ени фикир», 1925–1926 (93 номера)",
+   "en": "«Yeni fikir», 1925–1926 (93 issues)",
+   "date": "1925–1926",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1925–1926 illərindən 93 nömrəsi var (1925: 73, 1926: 20). Burada kitabxanadakı ilk nömrənin (1 oktyabr 1925) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 93 номера за 1925–1926 гг. (1925: 73, 1926: 20). Здесь первая страница самого раннего из них (1 октября 1925); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 93 issues from 1925–1926 (1925: 73, 1926: 20). Shown here is the first page of the earliest one (1 October 1925); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.666
+  },
+  {
+   "id": "zengi-1925-1928",
+   "c": "dovri",
+   "az": "«Zəngi», 1925–1928 (119 nömrə)",
+   "ru": "«Зенги», 1925–1928 (119 номеров)",
+   "en": "«Zəngi», 1925–1928 (119 issues)",
+   "date": "1925–1928",
+   "place": {
+    "az": "İrəvan",
+    "ru": "Эривань",
+    "en": "Yerevan"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1925–1928 illərindən 119 nömrəsi var (1925: 3, 1926: 46, 1927: 14, 1928: 56). Burada kitabxanadakı ilk nömrənin (29 noyabr 1925) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 119 номеров за 1925–1928 гг. (1925: 3, 1926: 46, 1927: 14, 1928: 56). Здесь первая страница самого раннего из них (29 ноября 1925); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 119 issues from 1925–1928 (1925: 3, 1926: 46, 1927: 14, 1928: 56). Shown here is the first page of the earliest one (29 November 1925); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.688
+  },
+  {
+   "id": "pravda-1925",
+   "c": "dovri",
+   "az": "«Правда», 1925 (1 nömrə)",
+   "ru": "«Правда», 1925 (1 номер)",
+   "en": "«Правда», 1925 (1 issue)",
+   "date": "1925",
+   "place": {
+    "az": "Moskva",
+    "ru": "Москва",
+    "en": "Moscow"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1925-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (29 oktyabr 1925) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 1 номер за 1925 г. Здесь первая страница самого раннего из них (29 октября 1925); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 1 issue from 1925. Shown here is the first page of the earliest one (29 October 1925); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.745
+  },
+  {
+   "id": "vyshka-1928",
+   "c": "dovri",
+   "az": "«Вышка», 1928 (3 nömrə)",
+   "ru": "«Вышка», 1928 (3 номера)",
+   "en": "«Вышка», 1928 (3 issues)",
+   "date": "1928",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1928-ci ildən 3 nömrəsi var. Burada kitabxanadakı ilk nömrənin (23 sentyabr 1928) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 3 номера за 1928 г. Здесь первая страница самого раннего из них (23 сентября 1928); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 3 issues from 1928. Shown here is the first page of the earliest one (23 September 1928); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.689
+  },
+  {
+   "id": "genc-isci-1928-1940",
+   "c": "dovri",
+   "az": "«Gənc işçi», 1928–1940 (33 nömrə)",
+   "ru": "«Гяндж ишчи», 1928–1940 (33 номера)",
+   "en": "«Gənc işçi», 1928–1940 (33 issues)",
+   "date": "1928–1940",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1928–1940 illərindən 33 nömrəsi var (1928: 4, 1929: 23, 1932: 2, 1938: 3, 1940: 1). Burada kitabxanadakı ilk nömrənin (8 oktyabr 1928) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 33 номера за 1928–1940 гг. (1928: 4, 1929: 23, 1932: 2, 1938: 3, 1940: 1). Здесь первая страница самого раннего из них (8 октября 1928); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 33 issues from 1928–1940 (1928: 4, 1929: 23, 1932: 2, 1938: 3, 1940: 1). Shown here is the first page of the earliest one (8 October 1928); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.695
+  },
+  {
+   "id": "dagistan-fuqerasi-1929",
+   "c": "dovri",
+   "az": "«Dağıstan füqərası», 1929 (9 nömrə)",
+   "ru": "«Дагыстан фюгерасы», 1929 (9 номеров)",
+   "en": "«Dağıstan füqərası», 1929 (9 issues)",
+   "date": "1929",
+   "place": {
+    "az": "Mahaçqala",
+    "ru": "Махачкала",
+    "en": "Makhachkala"
+   },
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1929-cu ildən 9 nömrəsi var. Burada kitabxanadakı ilk nömrənin (30 sentyabr 1929) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 9 номеров за 1929 г. Здесь первая страница самого раннего из них (30 сентября 1929); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 9 issues from 1929. Shown here is the first page of the earliest one (30 September 1929); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.681
+  },
+  {
+   "id": "zehmet-1929",
+   "c": "dovri",
+   "az": "«Zəhmət», 1929 (2 nömrə)",
+   "ru": "«Зехмет», 1929 (2 номера)",
+   "en": "«Zəhmət», 1929 (2 issues)",
+   "date": "1929",
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1929-cu ildən 2 nömrəsi var. Burada kitabxanadakı ilk nömrənin (12 fevral 1929) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 2 номера за 1929 г. Здесь первая страница самого раннего из них (12 февраля 1929); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 2 issues from 1929. Shown here is the first page of the earliest one (12 February 1929); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.628
+  },
+  {
+   "id": "qizil-sefeq-1931",
+   "c": "dovri",
+   "az": "«Qızıl şəfəq», 1931 (35 nömrə)",
+   "ru": "«Гызыл шефег», 1931 (35 номеров)",
+   "en": "«Qızıl şəfəq», 1931 (35 issues)",
+   "date": "1931",
+   "place": {
+    "az": "İrəvan",
+    "ru": "Эривань",
+    "en": "Yerevan"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1931-ci ildən 35 nömrəsi var. Burada kitabxanadakı ilk nömrənin (3 mart 1931) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 35 номеров за 1931 г. Здесь первая страница самого раннего из них (3 марта 1931); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 35 issues from 1931. Shown here is the first page of the earliest one (3 March 1931); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.713
+  },
+  {
+   "id": "qizil-ulduz-1934-1940",
+   "c": "dovri",
+   "az": "«Qızıl ulduz», 1934–1940 (94 nömrə)",
+   "ru": "«Гызыл улдуз», 1934–1940 (94 номера)",
+   "en": "«Qızıl ulduz», 1934–1940 (94 issues)",
+   "date": "1934–1940",
+   "place": {
+    "az": "Xızı",
+    "ru": "Хызы",
+    "en": "Khizi"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1934–1940 illərindən 94 nömrəsi var (1934: 9, 1935: 6, 1936: 23, 1937: 28, 1938: 12, 1939: 3, 1940: 13). Burada kitabxanadakı ilk nömrənin (20 yanvar 1934) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 94 номера за 1934–1940 гг. (1934: 9, 1935: 6, 1936: 23, 1937: 28, 1938: 12, 1939: 3, 1940: 13). Здесь первая страница самого раннего из них (20 января 1934); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 94 issues from 1934–1940 (1934: 9, 1935: 6, 1936: 23, 1937: 28, 1938: 12, 1939: 3, 1940: 13). Shown here is the first page of the earliest one (20 January 1934); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.719
+  },
+  {
+   "id": "edebiyyat-qezeti-1936-1938",
+   "c": "dovri",
+   "az": "«Ədəbiyyat qəzeti», 1936–1938 (13 nömrə)",
+   "ru": "«Эдебийят гезети», 1936–1938 (13 номеров)",
+   "en": "«Ədəbiyyat qəzeti», 1936–1938 (13 issues)",
+   "date": "1936–1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1936–1938 illərindən 13 nömrəsi var (1936: 7, 1937: 2, 1938: 4). Burada kitabxanadakı ilk nömrənin (18 fevral 1936) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 13 номеров за 1936–1938 гг. (1936: 7, 1937: 2, 1938: 4). Здесь первая страница самого раннего из них (18 февраля 1936); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 13 issues from 1936–1938 (1936: 7, 1937: 2, 1938: 4). Shown here is the first page of the earliest one (18 February 1936); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.672
+  },
+  {
+   "id": "azerbaycan-pioneri-1938",
+   "c": "dovri",
+   "az": "«Azərbaycan pioneri», 1938 (11 nömrə)",
+   "ru": "«Азербайджан пионери», 1938 (11 номеров)",
+   "en": "«Azərbaycan pioneri», 1938 (11 issues)",
+   "date": "1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1938-ci ildən 11 nömrəsi var. Burada kitabxanadakı ilk nömrənin (9 avqust 1938) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 11 номеров за 1938 г. Здесь первая страница самого раннего из них (9 августа 1938); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 11 issues from 1938. Shown here is the first page of the earliest one (9 August 1938); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.714
+  },
+  {
+   "id": "bolsevik-relsinde-1938",
+   "c": "dovri",
+   "az": "«Bolşevik relsində», 1938 (5 nömrə)",
+   "ru": "«Большевик релсинде», 1938 (5 номеров)",
+   "en": "«Bolşevik relsində», 1938 (5 issues)",
+   "date": "1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1938-ci ildən 5 nömrəsi var. Burada kitabxanadakı ilk nömrənin (30 avqust 1938) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 5 номеров за 1938 г. Здесь первая страница самого раннего из них (30 августа 1938); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 5 issues from 1938. Shown here is the first page of the earliest one (30 August 1938); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.734
+  },
+  {
+   "id": "muellim-qezeti-1938",
+   "c": "dovri",
+   "az": "«Müəllim qəzeti», 1938 (13 nömrə)",
+   "ru": "«Мюэллим гезети», 1938 (13 номеров)",
+   "en": "«Müəllim qəzeti», 1938 (13 issues)",
+   "date": "1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1938-ci ildən 13 nömrəsi var. Burada kitabxanadakı ilk nömrənin (24 fevral 1938) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 13 номеров за 1938 г. Здесь первая страница самого раннего из них (24 февраля 1938); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 13 issues from 1938. Shown here is the first page of the earliest one (24 February 1938); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.697
+  },
+  {
+   "id": "sovet-ermenistani-1939",
+   "c": "dovri",
+   "az": "«Sovet Ermənistanı», 1939 (70 nömrə)",
+   "ru": "«Совет Эрменистаны», 1939 (70 номеров)",
+   "en": "«Sovet Ermənistanı», 1939 (70 issues)",
+   "date": "1939",
+   "place": {
+    "az": "İrəvan",
+    "ru": "Эривань",
+    "en": "Yerevan"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1939-cu ildən 70 nömrəsi var. Burada kitabxanadakı ilk nömrənin (27 sentyabr 1939) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 70 номеров за 1939 г. Здесь первая страница самого раннего из них (27 сентября 1939); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 70 issues from 1939. Shown here is the first page of the earliest one (27 September 1939); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.716
+  },
+  {
+   "id": "kirovabad-bolseviki-1939-1941",
+   "c": "dovri",
+   "az": "«Kirovabad bolşeviki», 1939–1941 (3 nömrə)",
+   "ru": "«Кировабад большевики», 1939–1941 (3 номера)",
+   "en": "«Kirovabad bolşeviki», 1939–1941 (3 issues)",
+   "date": "1939–1941",
+   "place": {
+    "az": "Kirovabad (Gəncə)",
+    "ru": "Кировабад (Гянджа)",
+    "en": "Kirovabad (Ganja)"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1939–1941 illərindən 3 nömrəsi var (1939: 1, 1940: 1, 1941: 1). Burada kitabxanadakı ilk nömrənin (20 noyabr 1939) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 3 номера за 1939–1941 гг. (1939: 1, 1940: 1, 1941: 1). Здесь первая страница самого раннего из них (20 ноября 1939); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 3 issues from 1939–1941 (1939: 1, 1940: 1, 1941: 1). Shown here is the first page of the earliest one (20 November 1939); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.727
+  },
+  {
+   "id": "serq-qapisi-1940-1941",
+   "c": "dovri",
+   "az": "«Şərq qapısı», 1940–1941 (3 nömrə)",
+   "ru": "«Шарг гапысы», 1940–1941 (3 номера)",
+   "en": "«Şərq qapısı», 1940–1941 (3 issues)",
+   "date": "1940–1941",
+   "place": {
+    "az": "Naxçıvan",
+    "ru": "Нахичевань",
+    "en": "Nakhchivan"
+   },
+   "lang": "az (kiril əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1940–1941 illərindən 3 nömrəsi var (1940: 2, 1941: 1). Burada kitabxanadakı ilk nömrənin (26 mart 1940) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 3 номера за 1940–1941 гг. (1940: 2, 1941: 1). Здесь первая страница самого раннего из них (26 марта 1940); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 3 issues from 1940–1941 (1940: 2, 1941: 1). Shown here is the first page of the earliest one (26 March 1940); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.739
+  },
+  {
+   "id": "veten-yolunda-1945",
+   "c": "dovri",
+   "az": "«Vətən yolunda», 1945 (101 nömrə)",
+   "ru": "«Ветен йолунда», 1945 (101 номер)",
+   "en": "«Vətən yolunda», 1945 (101 issues)",
+   "date": "1945",
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün qəzeti. Kitabxanada 1945-ci ildən 101 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1 yanvar 1945) birinci səhifəsidir; qalanı kitabxananın saytındadır.",
+    "ru": "Газета советского времени. В библиотеке 101 номер за 1945 г. Здесь первая страница самого раннего из них (1 января 1945); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era newspaper. The library holds 101 issues from 1945. Shown here is the first page of the earliest one (1 January 1945); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.694
+  },
+  {
+   "id": "qirmizi-gunes-1921-1922",
+   "c": "dovri",
+   "az": "«Qırmızı günəş», 1921–1922 (3 nömrə)",
+   "ru": "«Гырмызы гюнеш», 1921–1922 (3 номера)",
+   "en": "«Qırmızı günəş», 1921–1922 (3 issues)",
+   "date": "1921–1922",
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Q%C4%B1rm%C4%B1z%C4%B1%20G%C3%BCn%C9%99%C5%9F&date=1921",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1921–1922 illərindən 3 nömrəsi var (1921: 2, 1922: 1). Burada kitabxanadakı ilk nömrənin (1921, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 3 номера за 1921–1922 гг. (1921: 2, 1922: 1). Здесь обложка самого раннего из них (1921, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 3 issues from 1921–1922 (1921: 2, 1922: 1). Shown here is the cover of the earliest one (1921, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 1.333
+  },
+  {
+   "id": "serq-eli-1920",
+   "c": "dovri",
+   "az": "«Şərq eli», 1920 (1 nömrə)",
+   "ru": "«Шарг эли», 1920 (1 номер)",
+   "en": "«Şərq eli», 1920 (1 issue)",
+   "date": "1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C5%9E%C9%99rq%20eli&date=1920",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1920-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1920, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1920 г. Здесь обложка самого раннего из них (1920, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1920. Shown here is the cover of the earliest one (1920, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.695
+  },
+  {
+   "id": "ekinci-1921-1924",
+   "c": "dovri",
+   "az": "«Əkinçi», 1921–1924 (9 nömrə)",
+   "ru": "«Экинчи», 1921–1924 (9 номеров)",
+   "en": "«Əkinçi», 1921–1924 (9 issues)",
+   "date": "1921–1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C6%8Fkin%C3%A7i&date=1921",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1921–1924 illərindən 9 nömrəsi var (1921: 1, 1923: 4, 1924: 4). Burada kitabxanadakı ilk nömrənin (1921, № 3) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 9 номеров за 1921–1924 гг. (1921: 1, 1923: 4, 1924: 4). Здесь обложка самого раннего из них (1921, № 3); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 9 issues from 1921–1924 (1921: 1, 1923: 4, 1924: 4). Shown here is the cover of the earliest one (1921, № 3); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.754
+  },
+  {
+   "id": "qizil-serq-1922-1923",
+   "c": "dovri",
+   "az": "«Qızıl Şərq», 1922–1923 (2 nömrə)",
+   "ru": "«Гызыл Шарг», 1922–1923 (2 номера)",
+   "en": "«Qızıl Şərq», 1922–1923 (2 issues)",
+   "date": "1922–1923",
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Q%C4%B1z%C4%B1l%20%C5%9E%C9%99rq&date=1922",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1922–1923 illərindən 2 nömrəsi var (1922: 1, 1923: 1). Burada kitabxanadakı ilk nömrənin (1922, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 2 номера за 1922–1923 гг. (1922: 1, 1923: 1). Здесь обложка самого раннего из них (1922, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 2 issues from 1922–1923 (1922: 1, 1923: 1). Shown here is the cover of the earliest one (1922, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.673
+  },
+  {
+   "id": "maarif-ve-medeniyyet-1923-1927",
+   "c": "dovri",
+   "az": "«Maarif və mədəniyyət», 1923–1927 (3 nömrə)",
+   "ru": "«Маариф ве медениййет», 1923–1927 (3 номера)",
+   "en": "«Maarif və mədəniyyət», 1923–1927 (3 issues)",
+   "date": "1923–1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Maarif%20v%C9%99%20m%C9%99d%C9%99niyy%C9%99t&date=1923",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1923–1927 illərindən 3 nömrəsi var (1923: 2, 1927: 1). Burada kitabxanadakı ilk nömrənin (1923, № 7) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 3 номера за 1923–1927 гг. (1923: 2, 1927: 1). Здесь обложка самого раннего из них (1923, № 7); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 3 issues from 1923–1927 (1923: 2, 1927: 1). Shown here is the cover of the earliest one (1923, № 7); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.659
+  },
+  {
+   "id": "idaremizin-guzgusu-1923-1927",
+   "c": "dovri",
+   "az": "«İdarəmizin güzgüsü», 1923–1927 (2 nömrə)",
+   "ru": "«Идаремизин гюзгюсю», 1923–1927 (2 номера)",
+   "en": "«İdarəmizin güzgüsü», 1923–1927 (2 issues)",
+   "date": "1923–1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C4%B0dar%C9%99mizin%20g%C3%BCzg%C3%BCs%C3%BC&date=1923",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1923–1927 illərindən 2 nömrəsi var (1923: 1, 1927: 1). Burada kitabxanadakı ilk nömrənin (1923, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 2 номера за 1923–1927 гг. (1923: 1, 1927: 1). Здесь обложка самого раннего из них (1923, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 2 issues from 1923–1927 (1923: 1, 1927: 1). Shown here is the cover of the earliest one (1923, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.631
+  },
+  {
+   "id": "eqreb-1923-1924",
+   "c": "dovri",
+   "az": "«Əqrəb», 1923–1924 (5 nömrə)",
+   "ru": "«Эгреб», 1923–1924 (5 номеров)",
+   "en": "«Əqrəb», 1923–1924 (5 issues)",
+   "date": "1923–1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C6%8Fqr%C9%99b&date=1923",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1923–1924 illərindən 5 nömrəsi var (1923: 4, 1924: 1). Burada kitabxanadakı ilk nömrənin (1923, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 5 номеров за 1923–1924 гг. (1923: 4, 1924: 1). Здесь обложка самого раннего из них (1923, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 5 issues from 1923–1924 (1923: 4, 1924: 1). Shown here is the cover of the earliest one (1923, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.664
+  },
+  {
+   "id": "mekteb-ulduzu-1924",
+   "c": "dovri",
+   "az": "«Məktəb ulduzu», 1924 (1 nömrə)",
+   "ru": "«Мектеб улдузу», 1924 (1 номер)",
+   "en": "«Məktəb ulduzu», 1924 (1 issue)",
+   "date": "1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=M%C9%99kt%C9%99b%20ulduzu&date=1924",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1924-cü ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1924, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1924 г. Здесь обложка самого раннего из них (1924, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1924. Shown here is the cover of the earliest one (1924, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.797
+  },
+  {
+   "id": "qizil-qelem-1924",
+   "c": "dovri",
+   "az": "«Qızıl qələm», 1924 (5 nömrə)",
+   "ru": "«Гызыл гелем», 1924 (5 номеров)",
+   "en": "«Qızıl qələm», 1924 (5 issues)",
+   "date": "1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Q%C4%B1z%C4%B1l%20q%C9%99l%C9%99m&date=1924",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1924-cü ildən 5 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1924, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 5 номеров за 1924 г. Здесь обложка самого раннего из них (1924, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 5 issues from 1924. Shown here is the cover of the earliest one (1924, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.717
+  },
+  {
+   "id": "qizil-telebe-1924",
+   "c": "dovri",
+   "az": "«Qızıl tələbə», 1924 (2 nömrə)",
+   "ru": "«Гызыл телебе», 1924 (2 номера)",
+   "en": "«Qızıl tələbə», 1924 (2 issues)",
+   "date": "1924",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Q%C4%B1z%C4%B1l%20t%C9%99l%C9%99b%C9%99&date=1924",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1924-cü ildən 2 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1924, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 2 номера за 1924 г. Здесь обложка самого раннего из них (1924, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 2 issues from 1924. Shown here is the cover of the earliest one (1924, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.667
+  },
+  {
+   "id": "qanunlar-ve-emrler-1926-1934",
+   "c": "dovri",
+   "az": "«Azərbaycan SŞC İşçi-Kəndli Hökumətinin qanunlar və əmrlər külliyyatı», 1926–1934 (159 nömrə)",
+   "ru": "«Собрание законов и распоряжений Рабоче-крестьянского правительства АССР», 1926–1934 (159 номеров)",
+   "en": "«Azərbaycan SŞC İşçi-Kəndli Hökumətinin qanunlar və əmrlər külliyyatı», 1926–1934 (159 issues)",
+   "date": "1926–1934",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1926–1934 illərindən 159 nömrəsi var (1926: 11, 1927: 6, 1928: 19, 1929: 22, 1930: 16, 1931: 39, 1932: 11, 1933: 20, 1934: 15). Burada kitabxanadakı ilk nömrənin (1926, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 159 номеров за 1926–1934 гг. (1926: 11, 1927: 6, 1928: 19, 1929: 22, 1930: 16, 1931: 39, 1932: 11, 1933: 20, 1934: 15). Здесь обложка самого раннего из них (1926, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 159 issues from 1926–1934 (1926: 11, 1927: 6, 1928: 19, 1929: 22, 1930: 16, 1931: 39, 1932: 11, 1933: 20, 1934: 15). Shown here is the cover of the earliest one (1926, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.656
+  },
+  {
+   "id": "bolsevik-1926-1929",
+   "c": "dovri",
+   "az": "«Bolşevik», 1926–1929 (33 nömrə)",
+   "ru": "«Большевик», 1926–1929 (33 номера)",
+   "en": "«Bolşevik», 1926–1929 (33 issues)",
+   "date": "1926–1929",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Bol%C5%9Fevik&date=1926",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1926–1929 illərindən 33 nömrəsi var (1926: 7, 1927: 11, 1928: 6, 1929: 9). Burada kitabxanadakı ilk nömrənin (1926, № 2) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 33 номера за 1926–1929 гг. (1926: 7, 1927: 11, 1928: 6, 1929: 9). Здесь обложка самого раннего из них (1926, № 2); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 33 issues from 1926–1929 (1926: 7, 1927: 11, 1928: 6, 1929: 9). Shown here is the cover of the earliest one (1926, № 2); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.691
+  },
+  {
+   "id": "dan-ulduzu-1926-1928",
+   "c": "dovri",
+   "az": "«Dan ulduzu», 1926–1928 (13 nömrə)",
+   "ru": "«Дан улдузу», 1926–1928 (13 номеров)",
+   "en": "«Dan ulduzu», 1926–1928 (13 issues)",
+   "date": "1926–1928",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Dan%20Ulduzu&date=1926",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1926–1928 illərindən 13 nömrəsi var (1926: 7, 1927: 5, 1928: 1). Burada kitabxanadakı ilk nömrənin (1926, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 13 номеров за 1926–1928 гг. (1926: 7, 1927: 5, 1928: 1). Здесь обложка самого раннего из них (1926, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 13 issues from 1926–1928 (1926: 7, 1927: 5, 1928: 1). Shown here is the cover of the earliest one (1926, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.683
+  },
+  {
+   "id": "statistika-bulleteni-1927",
+   "c": "dovri",
+   "az": "«Azərbaycan Mərkəzi Statistika İdarəsinin bülleteni», 1927 (1 nömrə)",
+   "ru": "«Бюллетень Центрального статистического управления Азербайджана», 1927 (1 номер)",
+   "en": "«Azərbaycan Mərkəzi Statistika İdarəsinin bülleteni», 1927 (1 issue)",
+   "date": "1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru, az",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20M%C9%99rk%C9%99zi%20Statistik%20%C4%B0dar%C9%99si%20B%C3%BClleteni&date=1927",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1927-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1927, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1927 г. Здесь обложка самого раннего из них (1927, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1927. Shown here is the cover of the earliest one (1927, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 1.356
+  },
+  {
+   "id": "komsomol-1927",
+   "c": "dovri",
+   "az": "«Komsomol», 1927 (1 nömrə)",
+   "ru": "«Комсомол», 1927 (1 номер)",
+   "en": "«Komsomol», 1927 (1 issue)",
+   "date": "1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Komsomol&date=1927",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1927-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1927, № 9) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1927 г. Здесь обложка самого раннего из них (1927, № 9); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1927. Shown here is the cover of the earliest one (1927, № 9); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.683
+  },
+  {
+   "id": "maarif-iscisi-1927",
+   "c": "dovri",
+   "az": "«Maarif işçisi», 1927 (7 nömrə)",
+   "ru": "«Маариф ишчиси», 1927 (7 номеров)",
+   "en": "«Maarif işçisi», 1927 (7 issues)",
+   "date": "1927",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Maarif%20i%C5%9F%C3%A7isi&date=1927",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1927-ci ildən 7 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1927, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 7 номеров за 1927 г. Здесь обложка самого раннего из них (1927, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 7 issues from 1927. Shown here is the cover of the earliest one (1927, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.616
+  },
+  {
+   "id": "pioner-1927-1939",
+   "c": "dovri",
+   "az": "«Pioner», 1927–1939 (16 nömrə)",
+   "ru": "«Пионер», 1927–1939 (16 номеров)",
+   "en": "«Pioner», 1927–1939 (16 issues)",
+   "date": "1927–1939",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Pioner&date=1927",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1927–1939 illərindən 16 nömrəsi var (1927: 1, 1930: 5, 1931: 2, 1932: 4, 1937: 3, 1939: 1). Burada kitabxanadakı ilk nömrənin (1927, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 16 номеров за 1927–1939 гг. (1927: 1, 1930: 5, 1931: 2, 1932: 4, 1937: 3, 1939: 1). Здесь обложка самого раннего из них (1927, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 16 issues from 1927–1939 (1927: 1, 1930: 5, 1931: 2, 1932: 4, 1937: 3, 1939: 1). Shown here is the cover of the earliest one (1927, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.706
+  },
+  {
+   "id": "azeri-turk-1928",
+   "c": "dovri",
+   "az": "«Azəri türk», 1928 (20 nömrə)",
+   "ru": "«Азери тюрк», 1928 (20 номеров)",
+   "en": "«Azəri türk», 1928 (20 issues)",
+   "date": "1928",
+   "place": {
+    "az": "İstanbul",
+    "ru": "Стамбул",
+    "en": "Istanbul"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99ri%20T%C3%BCrk&date=1928",
+   "rights": "cover",
+   "note": {
+    "az": "Azərbaycan mühacirlərinin İstanbulda çıxardığı jurnal. Kitabxanada 1928-ci ildən 20 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1928, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал азербайджанских эмигрантов, выходивший в Стамбуле. В библиотеке 20 номеров за 1928 г. Здесь обложка самого раннего из них (1928, № 1); остальное — на сайте библиотеки.",
+    "en": "A journal published in Istanbul by Azerbaijani émigrés. The library holds 20 issues from 1928. Shown here is the cover of the earliest one (1928, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.693
+  },
+  {
+   "id": "qizil-gence-1928",
+   "c": "dovri",
+   "az": "«Qızıl Gəncə», 1928 (3 nömrə)",
+   "ru": "«Гызыл Гяндже», 1928 (3 номера)",
+   "en": "«Qızıl Gəncə», 1928 (3 issues)",
+   "date": "1928",
+   "place": {
+    "az": "Gəncə",
+    "ru": "Гянджа",
+    "en": "Ganja"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Q%C4%B1z%C4%B1l%20G%C9%99nc%C9%99&date=1928",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1928-ci ildən 3 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1928, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 3 номера за 1928 г. Здесь обложка самого раннего из них (1928, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 3 issues from 1928. Shown here is the cover of the earliest one (1928, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.766
+  },
+  {
+   "id": "inqilab-ve-medeniyyet-1928-1932",
+   "c": "dovri",
+   "az": "«İnqilab və mədəniyyət», 1928–1932 (8 nömrə)",
+   "ru": "«Ингилаб ве медениййет», 1928–1932 (8 номеров)",
+   "en": "«İnqilab və mədəniyyət», 1928–1932 (8 issues)",
+   "date": "1928–1932",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb və latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C4%B0nqilab%20v%C9%99%20m%C9%99d%C9%99niyy%C9%99t&date=1928",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1928–1932 illərindən 8 nömrəsi var (1928: 3, 1929: 2, 1931: 2, 1932: 1). Burada kitabxanadakı ilk nömrənin (1928, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 8 номеров за 1928–1932 гг. (1928: 3, 1929: 2, 1931: 2, 1932: 1). Здесь обложка самого раннего из них (1928, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 8 issues from 1928–1932 (1928: 3, 1929: 2, 1931: 2, 1932: 1). Shown here is the cover of the earliest one (1928, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.72
+  },
+  {
+   "id": "na-rubezhe-vostoka-1928",
+   "c": "dovri",
+   "az": "«На рубеже Востока», 1928 (1 nömrə)",
+   "ru": "«На рубеже Востока», 1928 (1 номер)",
+   "en": "«На рубеже Востока», 1928 (1 issue)",
+   "date": "1928",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%D0%9D%D0%B0%20%D0%A0%D1%83%D0%B1%D0%B5%D0%B6%D0%B5%20%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0&date=1928",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1928-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1928, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1928 г. Здесь обложка самого раннего из них (1928, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1928. Shown here is the cover of the earliest one (1928, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 1.311
+  },
+  {
+   "id": "iqtisadi-xeberler-1929",
+   "c": "dovri",
+   "az": "«İqtisadi xəbərlər», 1929 (7 nömrə)",
+   "ru": "«Игтисади хеберлер», 1929 (7 номеров)",
+   "en": "«İqtisadi xəbərlər», 1929 (7 issues)",
+   "date": "1929",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%C4%B0qtisadi%20x%C9%99b%C9%99rl%C9%99r&date=1929",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1929-cu ildən 7 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1929, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 7 номеров за 1929 г. Здесь обложка самого раннего из них (1929, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 7 issues from 1929. Shown here is the cover of the earliest one (1929, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.617
+  },
+  {
+   "id": "isci-kendli-muxbiri-1930",
+   "c": "dovri",
+   "az": "«Azərbaycan işçi-kəndli müxbiri», 1930 (7 nömrə)",
+   "ru": "«Азербайджан ишчи-кендли мюхбири», 1930 (7 номеров)",
+   "en": "«Azərbaycan işçi-kəndli müxbiri», 1930 (7 issues)",
+   "date": "1930",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20%C4%B0%C5%9F%C3%A7i-K%C9%99ndli%20M%C3%BCxbiri&date=1930",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1930-cu ildən 7 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1930, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 7 номеров за 1930 г. Здесь обложка самого раннего из них (1930, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 7 issues from 1930. Shown here is the cover of the earliest one (1930, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.644
+  },
+  {
+   "id": "kommunist-terbiyesi-ugrunda-1930",
+   "c": "dovri",
+   "az": "«Kommunist tərbiyəsi uğrunda», 1930 (1 nömrə)",
+   "ru": "«Коммунист тербийеси угрунда», 1930 (1 номер)",
+   "en": "«Kommunist tərbiyəsi uğrunda», 1930 (1 issue)",
+   "date": "1930",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Kommunist%20t%C9%99rbiy%C9%99si%20u%C4%9Frunda&date=1930",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1930-cu ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1930, № 1-2) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1930 г. Здесь обложка самого раннего из них (1930, № 1-2); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1930. Shown here is the cover of the earliest one (1930, № 1-2); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.692
+  },
+  {
+   "id": "rabochiy-zritel-1930",
+   "c": "dovri",
+   "az": "«Рабочий зритель», 1930 (1 nömrə)",
+   "ru": "«Рабочий зритель», 1930 (1 номер)",
+   "en": "«Рабочий зритель», 1930 (1 issue)",
+   "date": "1930",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D0%97%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C&date=1930",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1930-cu ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1930, № 19) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1930 г. Здесь обложка самого раннего из них (1930, № 19); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1930. Shown here is the cover of the earliest one (1930, № 19); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.7
+  },
+  {
+   "id": "allahsiz-1931-1933",
+   "c": "dovri",
+   "az": "«Allahsız», 1931–1933 (16 nömrə)",
+   "ru": "«Аллахсыз», 1931–1933 (16 номеров)",
+   "en": "«Allahsız», 1931–1933 (16 issues)",
+   "date": "1931–1933",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Allahs%C4%B1z&date=1931",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1931–1933 illərindən 16 nömrəsi var (1931: 3, 1932: 9, 1933: 4). Burada kitabxanadakı ilk nömrənin (1931, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 16 номеров за 1931–1933 гг. (1931: 3, 1932: 9, 1933: 4). Здесь обложка самого раннего из них (1931, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 16 issues from 1931–1933 (1931: 3, 1932: 9, 1933: 4). Shown here is the cover of the earliest one (1931, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.708
+  },
+  {
+   "id": "zaqafqaziya-bolseviki-1931",
+   "c": "dovri",
+   "az": "«Zaqafqaziya bolşeviki», 1931 (5 nömrə)",
+   "ru": "«Загафгазия большевики», 1931 (5 номеров)",
+   "en": "«Zaqafqaziya bolşeviki», 1931 (5 issues)",
+   "date": "1931",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Zakafkasya%20bol%C5%9Feviki&date=1931",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1931-ci ildən 5 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1931, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 5 номеров за 1931 г. Здесь обложка самого раннего из них (1931, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 5 issues from 1931. Shown here is the cover of the earliest one (1931, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.666
+  },
+  {
+   "id": "azerbaycan-elmi-cebhesi-1932",
+   "c": "dovri",
+   "az": "«Azərbaycan elmi cəbhəsi», 1932 (1 nömrə)",
+   "ru": "«Азербайджанский научный фронт», 1932 (1 номер)",
+   "en": "«Azərbaycan elmi cəbhəsi», 1932 (1 issue)",
+   "date": "1932",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası), ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20elmi%20c%C9%99bh%C9%99si&date=1932",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1932-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1932, № 1-2) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1932 г. Здесь обложка самого раннего из них (1932, № 1-2); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1932. Shown here is the cover of the earliest one (1932, № 1-2); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.67
+  },
+  {
+   "id": "hucum-1932",
+   "c": "dovri",
+   "az": "«Hücum», 1932 (3 nömrə)",
+   "ru": "«Хюджум», 1932 (3 номера)",
+   "en": "«Hücum», 1932 (3 issues)",
+   "date": "1932",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=H%C3%BCcum&date=1932",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1932-ci ildən 3 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1932, № 1-2) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 3 номера за 1932 г. Здесь обложка самого раннего из них (1932, № 1-2); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 3 issues from 1932. Shown here is the cover of the earliest one (1932, № 1-2); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.727
+  },
+  {
+   "id": "asagi-metbuat-1933",
+   "c": "dovri",
+   "az": "«Aşağı mətbuat», 1933 (1 nömrə)",
+   "ru": "«Ашагы метбуат», 1933 (1 номер)",
+   "en": "«Aşağı mətbuat», 1933 (1 issue)",
+   "date": "1933",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=A%C5%9Fa%C4%9F%C4%B1%20M%C9%99tbuat&date=1933",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1933-cü ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1933, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1933 г. Здесь обложка самого раннего из них (1933, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1933. Shown here is the cover of the earliest one (1933, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.673
+  },
+  {
+   "id": "firqe-iscisi-1935",
+   "c": "dovri",
+   "az": "«Firqə işçisi», 1935 (3 nömrə)",
+   "ru": "«Фирге ишчиси», 1935 (3 номера)",
+   "en": "«Firqə işçisi», 1935 (3 issues)",
+   "date": "1935",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Firq%C9%99%20i%C5%9F%C3%A7isi&date=1935",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1935-ci ildən 3 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1935, № 9-10) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 3 номера за 1935 г. Здесь обложка самого раннего из них (1935, № 9-10); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 3 issues from 1935. Shown here is the cover of the earliest one (1935, № 9-10); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.684
+  },
+  {
+   "id": "revolyusiya-ve-kultura-1937-1938",
+   "c": "dovri",
+   "az": "«Revolyusiya və kultura», 1937–1938 (6 nömrə)",
+   "ru": "«Револйусийа ве култура», 1937–1938 (6 номеров)",
+   "en": "«Revolyusiya və kultura», 1937–1938 (6 issues)",
+   "date": "1937–1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Revolyusiya%20v%C9%99%20kultura&date=1937",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1937–1938 illərindən 6 nömrəsi var (1937: 1, 1938: 5). Burada kitabxanadakı ilk nömrənin (1937, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 6 номеров за 1937–1938 гг. (1937: 1, 1938: 5). Здесь обложка самого раннего из них (1937, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 6 issues from 1937–1938 (1937: 1, 1938: 5). Shown here is the cover of the earliest one (1937, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.73
+  },
+  {
+   "id": "azerbaycan-filiali-xeberleri-1938-1939",
+   "c": "dovri",
+   "az": "«SSRİ Elmlər Akademiyası Azərbaycan Filialının xəbərləri», 1938–1939 (10 nömrə)",
+   "ru": "«Известия Азербайджанского филиала Академии наук СССР», 1938–1939 (10 номеров)",
+   "en": "«SSRİ Elmlər Akademiyası Azərbaycan Filialının xəbərləri», 1938–1939 (10 issues)",
+   "date": "1938–1939",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın əlifbası), ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20Filial%C4%B1%20X%C9%99b%C9%99rl%C9%99ri&date=1938",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1938–1939 illərindən 10 nömrəsi var (1938: 5, 1939: 5). Burada kitabxanadakı ilk nömrənin (1938, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 10 номеров за 1938–1939 гг. (1938: 5, 1939: 5). Здесь обложка самого раннего из них (1938, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 10 issues from 1938–1939 (1938: 5, 1939: 5). Shown here is the cover of the earliest one (1938, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.609
+  },
+  {
+   "id": "azerbaycan-qadini-1938-1940",
+   "c": "dovri",
+   "az": "«Azərbaycan qadını», 1938–1940 (44 nömrə)",
+   "ru": "«Азербайджан гадыны», 1938–1940 (44 номера)",
+   "en": "«Azərbaycan qadını», 1938–1940 (44 issues)",
+   "date": "1938–1940",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (latın və kiril əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20Qad%C4%B1n%C4%B1&date=1938",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1938–1940 illərindən 44 nömrəsi var (1938: 20, 1939: 18, 1940: 6). Burada kitabxanadakı ilk nömrənin (1938, № 4) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 44 номера за 1938–1940 гг. (1938: 20, 1939: 18, 1940: 6). Здесь обложка самого раннего из них (1938, № 4); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 44 issues from 1938–1940 (1938: 20, 1939: 18, 1940: 6). Shown here is the cover of the earliest one (1938, № 4); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.777
+  },
+  {
+   "id": "qezet-meqaleleri-letopisi-1938-1940",
+   "c": "dovri",
+   "az": "«Azərbaycan qəzet məqalələri letopisi», 1938–1940 (9 nömrə)",
+   "ru": "«Летопись газетных статей Азербайджана», 1938–1940 (9 номеров)",
+   "en": "«Azərbaycan qəzet məqalələri letopisi», 1938–1940 (9 issues)",
+   "date": "1938–1940",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=Az%C9%99rbaycan%20q%C9%99zet%20m%C9%99qal%C9%99l%C9%99ri%20letopisi&date=1938",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1938–1940 illərindən 9 nömrəsi var (1938: 3, 1939: 5, 1940: 1). Burada kitabxanadakı ilk nömrənin (1938, № 1) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 9 номеров за 1938–1940 гг. (1938: 3, 1939: 5, 1940: 1). Здесь обложка самого раннего из них (1938, № 1); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 9 issues from 1938–1940 (1938: 3, 1939: 5, 1940: 1). Shown here is the cover of the earliest one (1938, № 1); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 1.311
+  },
+  {
+   "id": "literaturnyy-azerbaydzhan-1938",
+   "c": "dovri",
+   "az": "«Литературный Азербайджан», 1938 (1 nömrə)",
+   "ru": "«Литературный Азербайджан», 1938 (1 номер)",
+   "en": "«Литературный Азербайджан», 1938 (1 issue)",
+   "date": "1938",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals/search?name=%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9%20%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD&date=1938",
+   "rights": "cover",
+   "note": {
+    "az": "Sovet dövrünün jurnalı. Kitabxanada 1938-ci ildən 1 nömrəsi var. Burada kitabxanadakı ilk nömrənin (1938, № 4) üz qabığıdır; qalanı kitabxananın saytındadır.",
+    "ru": "Журнал советского времени. В библиотеке 1 номер за 1938 г. Здесь обложка самого раннего из них (1938, № 4); остальное — на сайте библиотеки.",
+    "en": "A Soviet-era journal. The library holds 1 issue from 1938. Shown here is the cover of the earliest one (1938, № 4); the rest is on the library's site."
+   },
+   "n": 1,
+   "total": 1,
+   "ratio": 0.641
   },
   {
    "id": "serq-qadini-1923",
