@@ -2059,8 +2059,7 @@
   {
    "id": "iqdam-1915",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-iqdam-1915",
+   "ia": "azadbilik-iqdam-1915",
    "total": 252,
    "az": "«İqdam», 1915 (63 nömrə)",
    "ru": "«Игдам», 1915 (63 номера)",
@@ -2081,6 +2080,56 @@
    },
    "n": 0,
    "ratio": 0.684
+  },
+  {
+   "id": "aciq-soz-1915",
+   "c": "dovri",
+   "ia": "azadbilik-aciq-soz-1915",
+   "total": 240,
+   "az": "«Açıq söz», 1915 (60 nömrə)",
+   "ru": "«Ачыг сёз», 1915 (60 номеров)",
+   "en": "«Açıq söz», 1915 (60 issues)",
+   "date": "1915",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; redaktoru Məhəmməd Əmin Rəsulzadə. Kitabxanada saxlanılan 60 nömrə, kitabxananın tarix sırası ilə bir yerdə, 240 səhifə.",
+    "ru": "Газета, выходившая в Баку; редактор Мамед Эмин Расулзаде. 60 номеров из фонда библиотеки, по порядку дат библиотеки, 240 стр.",
+    "en": "A newspaper published in Baku; editor Mahammad Amin Rasulzade. The 60 issues the library holds, in the library's order of date, 240 pages."
+   },
+   "n": 0,
+   "ratio": 0.681
+  },
+  {
+   "id": "aciq-soz-1917",
+   "c": "dovri",
+   "ia": "azadbilik-aciq-soz-1917",
+   "total": 276,
+   "az": "«Açıq söz», 1917 (69 nömrə)",
+   "ru": "«Ачыг сёз», 1917 (69 номеров)",
+   "en": "«Açıq söz», 1917 (69 issues)",
+   "date": "1917",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; redaktoru Məhəmməd Əmin Rəsulzadə. Kitabxanada saxlanılan 69 nömrə, kitabxananın tarix sırası ilə bir yerdə, 276 səhifə.",
+    "ru": "Газета, выходившая в Баку; редактор Мамед Эмин Расулзаде. 69 номеров из фонда библиотеки, по порядку дат библиотеки, 276 стр.",
+    "en": "A newspaper published in Baku; editor Mahammad Amin Rasulzade. The 69 issues the library holds, in the library's order of date, 276 pages."
+   },
+   "n": 0,
+   "ratio": 0.662
   },
   {
    "id": "ittihad-1917",
@@ -2283,6 +2332,31 @@
    "ratio": 0.719
   },
   {
+   "id": "istiqlal-1919-1920",
+   "c": "dovri",
+   "ia": "azadbilik-istiqlal-1919-1920",
+   "total": 150,
+   "az": "«İstiqlal», 1919–1920 (36 nömrə)",
+   "ru": "«Истиглал», 1919–1920 (36 номеров)",
+   "en": "«İstiqlal», 1919–1920 (36 issues)",
+   "date": "1919–1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; «Müsavat» partiyasının orqanı. Kitabxanada saxlanılan 36 nömrə (1919-dan 23, 1920-dən 13), kitabxananın tarix sırası ilə bir yerdə, 150 səhifə.",
+    "ru": "Газета, выходившая в Баку; орган партии «Мусават». 36 номеров из фонда библиотеки (23 за 1919 г., 13 за 1920 г.), по порядку дат библиотеки, 150 стр.",
+    "en": "A newspaper published in Baku; organ of the Musavat party. The 36 issues the library holds (23 of 1919, 13 of 1920), in the library's order of date, 150 pages."
+   },
+   "n": 0,
+   "ratio": 0.7
+  },
+  {
    "id": "ekinci-ve-fehle-1919",
    "c": "dovri",
    "ia": "azadbilik-ekinci-ve-fehle-1919",
@@ -2456,6 +2530,307 @@
    },
    "n": 0,
    "ratio": 0.739
+  },
+  {
+   "id": "rehber-1906",
+   "c": "dovri",
+   "ia": "azadbilik-rehber-1906",
+   "total": 74,
+   "az": "«Rəhbər», 1906 (4 nömrə)",
+   "ru": "«Рехбер», 1906 (4 номера)",
+   "en": "«Rəhbər», 1906 (4 issues)",
+   "date": "1906",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan jurnal. Kitabxanada saxlanılan 4 nömrə (№ 1, 2, 3, 4), bir yerdə, 74 səhifə.",
+    "ru": "Журнал, выходивший в Баку. 4 номера из фонда библиотеки (№ 1, 2, 3, 4), 74 стр.",
+    "en": "A journal published in Baku. The 4 issues the library holds (№ 1, 2, 3, 4), 74 pages."
+   },
+   "n": 0,
+   "ratio": 0.649
+  },
+  {
+   "id": "behlul-1907",
+   "c": "dovri",
+   "ia": "azadbilik-behlul-1907",
+   "total": 72,
+   "az": "«Bəhlul», 1907 (9 nömrə)",
+   "ru": "«Бехлул», 1907 (9 номеров)",
+   "en": "«Bəhlul», 1907 (9 issues)",
+   "date": "1907",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan satirik jurnal. Kitabxanada saxlanılan 9 nömrə (№ 1, 2, 3, 4, 5, 6, 7, 8, 9), bir yerdə, 72 səhifə.",
+    "ru": "Сатирический журнал, выходивший в Баку. 9 номеров из фонда библиотеки (№ 1, 2, 3, 4, 5, 6, 7, 8, 9), 72 стр.",
+    "en": "A satirical journal published in Baku. The 9 issues the library holds (№ 1, 2, 3, 4, 5, 6, 7, 8, 9), 72 pages."
+   },
+   "n": 0,
+   "ratio": 0.748
+  },
+  {
+   "id": "yeni-fuyuzat-1910-1911",
+   "c": "dovri",
+   "ia": "azadbilik-yeni-fuyuzat-1910-1911",
+   "total": 42,
+   "az": "«Yeni Füyuzat», 1910–1911 (9 nömrə)",
+   "ru": "«Йени Фюйузат», 1910–1911 (9 номеров)",
+   "en": "«Yeni Füyuzat», 1910–1911 (9 issues)",
+   "date": "1910–1911",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan jurnal. Kitabxanada saxlanılan 9 nömrə (1910: 7, 1911: 2), bir yerdə, 42 səhifə.",
+    "ru": "Журнал, выходивший в Баку. 9 номеров из фонда библиотеки (1910: 7, 1911: 2), 42 стр.",
+    "en": "A journal published in Baku. The 9 issues the library holds (1910: 7, 1911: 2), 42 pages."
+   },
+   "n": 0,
+   "ratio": 0.736
+  },
+  {
+   "id": "kel-niyyet-1912",
+   "c": "dovri",
+   "ia": "azadbilik-kel-niyyet-1912",
+   "total": 8,
+   "az": "«Kəlniyyət», 1912 (1 nömrə)",
+   "ru": "«Кельниет», 1912 (1 номер)",
+   "en": "«Kəlniyyət», 1912 (1 issue)",
+   "date": "1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan satirik jurnal. Kitabxanada bircə nömrəsi var (№ 21), 8 səhifə.",
+    "ru": "Сатирический журнал, выходивший в Баку. В фонде библиотеки один номер (№ 21), 8 стр.",
+    "en": "A satirical journal published in Baku. The library holds one issue (№ 21), 8 pages."
+   },
+   "n": 0,
+   "ratio": 0.763
+  },
+  {
+   "id": "dirilik-1914-1916",
+   "c": "dovri",
+   "ia": "azadbilik-dirilik-1914-1916",
+   "total": 234,
+   "az": "«Dirilik», 1914–1916 (28 nömrə)",
+   "ru": "«Дирилик», 1914–1916 (28 номеров)",
+   "en": "«Dirilik», 1914–1916 (28 issues)",
+   "date": "1914–1916",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan jurnal. Kitabxanada saxlanılan 28 nömrə (1914: 7, 1915: 10, 1916: 11), bir yerdə, 234 səhifə.",
+    "ru": "Журнал, выходивший в Баку. 28 номеров из фонда библиотеки (1914: 7, 1915: 10, 1916: 11), 234 стр.",
+    "en": "A journal published in Baku. The 28 issues the library holds (1914: 7, 1915: 10, 1916: 11), 234 pages."
+   },
+   "n": 0,
+   "ratio": 0.722
+  },
+  {
+   "id": "mezeli-1915",
+   "c": "dovri",
+   "ia": "azadbilik-mezeli-1915",
+   "total": 30,
+   "az": "«Məzəli», 1915 (6 nömrə)",
+   "ru": "«Мезели», 1915 (6 номеров)",
+   "en": "«Məzəli», 1915 (6 issues)",
+   "date": "1915",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan satirik jurnal. Kitabxanada saxlanılan 6 nömrə (№ 21, 22, 23, 24, 25, 26), bir yerdə, 30 səhifə.",
+    "ru": "Сатирический журнал, выходивший в Баку. 6 номеров из фонда библиотеки (№ 21, 22, 23, 24, 25, 26), 30 стр.",
+    "en": "A satirical journal published in Baku. The 6 issues the library holds (№ 21, 22, 23, 24, 25, 26), 30 pages."
+   },
+   "n": 0,
+   "ratio": 0.745
+  },
+  {
+   "id": "burhani-heqiqet-1917",
+   "c": "dovri",
+   "ia": "azadbilik-burhani-heqiqet-1917",
+   "total": 69,
+   "az": "«Bürhani-həqiqət», 1917 (6 nömrə)",
+   "ru": "«Бюрхани-хагигат», 1917 (6 номеров)",
+   "en": "«Bürhani-həqiqət», 1917 (6 issues)",
+   "date": "1917",
+   "place": {
+    "az": "İrəvan",
+    "ru": "Эривань",
+    "en": "Yerevan"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "İrəvanda çıxan jurnal. Kitabxanada saxlanılan 6 nömrə (№ 3, 4, 5, 6, 7, 8), bir yerdə, 69 səhifə.",
+    "ru": "Журнал, выходивший в Эривани. 6 номеров из фонда библиотеки (№ 3, 4, 5, 6, 7, 8), 69 стр.",
+    "en": "A journal published in Yerevan. The 6 issues the library holds (№ 3, 4, 5, 6, 7, 8), 69 pages."
+   },
+   "n": 0,
+   "ratio": 0.664
+  },
+  {
+   "id": "qardas-komeyi-1917",
+   "c": "dovri",
+   "ia": "azadbilik-qardas-komeyi-1917",
+   "total": 47,
+   "az": "«Qardaş köməyi», 1917 (1 nömrə)",
+   "ru": "«Гардаш кёмейи», 1917 (1 номер)",
+   "en": "«Qardaş köməyi», 1917 (1 issue)",
+   "date": "1917",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan məcmuə. Kitabxanada bircə nömrəsi var (№ 1), 47 səhifə.",
+    "ru": "Сборник, вышедший в Баку. В фонде библиотеки один номер (№ 1), 47 стр.",
+    "en": "A collection published in Baku. The library holds one issue (№ 1), 47 pages."
+   },
+   "n": 0,
+   "ratio": 0.717
+  },
+  {
+   "id": "seypur-1918-1919",
+   "c": "dovri",
+   "ia": "azadbilik-seypur-1918-1919",
+   "total": 45,
+   "az": "«Şeypur», 1918–1919 (9 nömrə)",
+   "ru": "«Шейпур», 1918–1919 (9 номеров)",
+   "en": "«Şeypur», 1918–1919 (9 issues)",
+   "date": "1918–1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan satirik jurnal. Kitabxanada saxlanılan 9 nömrə (1918: 8, 1919: 1), bir yerdə, 45 səhifə.",
+    "ru": "Сатирический журнал, выходивший в Баку. 9 номеров из фонда библиотеки (1918: 8, 1919: 1), 45 стр.",
+    "en": "A satirical journal published in Baku. The 9 issues the library holds (1918: 8, 1919: 1), 45 pages."
+   },
+   "n": 0,
+   "ratio": 0.675
+  },
+  {
+   "id": "ovraqi-nefise-1919",
+   "c": "dovri",
+   "ia": "azadbilik-ovraqi-nefise-1919",
+   "total": 70,
+   "az": "«Övraqi-nəfisə», 1919 (5 nömrə)",
+   "ru": "«Овраги-нефисе», 1919 (5 номеров)",
+   "en": "«Övraqi-nəfisə», 1919 (5 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Bakıda çıxan jurnal. Kitabxanada saxlanılan 5 nömrə (№ 1, 2, 3, 5, 6), bir yerdə, 70 səhifə.",
+    "ru": "Журнал, выходивший в Баку. 5 номеров из фонда библиотеки (№ 1, 2, 3, 5, 6), 70 стр.",
+    "en": "A journal published in Baku. The 5 issues the library holds (№ 1, 2, 3, 5, 6), 70 pages."
+   },
+   "n": 0,
+   "ratio": 0.656
+  },
+  {
+   "id": "musulmanin-1908-1911",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-musulmanin-1908-1911",
+   "total": 848,
+   "az": "«Мусульманинъ», 1908–1911 (36 nömrə)",
+   "ru": "«Мусульманинъ», 1908–1911 (36 номеров)",
+   "en": "«Мусульманинъ», 1908–1911 (36 issues)",
+   "date": "1908–1911",
+   "place": {
+    "az": "Paris",
+    "ru": "Париж",
+    "en": "Paris"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Parisdə rus dilində çıxan jurnal. Kitabxanada saxlanılan 36 nömrə (1908: 1, 1910: 23, 1911: 12), bir yerdə, 848 səhifə.",
+    "ru": "Журнал на русском языке, выходивший в Париже. 36 номеров из фонда библиотеки (1908: 1, 1910: 23, 1911: 12), 848 стр.",
+    "en": "A Russian-language journal published in Paris. The 36 issues the library holds (1908: 1, 1910: 23, 1911: 12), 848 pages."
+   },
+   "n": 0,
+   "ratio": 0.745
+  },
+  {
+   "id": "musulmanskiy-mir-1917",
+   "c": "dovri",
+   "ia": "azadbilik-musulmanskiy-mir-1917",
+   "total": 39,
+   "az": "«Мусульманскій міръ», 1917 (1 nömrə)",
+   "ru": "«Мусульманскій міръ», 1917 (1 номер)",
+   "en": "«Мусульманскій міръ», 1917 (1 issue)",
+   "date": "1917",
+   "place": {
+    "az": "Petroqrad",
+    "ru": "Петроград",
+    "en": "Petrograd"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/journals",
+   "note": {
+    "az": "Petroqradda Rusiya Elmlər Akademiyasının rus dilində çıxardığı jurnal. Kitabxanada bircə nömrəsi var (№ 1), 39 səhifə.",
+    "ru": "Журнал на русском языке, изданный в Петрограде Российской академией наук. В фонде библиотеки один номер (№ 1), 39 стр.",
+    "en": "A Russian-language journal published in Petrograd by the Russian Academy of Sciences. The library holds one issue (№ 1), 39 pages."
+   },
+   "n": 0,
+   "ratio": 0.736
   },
   {
    "id": "fuyuzat-1906-1907",
