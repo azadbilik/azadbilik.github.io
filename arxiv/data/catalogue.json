@@ -1652,8 +1652,7 @@
   {
    "id": "irsad-1906",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-irsad-1906",
+   "ia": "azadbilik-irsad-1906",
    "src": "dovri-arxiv/irsad-1906",
    "thumb": 1,
    "total": 310,
@@ -1728,8 +1727,7 @@
   {
    "id": "tekamul-1906-1907",
    "c": "dovri",
-   "ia": true,
-   "iaId": "azadbilik-tekamul-1906-1907",
+   "ia": "azadbilik-tekamul-1906-1907",
    "src": "dovri-arxiv/tekamul-1906-1907",
    "thumb": 1,
    "total": 106,
