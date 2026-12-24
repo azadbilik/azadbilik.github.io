@@ -1,6 +1,6 @@
 # Arxiv · Archive
 
-Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxiv. Every scan here is out of copyright, except the covers of «Azərbaycan» 1945–46 and «Şərq qadını» 1923–38 (below), and each names the library or archive that holds it, its call number and a link back.
+Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxiv. Every scan here is out of copyright, except the covers of «Azərbaycan» 1945–46 and «Şərq qadını» 1923–38 and the first pages of the Soviet-era newspapers (below), and each names the library or archive that holds it, its call number and a link back.
 
 ## Sources
 - **НЭБ «Книжные памятники»** (kp.rusneb.ru, Russian State Library and National Library of Russia):
@@ -20,6 +20,9 @@ Old posters, maps, manuscripts and books about Azerbaijan, at azadbilik.org/arxi
   - «Azərbaycan» was a monthly in Arabic script for readers in Iran: 15 issues, August 1945 to November–December 1946. It names no place or publisher, so the cards give none.
   - It is not out of copyright: `"rights": "cover"` shows the cover, the contents and a link to the library's scan. Do not add its pages.
   - «Şərq qadını» (1923–1938, 177 issues held) is not out of copyright either: one `"rights": "cover"` card per year with the cover of the year's first issue and a link to the library's list for that year, no contents. Do not upload it to the Internet Archive. Covers are in `~/kitabxana-scans/dovri-arxiv/serq-qadini-<year>/p0001.jpg`.
+  - Newspapers: the pre-Soviet titles (1879 to 27 April 1920, «Каспій» and the other Russian-language ones included) are joined by title and year and uploaded to the Internet Archive like the journals. The library's dates are sometimes wrong; issues found misfiled were moved by their printed date. Its "Azərbaycan, 7 October 1916" scan is a modern issue and is left out.
+  - Soviet-era newspapers («Kommunist», «Бакинский рабочий» and 23 more, 1920–1945) are not out of copyright: one `"rights": "cover"` card per title with the first page of the earliest issue held and a link to the library. Do not upload them to the Internet Archive.
+  - Soviet-era journals (36 titles, 1920–1940) get the same one cover card per title, linked to the library's list for that title and year. «Azəri türk» (1928) is among them but is an émigré journal from Istanbul, kept as a cover card because its rights are unclear.
   - `contents` was typed from the scans into Latin script. Known authors have their usual names (حسین مهدی is Mehdi Hüseyn). Other initials are a reading: ا can be A, Ə or İ, and ع Ə or A.
 - **Internet Archive** (collection russian-online-libraries): the «Акты» of the Caucasus Archaeographic Commission and 25 years of the «Кавказский календарь» (for 1846–1872, 1886, 1892, 1905, 1906, 1911). Cards only (`"ia": "<their item id>"`): the books open in the Archive's reader. The card picture is the title page, kept in `~/kitabxana-scans/kavkaz-kalendar/<item id>/p0001.jpg`.
 - The two Russian sites answer only from some networks. Over-fast reading gets throttled, at about 250 pages in a row on RusNEB.

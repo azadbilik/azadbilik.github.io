@@ -1850,6 +1850,607 @@
    }
   },
   {
+   "id": "hilal-1910-1911",
+   "c": "dovri",
+   "ia": "azadbilik-hilal-1910-1911",
+   "src": "dovri-arxiv/hilal-1910-1911",
+   "thumb": 1,
+   "total": 22,
+   "az": "«Hilal», 1910–1911 (5 nömrə)",
+   "ru": "«Хилал», 1910–1911 (5 номеров)",
+   "en": "«Hilal», 1910–1911 (5 issues)",
+   "date": "1910–1911",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 5 nömrə (1910-dan 2, 1911-dən 3), kitabxananın tarix sırası ilə bir yerdə, 22 səhifə.",
+    "ru": "Газета, выходившая в Баку. 5 номеров из фонда библиотеки (2 за 1910 г., 3 за 1911 г.), по порядку дат библиотеки, 22 стр.",
+    "en": "A newspaper published in Baku. The 5 issues the library holds (2 of 1910, 3 of 1911), in the library's order of date, 22 pages."
+   }
+  },
+  {
+   "id": "sedai-veten-1911-1912",
+   "c": "dovri",
+   "ia": "azadbilik-sedai-veten-1911-1912",
+   "src": "dovri-arxiv/sedai-veten-1911-1912",
+   "thumb": 1,
+   "total": 48,
+   "az": "«Sədayi-Vətən», 1911–1912 (12 nömrə)",
+   "ru": "«Седаи-Ветен», 1911–1912 (12 номеров)",
+   "en": "«Sədayi-Vətən», 1911–1912 (12 issues)",
+   "date": "1911–1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 12 nömrə (1911-dən 7, 1912-dən 5), kitabxananın tarix sırası ilə bir yerdə, 48 səhifə.",
+    "ru": "Газета, выходившая в Баку; издатель и редактор Гашим-бек Везиров. 12 номеров из фонда библиотеки (7 за 1911 г., 5 за 1912 г.), по порядку дат библиотеки, 48 стр.",
+    "en": "A newspaper published in Baku; publisher and editor Hashim bey Vazirov. The 12 issues the library holds (7 of 1911, 5 of 1912), in the library's order of date, 48 pages."
+   }
+  },
+  {
+   "id": "asari-heqiqet-1911-1912",
+   "c": "dovri",
+   "ia": "azadbilik-asari-heqiqet-1911-1912",
+   "src": "dovri-arxiv/asari-heqiqet-1911-1912",
+   "thumb": 1,
+   "total": 8,
+   "az": "«Asari-Həqiqət», 1911–1912 (2 nömrə)",
+   "ru": "«Асари-Хагигат», 1911–1912 (2 номера)",
+   "en": "«Asari-Həqiqət», 1911–1912 (2 issues)",
+   "date": "1911–1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 2 nömrə (1911-dən 1, 1912-dən 1), kitabxananın tarix sırası ilə bir yerdə, 8 səhifə.",
+    "ru": "Газета, выходившая в Баку. 2 номера из фонда библиотеки (1 за 1911 г., 1 за 1912 г.), по порядку дат библиотеки, 8 стр.",
+    "en": "A newspaper published in Baku. The 2 issues the library holds (1 of 1911, 1 of 1912), in the library's order of date, 8 pages."
+   }
+  },
+  {
+   "id": "isiq-1911-1912",
+   "c": "dovri",
+   "ia": "azadbilik-isiq-1911-1912",
+   "src": "dovri-arxiv/isiq-1911-1912",
+   "thumb": 1,
+   "total": 250,
+   "az": "«İşıq», 1911–1912 (44 nömrə)",
+   "ru": "«Ишыг», 1911–1912 (44 номера)",
+   "en": "«İşıq», 1911–1912 (44 issues)",
+   "date": "1911–1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan, qadınlar üçün həftəlik qəzet. Kitabxanada saxlanılan 44 nömrə (1911-dən 34, 1912-dən 10), kitabxananın tarix sırası ilə bir yerdə, 250 səhifə.",
+    "ru": "Еженедельная газета для женщин, выходившая в Баку. 44 номера из фонда библиотеки (34 за 1911 г., 10 за 1912 г.), по порядку дат библиотеки, 250 стр.",
+    "en": "A weekly newspaper for women published in Baku. The 44 issues the library holds (34 of 1911, 10 of 1912), in the library's order of date, 250 pages."
+   }
+  },
+  {
+   "id": "baki-heyati-1912",
+   "c": "dovri",
+   "ia": "azadbilik-baki-heyati-1912",
+   "src": "dovri-arxiv/baki-heyati-1912",
+   "thumb": 1,
+   "total": 15,
+   "az": "«Bakı həyatı», 1912 (4 nömrə)",
+   "ru": "«Бакы хаяты», 1912 (4 номера)",
+   "en": "«Bakı həyatı», 1912 (4 issues)",
+   "date": "1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 4 nömrə, kitabxananın tarix sırası ilə bir yerdə, 15 səhifə.",
+    "ru": "Газета, выходившая в Баку. 4 номера из фонда библиотеки, по порядку дат библиотеки, 15 стр.",
+    "en": "A newspaper published in Baku. The 4 issues the library holds, in the library's order of date, 15 pages."
+   }
+  },
+  {
+   "id": "yeni-irsad-1912",
+   "c": "dovri",
+   "ia": "azadbilik-yeni-irsad-1912",
+   "src": "dovri-arxiv/yeni-irsad-1912",
+   "thumb": 1,
+   "total": 172,
+   "az": "«Yeni İrşad», 1912 (41 nömrə)",
+   "ru": "«Йени Иршад», 1912 (41 номер)",
+   "en": "«Yeni İrşad», 1912 (41 issues)",
+   "date": "1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 41 nömrə, kitabxananın tarix sırası ilə bir yerdə, 172 səhifə.",
+    "ru": "Газета, выходившая в Баку. 41 номер из фонда библиотеки, по порядку дат библиотеки, 172 стр.",
+    "en": "A newspaper published in Baku. The 41 issues the library holds, in the library's order of date, 172 pages."
+   }
+  },
+  {
+   "id": "sedayi-heqq-1913",
+   "c": "dovri",
+   "ia": "azadbilik-sedayi-heqq-1913",
+   "src": "dovri-arxiv/sedayi-heqq-1913",
+   "thumb": 1,
+   "total": 108,
+   "az": "«Sədayi-Həqq», 1913 (27 nömrə)",
+   "ru": "«Седаи-Хагг», 1913 (27 номеров)",
+   "en": "«Sədayi-Həqq», 1913 (27 issues)",
+   "date": "1913",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 27 nömrə, kitabxananın tarix sırası ilə bir yerdə, 108 səhifə.",
+    "ru": "Газета, выходившая в Баку; издатель и редактор Гашим-бек Везиров. 27 номеров из фонда библиотеки, по порядку дат библиотеки, 108 стр.",
+    "en": "A newspaper published in Baku; publisher and editor Hashim bey Vazirov. The 27 issues the library holds, in the library's order of date, 108 pages."
+   }
+  },
+  {
+   "id": "kel-niyyet-1913",
+   "c": "dovri",
+   "ia": "azadbilik-kel-niyyet-1913",
+   "src": "dovri-arxiv/kel-niyyet-1913",
+   "thumb": 1,
+   "total": 31,
+   "az": "«Kəlniyyət», 1913 (6 nömrə)",
+   "ru": "«Кельниет», 1913 (6 номеров)",
+   "en": "«Kəlniyyət», 1913 (6 issues)",
+   "date": "1913",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan satirik jurnal. Kitabxanada saxlanılan 6 nömrə, kitabxananın tarix sırası ilə bir yerdə, 31 səhifə.",
+    "ru": "Сатирический журнал, выходивший в Баку. 6 номеров из фонда библиотеки, по порядку дат библиотеки, 31 стр.",
+    "en": "A satirical journal published in Baku. The 6 issues the library holds, in the library's order of date, 31 pages."
+   }
+  },
+  {
+   "id": "iqdam-1915",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-iqdam-1915",
+   "src": "dovri-arxiv/iqdam-1915",
+   "thumb": 1,
+   "total": 252,
+   "az": "«İqdam», 1915 (63 nömrə)",
+   "ru": "«Игдам», 1915 (63 номера)",
+   "en": "«İqdam», 1915 (63 issues)",
+   "date": "1915",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 63 nömrə, kitabxananın tarix sırası ilə bir yerdə, 252 səhifə.",
+    "ru": "Газета, выходившая в Баку. 63 номера из фонда библиотеки, по порядку дат библиотеки, 252 стр.",
+    "en": "A newspaper published in Baku. The 63 issues the library holds, in the library's order of date, 252 pages."
+   }
+  },
+  {
+   "id": "ittihad-1917",
+   "c": "dovri",
+   "ia": "azadbilik-ittihad-1917",
+   "src": "dovri-arxiv/ittihad-1917",
+   "thumb": 1,
+   "total": 82,
+   "az": "«İttihad», 1917 (22 nömrə)",
+   "ru": "«Иттихад», 1917 (22 номера)",
+   "en": "«İttihad», 1917 (22 issues)",
+   "date": "1917",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 22 nömrə, kitabxananın tarix sırası ilə bir yerdə, 82 səhifə.",
+    "ru": "Газета, выходившая в Баку. 22 номера из фонда библиотеки, по порядку дат библиотеки, 82 стр.",
+    "en": "A newspaper published in Baku. The 22 issues the library holds, in the library's order of date, 82 pages."
+   }
+  },
+  {
+   "id": "hummet-1917-1918",
+   "c": "dovri",
+   "ia": "azadbilik-hummet-1917-1918",
+   "src": "dovri-arxiv/hummet-1917-1918",
+   "thumb": 1,
+   "total": 223,
+   "az": "«Hümmət», 1917–1918 (81 nömrə)",
+   "ru": "«Гуммет», 1917–1918 (81 номер)",
+   "en": "«Hümmət», 1917–1918 (81 issues)",
+   "date": "1917–1918",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; «Hümmət» təşkilatının orqanı. Kitabxanada saxlanılan 81 nömrə (1917-dən 24, 1918-dən 57), kitabxananın tarix sırası ilə bir yerdə, 223 səhifə.",
+    "ru": "Газета, выходившая в Баку; орган организации «Гуммет». 81 номер из фонда библиотеки (24 за 1917 г., 57 за 1918 г.), по порядку дат библиотеки, 223 стр.",
+    "en": "A newspaper published in Baku; organ of the Hümmət organisation. The 81 issues the library holds (24 of 1917, 57 of 1918), in the library's order of date, 223 pages."
+   }
+  },
+  {
+   "id": "qardas-komeyi-1915",
+   "c": "dovri",
+   "ia": "azadbilik-qardas-komeyi-1915",
+   "src": "dovri-arxiv/qardas-komeyi-1915",
+   "thumb": 1,
+   "total": 4,
+   "az": "«Qardaş köməyi», 1915 (1 nömrə)",
+   "ru": "«Гардаш кёмейи», 1915 (1 номер)",
+   "en": "«Qardaş köməyi», 1915 (1 issue)",
+   "date": "1915",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan birgünlük qəzet. Kitabxanada bircə nömrəsi var, 4 səhifə.",
+    "ru": "Однодневная газета, вышедшая в Баку. В фонде библиотеки один номер, 4 стр.",
+    "en": "A one-day newspaper published in Baku. The library holds one issue, 4 pages."
+   }
+  },
+  {
+   "id": "iskry-1917",
+   "c": "dovri",
+   "ia": "azadbilik-iskry-1917",
+   "src": "dovri-arxiv/iskry-1917",
+   "thumb": 1,
+   "total": 166,
+   "az": "«Искры», 1917 (22 nömrə)",
+   "ru": "«Искры», 1917 (22 номера)",
+   "en": "«Искры», 1917 (22 issues)",
+   "date": "1917",
+   "place": {
+    "az": "Moskva",
+    "ru": "Москва",
+    "en": "Moscow"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Moskvada «Русское слово» qəzetinə əlavə kimi çıxan şəkilli həftəlik jurnal. Kitabxanada saxlanılan 22 nömrə, kitabxananın tarix sırası ilə bir yerdə, 166 səhifə.",
+    "ru": "Иллюстрированный еженедельный журнал, выходивший в Москве при газете «Русское слово». 22 номера из фонда библиотеки, по порядку дат библиотеки, 166 стр.",
+    "en": "An illustrated weekly journal published in Moscow as a supplement to the newspaper Russkoye Slovo. The 22 issues the library holds, in the library's order of date, 166 pages."
+   }
+  },
+  {
+   "id": "al-bayraq-1918-1919",
+   "c": "dovri",
+   "ia": "azadbilik-al-bayraq-1918-1919",
+   "src": "dovri-arxiv/al-bayraq-1918-1919",
+   "thumb": 1,
+   "total": 70,
+   "az": "«Al bayraq», 1918–1919 (18 nömrə)",
+   "ru": "«Ал байраг», 1918–1919 (18 номеров)",
+   "en": "«Al bayraq», 1918–1919 (18 issues)",
+   "date": "1918–1919",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Tiflisdə çıxan qəzet. Kitabxanada saxlanılan 18 nömrə (1918-dən 3, 1919-dan 15), kitabxananın tarix sırası ilə bir yerdə, 70 səhifə.",
+    "ru": "Газета, выходившая в Тифлисе. 18 номеров из фонда библиотеки (3 за 1918 г., 15 за 1919 г.), по порядку дат библиотеки, 70 стр.",
+    "en": "A newspaper published in Tiflis. The 18 issues the library holds (3 of 1918, 15 of 1919), in the library's order of date, 70 pages."
+   }
+  },
+  {
+   "id": "el-heyati-1918",
+   "c": "dovri",
+   "ia": "azadbilik-el-heyati-1918",
+   "src": "dovri-arxiv/el-heyati-1918",
+   "thumb": 1,
+   "total": 52,
+   "az": "«El həyatı», 1918 (3 nömrə)",
+   "ru": "«Эль хаяты», 1918 (3 номера)",
+   "en": "«El həyatı», 1918 (3 issues)",
+   "date": "1918",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan jurnal. Kitabxanada saxlanılan 3 nömrə, kitabxananın tarix sırası ilə bir yerdə, 52 səhifə.",
+    "ru": "Журнал, выходивший в Баку. 3 номера из фонда библиотеки, по порядку дат библиотеки, 52 стр.",
+    "en": "A journal published in Baku. The 3 issues the library holds, in the library's order of date, 52 pages."
+   }
+  },
+  {
+   "id": "gelecek-1918",
+   "c": "dovri",
+   "ia": "azadbilik-gelecek-1918",
+   "src": "dovri-arxiv/gelecek-1918",
+   "thumb": 1,
+   "total": 8,
+   "az": "«Gələcək», 1918 (2 nömrə)",
+   "ru": "«Гяляджек», 1918 (2 номера)",
+   "en": "«Gələcək», 1918 (2 issues)",
+   "date": "1918",
+   "place": {
+    "az": "Tiflis",
+    "ru": "Тифлис",
+    "en": "Tiflis"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Tiflisdə çıxan qəzet; «Hümmət» (menşevik) təşkilatının orqanı. Kitabxanada saxlanılan 2 nömrə, kitabxananın tarix sırası ilə bir yerdə, 8 səhifə.",
+    "ru": "Газета, выходившая в Тифлисе; орган организации «Гуммет» (меньшевиков). 2 номера из фонда библиотеки, по порядку дат библиотеки, 8 стр.",
+    "en": "A newspaper published in Tiflis; organ of the Hümmət (Menshevik) organisation. The 2 issues the library holds, in the library's order of date, 8 pages."
+   }
+  },
+  {
+   "id": "qardas-qaygisi-1918",
+   "c": "dovri",
+   "ia": "azadbilik-qardas-qaygisi-1918",
+   "src": "dovri-arxiv/qardas-qaygisi-1918",
+   "thumb": 1,
+   "total": 4,
+   "az": "«Qardaş qayğısı», 1918 (1 nömrə)",
+   "ru": "«Гардаш гайгысы», 1918 (1 номер)",
+   "en": "«Qardaş qayğısı», 1918 (1 issue)",
+   "date": "1918",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan birgünlük qəzet. Kitabxanada bircə nömrəsi var, 4 səhifə.",
+    "ru": "Однодневная газета, вышедшая в Баку. В фонде библиотеки один номер, 4 стр.",
+    "en": "A one-day newspaper published in Baku. The library holds one issue, 4 pages."
+   }
+  },
+  {
+   "id": "ekinci-ve-fehle-1919",
+   "c": "dovri",
+   "ia": "azadbilik-ekinci-ve-fehle-1919",
+   "src": "dovri-arxiv/ekinci-ve-fehle-1919",
+   "thumb": 1,
+   "total": 52,
+   "az": "«Əkinçi və fəhlə», 1919 (13 nömrə)",
+   "ru": "«Экинчи ве фехле», 1919 (13 номеров)",
+   "en": "«Əkinçi və fəhlə», 1919 (13 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 13 nömrə, kitabxananın tarix sırası ilə bir yerdə, 52 səhifə.",
+    "ru": "Газета, выходившая в Баку. 13 номеров из фонда библиотеки, по порядку дат библиотеки, 52 стр.",
+    "en": "A newspaper published in Baku. The 13 issues the library holds, in the library's order of date, 52 pages."
+   }
+  },
+  {
+   "id": "dogru-yol-1919-1920",
+   "c": "dovri",
+   "ia": "azadbilik-dogru-yol-1919-1920",
+   "src": "dovri-arxiv/dogru-yol-1919-1920",
+   "thumb": 1,
+   "total": 20,
+   "az": "«Doğru yol», 1919–1920 (5 nömrə)",
+   "ru": "«Догру йол», 1919–1920 (5 номеров)",
+   "en": "«Doğru yol», 1919–1920 (5 issues)",
+   "date": "1919–1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 5 nömrə (1919-dan 4, 1920-dən 1), kitabxananın tarix sırası ilə bir yerdə, 20 səhifə.",
+    "ru": "Газета, выходившая в Баку. 5 номеров из фонда библиотеки (4 за 1919 г., 1 за 1920 г.), по порядку дат библиотеки, 20 стр.",
+    "en": "A newspaper published in Baku. The 5 issues the library holds (4 of 1919, 1 of 1920), in the library's order of date, 20 pages."
+   }
+  },
+  {
+   "id": "el-1919",
+   "c": "dovri",
+   "ia": "azadbilik-el-1919",
+   "src": "dovri-arxiv/el-1919",
+   "thumb": 1,
+   "total": 8,
+   "az": "«El», 1919 (2 nömrə)",
+   "ru": "«Эль», 1919 (2 номера)",
+   "en": "«El», 1919 (2 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 2 nömrə, kitabxananın tarix sırası ilə bir yerdə, 8 səhifə.",
+    "ru": "Газета, выходившая в Баку. 2 номера из фонда библиотеки, по порядку дат библиотеки, 8 стр.",
+    "en": "A newspaper published in Baku. The 2 issues the library holds, in the library's order of date, 8 pages."
+   }
+  },
+  {
+   "id": "mudafieyi-millet-1919",
+   "c": "dovri",
+   "ia": "azadbilik-mudafieyi-millet-1919",
+   "src": "dovri-arxiv/mudafieyi-millet-1919",
+   "thumb": 1,
+   "total": 12,
+   "az": "«Müdafieyi-millət», 1919 (3 nömrə)",
+   "ru": "«Мюдафиеи-миллет», 1919 (3 номера)",
+   "en": "«Müdafieyi-millət», 1919 (3 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 3 nömrə, kitabxananın tarix sırası ilə bir yerdə, 12 səhifə.",
+    "ru": "Газета, выходившая в Баку. 3 номера из фонда библиотеки, по порядку дат библиотеки, 12 стр.",
+    "en": "A newspaper published in Baku. The 3 issues the library holds, in the library's order of date, 12 pages."
+   }
+  },
+  {
+   "id": "xalq-sozu-1919",
+   "c": "dovri",
+   "ia": "azadbilik-xalq-sozu-1919",
+   "src": "dovri-arxiv/xalq-sozu-1919",
+   "thumb": 1,
+   "total": 8,
+   "az": "«Xalq sözü», 1919 (2 nömrə)",
+   "ru": "«Халг сёзю», 1919 (2 номера)",
+   "en": "«Xalq sözü», 1919 (2 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 2 nömrə, kitabxananın tarix sırası ilə bir yerdə, 8 səhifə.",
+    "ru": "Газета, выходившая в Баку. 2 номера из фонда библиотеки, по порядку дат библиотеки, 8 стр.",
+    "en": "A newspaper published in Baku. The 2 issues the library holds, in the library's order of date, 8 pages."
+   }
+  },
+  {
+   "id": "zehmet-sedasi-1919",
+   "c": "dovri",
+   "ia": "azadbilik-zehmet-sedasi-1919",
+   "src": "dovri-arxiv/zehmet-sedasi-1919",
+   "thumb": 1,
+   "total": 16,
+   "az": "«Zəhmət sədası», 1919 (4 nömrə)",
+   "ru": "«Зехмет седасы», 1919 (4 номера)",
+   "en": "«Zəhmət sədası», 1919 (4 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 4 nömrə, kitabxananın tarix sırası ilə bir yerdə, 16 səhifə.",
+    "ru": "Газета, выходившая в Баку. 4 номера из фонда библиотеки, по порядку дат библиотеки, 16 стр.",
+    "en": "A newspaper published in Baku. The 4 issues the library holds, in the library's order of date, 16 pages."
+   }
+  },
+  {
+   "id": "xalqci-1920",
+   "c": "dovri",
+   "ia": "azadbilik-xalqci-1920",
+   "src": "dovri-arxiv/xalqci-1920",
+   "thumb": 1,
+   "total": 24,
+   "az": "«Xalqçı», 1920 (6 nömrə)",
+   "ru": "«Халгчы», 1920 (6 номеров)",
+   "en": "«Xalqçı», 1920 (6 issues)",
+   "date": "1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 6 nömrə, kitabxananın tarix sırası ilə bir yerdə, 24 səhifə.",
+    "ru": "Газета, выходившая в Баку. 6 номеров из фонда библиотеки, по порядку дат библиотеки, 24 стр.",
+    "en": "A newspaper published in Baku. The 6 issues the library holds, in the library's order of date, 24 pages."
+   }
+  },
+  {
    "id": "fuyuzat-1906-1907",
    "c": "dovri",
    "ia": "azadbilik-fuyuzat-1906-1907",
