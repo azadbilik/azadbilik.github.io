@@ -1807,6 +1807,57 @@
    "ratio": 0.734
   },
   {
+   "id": "tereqqi-1908-1909",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-tereqqi-1908-1909",
+   "total": 577,
+   "az": "«Tərəqqi», 1908–1909 (144 nömrə)",
+   "ru": "«Тарагги», 1908–1909 (144 номера)",
+   "en": "«Tərəqqi», 1908–1909 (144 issues)",
+   "date": "1908–1909",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1908–1909-cu illərdə çıxan gündəlik qəzet; naşiri Murtuza Muxtarov, redaktoru Əhməd bəy Ağayev. Kitabxanada saxlanılan 144 nömrə (1908-dən 126, 3 iyulda çıxan 1-ci nömrədən başlayaraq, 1909-dan 18), kitabxananın tarix sırası ilə bir yerdə, 577 səhifə.",
+    "ru": "Ежедневная газета, выходившая в Баку в 1908–1909 гг.; издатель Муртуза Мухтаров, редактор Ахмед-бек Агаев. 144 номера из фонда библиотеки (126 за 1908 г., начиная с № 1 от 3 июля, и 18 за 1909 г.), по порядку дат библиотеки, 577 стр.",
+    "en": "A daily newspaper published in Baku in 1908–1909; publisher Murtuza Mukhtarov, editor Ahmad bey Aghayev. The 144 issues the library holds (126 of 1908, from № 1 of 3 July, and 18 of 1909), in the library's order of date, 577 pages."
+   },
+   "n": 0,
+   "ratio": 0.664
+  },
+  {
+   "id": "ittifaq-1908-1909",
+   "c": "dovri",
+   "ia": "azadbilik-ittifaq-1908-1909",
+   "total": 104,
+   "az": "«İttifaq», 1908–1909 (25 nömrə)",
+   "ru": "«Иттифак», 1908–1909 (25 номеров)",
+   "en": "«İttifaq», 1908–1909 (25 issues)",
+   "date": "1908–1909",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1908–1909-cu illərdə çıxan gündəlik qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 25 nömrə (23-ü 1908-ci ilin dekabrından, 1 dekabrda çıxan 1-ci nömrədən başlayaraq, 2-si 1909-dan), kitabxananın tarix sırası ilə bir yerdə, 104 səhifə.",
+    "ru": "Ежедневная газета, выходившая в Баку в 1908–1909 гг.; издатель и редактор Гашим-бек Везиров. 25 номеров из фонда библиотеки (23 за декабрь 1908 г., начиная с № 1 от 1 декабря, и 2 за 1909 г.), по порядку дат библиотеки, 104 стр.",
+    "en": "A daily newspaper published in Baku in 1908–1909; publisher and editor Hashim bey Vazirov. The 25 issues the library holds (23 of December 1908, from № 1 of 1 December, and 2 of 1909), in the library's order of date, 104 pages."
+   },
+   "n": 0,
+   "ratio": 0.675
+  },
+  {
    "id": "fuyuzat-1906-1907",
    "c": "dovri",
    "ia": "azadbilik-fuyuzat-1906-1907",
