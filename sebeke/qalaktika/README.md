@@ -28,7 +28,7 @@ uv pip install --python ~/.local/share/azadbilik-embed/venv/bin/python torch sen
 
 When the library has only grown, export into a new folder and take over the embeddings of the texts that have not changed: `EMBED_DIR=<new> scripts/export.sh`, then `EMBED_DIR=<new> PREV_DIR=<old> … scripts/embed.py` and `EMBED_DIR=<new> … scripts/build.py`. The neighbour files hold 16-bit indexes up to 65,536 works and 32-bit ones beyond that: `build.py` switches by itself, and the page and the library's `similar` script tell which by the file's size.
 
-The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 64,186 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
+The connection string comes from `DATABASE_URL`, or else from `$KITABXANA_REPO/apps/api/.env`, read at run time; it is never written anywhere. The embeddings (`emb-bge-m3.npy`, 66,542 × 1,024) stay in `~/.local/share/azadbilik-embed/` (`EMBED_DIR`), outside git.
 
 ## Method
 
@@ -65,7 +65,7 @@ A tie within the noise (chance is 0.3% and 5%). bge-m3 was kept: it takes longer
 - Only the first and a few later pages of a long work are read.
 - Approximate: all years from an author's birth year; the genre of verse without a `form`, read from its shape (about 23,800 poems still fit no form and stay «other verse»; modern Azerbaijani rhymed couplets and quatrains in syllabic metre are among them on purpose).
 - Close in the 2-D map is not a promise: UMAP keeps only about 3% of a work's exact ten nearest within its own ten nearest on the page, and about 9% within the nearest fifty. The nearest-works list is computed in the full space and is the reliable one.
-- Neighbour counts above come from the data in this folder at the date of the build (2026-12-22, 64,186 works).
+- Neighbour counts above come from the data in this folder at the date of the build (2026-12-24, 66,542 works).
 
 ## Size
 
