@@ -27,6 +27,10 @@ SEL = [  # (start of the file's title, place)
  ("Ramadan prayers at the Teze Pir", "Taza Pir Mosque"),
  ("Баку. Черный город.jpg", "Black City (Baku)"), ("Нефтеперегонный завод Нобелей", "Black City (Baku)"),
  ("Olie, SFA022809179", "Bibiheybət"), ("1903 Baku Oil Wells", "Bibiheybət"),
+ # the ruins of March 1918, added on the owner's decision (2026-12-25)
+ ("2 march days 1918", "İsmailiyye palace"), ("Interior view of the building of the Ismailiyya Palace", "İsmailiyye palace"), ("İsmailiyyə sarayı mart soyqırımından sonra", "İsmailiyye palace"),
+ ("İsmailiyyə sarayının Şərq fasadı", "İsmailiyye palace"), ("The eastern side of the Shah Mosque Minaret 1918", "Palace of the Shirvanshahs"), ("Şah məscidi 1918-ci il", "Palace of the Shirvanshahs"),
+ ("Damaged minarets of the Taza Pir", "Taza Pir Mosque"), ("March days Islamiyyeh caravanserai", "Islamiyya Caravanserai"), ("The ruins of the Islamie Hotel", "Islamiyya Caravanserai"),
 ]
 m = json.load(open("meta.json")); os.makedirs("img", exist_ok=True)
 out = []
@@ -35,8 +39,6 @@ for i, (start, place) in enumerate(SEL):
     if len(hit) != 1: print("!!", start, len(hit)); continue
     t = hit[0]; v = m[t]
     th = v["thumb"]
-    # NB: large files' thumbnails are served from thumb.wikimedia.org; the address built below answered 404 for two
-    # of them, which were then fetched at the thumburl the API gives for iiurlwidth=960. Ask the API for it.
     base = th.split("?")[0]                      # the service answers a 640px request with the original's address
     url = base.replace("/commons/", "/commons/thumb/", 1) + "/960px-" + base.rsplit("/", 1)[1] if v["w"] > 960 else base
     f = f"img/{i:02d}.jpg"

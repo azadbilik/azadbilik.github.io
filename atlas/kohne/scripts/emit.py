@@ -28,14 +28,16 @@ NAMES = {  # az, ru, en: as Wikidata gives them, corrected where its label was a
  "Taza Pir Mosque": ["Təzəpir məscidi", "Мечеть Тезепир", "Taza Pir Mosque"],
  "Black City (Baku)": ["Qara şəhər", "Чёрный город", "The Black City"],
  "Building on Aziz Aliyev Street 11": ["Haşımovun gəlir evi (Əziz Əliyev küçəsi, 11)", "Доходный дом Ашумова (улица Азиза Алиева, 11)", "Hashimov's revenue house (11 Aziz Aliyev Street)"],
+ "Islamiyya Caravanserai": ["«İslamiyyə» mehmanxanası (Hacı Mustafa Rəsulovun mülkü)", "Гостиница «Исламие» (дом Гаджи Мустафы Расулова)", "The Islamiyya hotel (Haji Mustafa Rasulov's house)"],
  "Bibiheybət": ["Bibiheybət", "Биби-Эйбат", "Bibiheybət"],
 }
 YEAR = {0: "1898", 1: "1905", 2: "1890", 4: "1860-cı illər|1860-е|1860s", 5: "1898", 6: "1876", 7: "1903", 8: "1918–1920", 9: "1898", 10: "1900-cü illər|1900-е|1900s", 11: "1905",
  12: "1900–1913", 13: "1927", 14: "1890", 15: "XX əsrin əvvəli|начало XX века|early 1900s", 16: "1919", 17: "1919", 18: "1896", 19: "1901", 20: "1919", 21: "1900-cü illər|1900-е|1900s", 22: "1910-cu illər|1910-е|1910s",
  23: "1925", 24: "1924", 25: "1920-ci illər|1920-е|1920s", 26: "1920-ci illər|1920-е|1920s", 27: "1899", 28: "1898", 29: "1898", 30: "1911", 31: "1916", 32: "1914", 33: "1900", 34: "1906", 35: "1890–1891", 36: "1890",
  37: "1910", 38: "1918", 39: "1905", 40: "1918–1920", 41: "1905", 42: "1912", 43: "≈1910", 44: "1920-ci illər|1920-е|1920s", 45: "1920-ci illər|1920-е|1920s", 46: "1915", 47: "1920-ci illər|1920-е|1920s", 48: "1915", 49: "1910",
- 50: "1913", 51: "1914", 52: "1919", 53: "1910", 54: "1880-ci illər|1880-е|1880s", 55: "1927", 56: "1903"}
-DROP = {3, 36, 43}   # 36 is the same photograph as 35, 43 as 42;   # «Baku in 1870»: a postcard with tram lines, so not 1870
+ 50: "1913", 51: "1914", 52: "1919", 53: "1910", 54: "1880-ci illər|1880-е|1880s", 55: "1927", 56: "1903",
+ 57: "1920-ci illər|1920-е|1920s", 58: "1918–1920", 60: "1920", 61: "1918", 63: "1918–1920", 65: "1918"}
+DROP = {3, 36, 43, 59, 62, 64}   # 36 is the same photograph as 35, 43 as 42, 62 as 61, 64 as 65; 59 is nearly 60;   # «Baku in 1870»: a postcard with tram lines, so not 1870
 def short(d):
     d = re.sub(r"\s*This is a photo of a monument in Azerbaijan identified by the ID.*", "", d).strip()
     if len(d) <= 200: return d

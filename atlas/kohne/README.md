@@ -29,7 +29,8 @@ side buttons move through the place's pictures); only the «Wikimedia Commons» 
 - Years and captions are Commons' own and were not checked against other sources. One file was left out because
   its date could not be right («Baku in 1870» shows tram lines), one because it repeats another, and one was
   moved from the City Duma to the house it shows (11 Aziz Aliyev Street), where Commons files it.
-- Left out on purpose: portraits, group photographs and pictures of the violence of 1905 and 1918 and of its
-  ruins. Whether to add the last is the owner's decision.
+- Left out on purpose: portraits, group photographs and the pictures of 1905. The ruins of March 1918 (the
+  Ismailiyya, the Shah mosque's minaret, Təzəpir, the Islamiyya hotel) were added on the owner's decision on
+  2026-12-25: six pictures, after three repeats were dropped.
 - Not placed: the Juma and Muhammad mosques (no Wikidata item found for their categories), the girls' school
   (Wikidata's coordinates look wrong), the port (Wikidata's point is today's port at Ələt).
