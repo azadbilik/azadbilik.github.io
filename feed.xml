@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="az">
+  <title>Azad Bilik: yeniliklər</title>
+  <subtitle>Azərbaycan mədəniyyəti və tarixi haqqında açıq bilik: yeni səhifələr və arxiv sənədləri</subtitle>
+  <link href="https://azadbilik.org/yenilikler/"/>
+  <link rel="self" type="application/atom+xml" href="https://azadbilik.org/feed.xml"/>
+  <id>https://azadbilik.org/</id>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <author><name>Azad Bilik</name></author>
+  <entry>
+    <title>Köhnə Bakı fotolarda</title>
+    <link href="https://azadbilik.org/atlas/kohne/"/>
+    <id>https://azadbilik.org/atlas/kohne/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>1860–1920-ci illərin fotoları və açıqcaları göstərdikləri yerdə · Старый Баку на фотографиях: Фотографии и открытки 1860–1920-х годов на тех местах, которые они показывают · Old Baku in photographs: Photographs and postcards of the 1860s–1920s at the places they show</summary>
+  </entry>
+  <entry>
+    <title>Kənd adlarının sonluqları</title>
+    <link href="https://azadbilik.org/atlas/adlar/"/>
+    <id>https://azadbilik.org/atlas/adlar/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>1886-cı ilin kənd adları nə ilə bitir · Окончания названий селений: Чем кончаются названия селений 1886 года · Village-name endings: What the village names of 1886 end in</summary>
+  </entry>
+  <entry>
+    <title>Xəzərin səviyyəsi</title>
+    <link href="https://azadbilik.org/atlas/xezer/"/>
+    <id>https://azadbilik.org/atlas/xezer/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Xəzərin səviyyəsi 1992-ci ildən bu günədək, peyklərin on gündən bir ölçdüyü kimi · Уровень Каспия: Уровень Каспия с 1992 года по сей день, как его раз в десять дней измеряют спутники · The level of the Caspian: The level of the Caspian from 1992 to today, as satellites measure it every ten days</summary>
+  </entry>
+  <entry>
+    <title>Bakının küləkləri</title>
+    <link href="https://azadbilik.org/atlas/kulek/"/>
+    <id>https://azadbilik.org/atlas/kulek/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>«Küləklər şəhəri»ndə külək haradan əsir · Ветры Баку: Откуда дует ветер в «городе ветров» · The winds of Baku: Where the wind blows from in the “city of winds”</summary>
+  </entry>
+  <entry>
+    <title>Miniatürlər rənginə görə</title>
+    <link href="https://azadbilik.org/qalereya/reng/"/>
+    <id>https://azadbilik.org/qalereya/reng/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>780 miniatür rənglərinin oxşarlığına görə bir lövhədə · Миниатюры по цвету: 780 миниатюр на одной стене по сходству цвета · Miniatures by colour: 780 miniatures on one wall, by the likeness of their colours</summary>
+  </entry>
+  <entry>
+    <title>Leyli və Məcnun məktəbdə: yaxından</title>
+    <link href="https://azadbilik.org/qalereya/yaxindan/mekteb/"/>
+    <id>https://azadbilik.org/qalereya/yaxindan/mekteb/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Bir miniatür addım-addım: Herat, 1524–1525 · Лейли и Меджнун в школе: вблизи: Одна миниатюра шаг за шагом: Герат, 1524–1525 · Layla and Majnun at school: up close: One miniature step by step: Herat, 1524–25</summary>
+  </entry>
+  <entry>
+    <title>Mətbuat zaman xəttində</title>
+    <link href="https://azadbilik.org/arxiv/metbuat/"/>
+    <id>https://azadbilik.org/arxiv/metbuat/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Qəzet və jurnallar il-il, dil və əlifba üzrə · Печать на ленте времени: Газеты и журналы по годам, по языку и алфавиту · The press on a timeline: Newspapers and journals year by year, by language and script</summary>
+  </entry>
+  <entry>
+    <title>Kim kimin müasiri idi</title>
+    <link href="https://azadbilik.org/sexsler/zaman/"/>
+    <id>https://azadbilik.org/sexsler/zaman/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Şairlərin, yazıçıların, musiqiçilərin ömürləri zaman xəttində · Кто чей современник: Жизни поэтов, писателей и музыкантов на ленте времени · Who lived when: The lifetimes of poets, writers and musicians on a timeline</summary>
+  </entry>
+  <entry>
+    <title>Söz əsrlər boyu</title>
+    <link href="https://azadbilik.org/soz/zaman/"/>
+    <id>https://azadbilik.org/soz/zaman/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Bir söz ədəbiyyatda nə vaxt çox işlənib · Слово сквозь века: Когда слово было в ходу в литературе · A word through the centuries: When literature used a word most</summary>
+  </entry>
+  <entry>
+    <title>Arxiv: 21 yeni sənəd</title>
+    <link href="https://azadbilik.org/arxiv/"/>
+    <id>https://azadbilik.org/arxiv/#2026-12-25</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>«Səda», 1910 (79 nömrə), «Səda», 1911 (124 nömrə), «Sədayi-Həqq», 1912 (230 nömrə), «İqbal», 1913 (282 nömrə), «İqbal», 1914–1915 (273 nömrə), «Bəsirət», 1914–1917 (163 nömrə), «Yeni İqbal», 1915–1916 (142 nömrə), «Açıq söz», 1916 (180 nömrə)</summary>
+  </entry>
+  <entry>
+    <title>Arxiv: 126 yeni sənəd</title>
+    <link href="https://azadbilik.org/arxiv/"/>
+    <id>https://azadbilik.org/arxiv/#2026-12-24</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>«Ziya», 1879 (3 nömrə), «Ziyayi-Qafqaziyyə», 1881 (1 nömrə), «Kəşkül», 1884–1891 (7 nömrə), «Şərq-Rus», 1903–1904 (86 nömrə), «Həyat», 1905–1906 (25 nömrə), «İrşad», 1906 (78 nömrə), «İrşad», 1907 (127 nömrə), «İrşad», 1908 (95 nömrə)</summary>
+  </entry>
+  <entry>
+    <title>Şəxslər</title>
+    <link href="https://azadbilik.org/sexsler/"/>
+    <id>https://azadbilik.org/sexsler/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Bir şəxs haqqında saytda olan hər şey bir səhifədə · Персоналии: Всё, что есть на сайте об одном человеке · People: Everything the site holds about one person</summary>
+  </entry>
+  <entry>
+    <title>Axın</title>
+    <link href="https://azadbilik.org/axin/"/>
+    <id>https://azadbilik.org/axin/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Günün kartları: şeir, səs, miniatür, arxiv · Лента: Карточки дня: стихи, записи, миниатюры, архив · Stream: Today’s cards: verse, sound, miniatures, archive</summary>
+  </entry>
+  <entry>
+    <title>Hərfləri qaytar</title>
+    <link href="https://azadbilik.org/herfler/"/>
+    <id>https://azadbilik.org/herfler/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>ə ı ö ü ş ç ğ hərfləri olmadan yazılmış mətnə hərfləri qaytarır · Вернуть буквы: Возвращает буквы ə ı ö ü ş ç ğ в текст, набранный без них · Put the letters back: Puts ə ı ö ü ş ç ğ back into text typed without them</summary>
+  </entry>
+  <entry>
+    <title>Orfoqrafiya lüğəti</title>
+    <link href="https://azadbilik.org/orfoqrafiya/"/>
+    <id>https://azadbilik.org/orfoqrafiya/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>LibreOffice, Firefox, Thunderbird və Linux üçün Azərbaycan dilinin orfoqrafiya lüğəti · Орфографический словарь: Словарь проверки орфографии азербайджанского языка для LibreOffice, Firefox, Thunderbird и Linux · Spelling dictionary: An Azerbaijani spell-checking dictionary for LibreOffice, Firefox, Thunderbird and Linux</summary>
+  </entry>
+  <entry>
+    <title>Arxiv: 65 yeni sənəd</title>
+    <link href="https://azadbilik.org/arxiv/"/>
+    <id>https://azadbilik.org/arxiv/#2026-12-23</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>«Əkinçi», 1875–1877 (56 nömrə), «Füyuzat», 1906–1907 (№ 1–6, 9–10, 19), «Dəbistan», 1906–1908 (28 nömrə), «Zənbur», 1909 (№ 1–3, 5–41), «Zənbur», 1910 (№ 1–28), «Məktəb», 1911–1920 (35 nömrə), «Şəlalə», 1913–1914 (56 nömrə), «Tuti», 1914–1916 (61 nömrə)</summary>
+  </entry>
+  <entry>
+    <title>Şəxslər: 415 yeni səhifə</title>
+    <link href="https://azadbilik.org/sexsler/"/>
+    <id>https://azadbilik.org/sexsler/#2026-12-23</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>Mətn bağışla</title>
+    <link href="https://azadbilik.org/bagisla/"/>
+    <id>https://azadbilik.org/bagisla/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Öz yazdığınızı açıq Azərbaycan dili korpusuna verin · Подарите текст: Отдайте свой текст в открытый корпус азербайджанского языка · Donate your writing: Give your own writing to an open corpus of Azerbaijani</summary>
+  </entry>
+  <entry>
+    <title>Xalçalar</title>
+    <link href="https://azadbilik.org/xalca/"/>
+    <id>https://azadbilik.org/xalca/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Səkkiz məktəb: Quba, Şirvan, Bakı, Gəncə, Qazax, Qarabağ, Naxçıvan, Təbriz · Ковры: Восемь школ: Губа, Ширван, Баку, Гянджа, Газах, Карабах, Нахчыван, Тебриз · Carpets: Eight schools: Quba, Şirvan, Baku, Gəncə, Qazax, Karabakh, Naxçıvan, Tabriz</summary>
+  </entry>
+  <entry>
+    <title>Qarabağ xanəndələri</title>
+    <link href="https://azadbilik.org/musiqi/qarabag/"/>
+    <id>https://azadbilik.org/musiqi/qarabag/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>24 səs, ilk qrammofon valından bu günə · Карабахские ханенде: 24 голоса, от первой пластинки до наших дней · The singers of Karabakh: 24 voices, from the first gramophone record to today</summary>
+  </entry>
+  <entry>
+    <title>Layihə haqqında</title>
+    <link href="https://azadbilik.org/haqqinda/"/>
+    <id>https://azadbilik.org/haqqinda/</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Azad Bilik nədir, kimlərə təşəkkür edirik · О проекте: Что такое Azad Bilik и кого мы благодарим · About: What Azad Bilik is, and whom we thank</summary>
+  </entry>
+  <entry>
+    <title>Arxiv: 8 yeni sənəd</title>
+    <link href="https://azadbilik.org/arxiv/"/>
+    <id>https://azadbilik.org/arxiv/#2026-11-29</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Gəncə qalası, 1804: hücum planı və onun bərpası, Homann: «Persiyanın ən görkəmli şəhərlərinin müxtəlif görünüşləri», S. Q. Qmelin: Bakı, dənizdən (1774), S. Q. Qmelin: Dərbənd (1774), Şamaxı quberniyası: coğrafi kart, Dərbənd quberniyası: coğrafi kart, Qafqaz diyarı, Tiflis və İrəvan quberniyaları: coğrafi kartlar, Şuşa şəhərinin görünüşü</summary>
+  </entry>
+</feed>

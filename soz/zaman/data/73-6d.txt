@@ -1,0 +1,13 @@
+smena	,,,,,,,1,5
+smert	,,,,,,,,5
+smeta	,,,,,,,5,5
+smetanı	,,,,,,,3,3
+smirnov	,,,,,,,39,70
+smirnova	,,,,,,,8,10
+smirnovdan	,,,,,,,4,5
+smirnovla	,,,,,,,5,4
+smirnovu	,,,,,,,11,7
+smirnovun	,,,,,,,28,28
+smolnı	,,,,,,,,7
+sms	,,,,,,,,17
+smısle	,,,,,,,1,4

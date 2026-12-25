@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Mətbuat zaman xəttində: qəzet və jurnallar, 1846–1946 · Azad Bilik</title>
+<meta name="description" content="Arxivdəki qəzet və jurnallar il-il bir zaman xəttində: «Əkinçi»dən «Kommunist»ə, ərəb əlifbasından latına və kirilə. Hər zolaq açılır. A century of Azerbaijan's newspapers and journals on one timeline, coloured by language and script; every bar opens.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/arxiv/metbuat/">
+<meta property="og:title" content="Mətbuat zaman xəttində · Azad Bilik">
+<meta property="og:description" content="Qəzet və jurnallar il-il: «Əkinçi»dən «Kommunist»ə, ərəb əlifbasından latına və kirilə.">
+<meta property="og:image" content="https://azadbilik.org/arxiv/img/ekinci-1875-1877/t.webp">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  :root { color-scheme: light dark; --name: 12.5rem; --row: 1.5rem; --arab: var(--accent); --latin: var(--second); --mixed: var(--third); --ru: var(--fifth); }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: currentColor; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+  .wrap { max-width: 80rem; margin: 0 auto; padding: 0 var(--gutter); }
+
+  .lead { padding-block: 2rem 1.25rem; max-width: 46rem; }
+  .crumb { font-size: .875rem; color: var(--muted); }
+  h1 { margin-top: .5rem; font: 400 clamp(2.25rem, 5vw, 3.25rem)/1.05 var(--serif); letter-spacing: -.01em; }
+  .lede { margin-top: .75rem; color: var(--muted); font-size: 1.0625rem; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; padding-block: .5rem 1rem; }
+  .chips button { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .85rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .875rem; color: var(--muted); }
+  .chips button:hover { color: var(--ink); border-color: var(--muted); }
+  .chips button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .chips i { width: .7rem; height: .7rem; border-radius: 2px; background: var(--c); }
+  .chips small { font-size: .75rem; opacity: .7; font-variant-numeric: tabular-nums; }
+  .key { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; padding-bottom: 1.25rem; font-size: .8125rem; color: var(--muted); }
+  .key span { display: inline-flex; align-items: center; gap: .5rem; }
+  .key i { width: 1.6rem; height: .7rem; border-radius: 2px; background: var(--muted); }
+  .key i.cover { background: color-mix(in srgb, var(--muted) 22%, transparent); border: 1.5px solid var(--muted); }
+
+  /* The chart: one scroll box, so a phone can pan it; names stay at the left edge */
+  .scroll { overflow-x: auto; padding-block: .5rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .chart { position: relative; min-width: 58rem; }
+  .line { display: grid; grid-template-columns: var(--name) 1fr; }
+  .line > .name { position: sticky; left: 0; z-index: 2; background: var(--paper); padding-right: .75rem; }
+  .track { position: relative; }
+
+  .events { height: 3.6rem; font-size: .75rem; line-height: 1.15; color: var(--muted); }
+  .events .track span { position: absolute; top: .3rem; padding-right: .3rem; white-space: nowrap; transform: translateX(-100%); }
+  .events .track span.low { top: 1.35rem; }
+  .events .track span.low2 { top: 2.4rem; }
+  .sum { height: 5.5rem; }
+  .sum .name { align-self: end; font-size: .75rem; color: var(--muted); line-height: 1.3; padding-bottom: .2rem; }
+  .sum .col { position: absolute; bottom: 0; display: flex; flex-direction: column-reverse; }
+  .sum .col i { display: block; background: var(--c); }
+  .axis { height: 1.5rem; border-top: 1px solid var(--muted); font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .axis.foot { border-top: 0; border-bottom: 1px solid var(--muted); }
+  .axis .track span { position: absolute; top: .2rem; transform: translateX(-50%); }
+  .rows { position: relative; padding-block: .25rem; }
+  .row { height: var(--row); }
+  .row:hover .track, .row:hover .name { background: var(--hover); }
+  .row:hover .name { background: linear-gradient(var(--hover), var(--hover)), var(--paper); }
+  .row .name { font-size: .8125rem; line-height: var(--row); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seg { position: absolute; top: .3rem; bottom: .3rem; min-width: 3px; border-radius: 2px; background: var(--c); }
+  .seg.cover { background: color-mix(in srgb, var(--c) 22%, transparent); border: 1.5px solid var(--c); }
+  .seg:hover, .seg:focus-visible { top: .15rem; bottom: .15rem; z-index: 1; }
+  .grid { position: absolute; inset: 0 0 0 var(--name); pointer-events: none; }
+  .grid i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule); }
+  .grid i.ev { background: none; border-left: 1px dashed var(--muted); opacity: .7; }
+  .c-arab { --c: var(--arab); } .c-latin { --c: var(--latin); } .c-mixed { --c: var(--mixed); } .c-ru { --c: var(--ru); }
+
+  .tip { position: fixed; z-index: 30; max-width: 20rem; padding: .6rem .75rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--raised); box-shadow: 0 6px 24px rgb(0 0 0 / .18); font-size: .8125rem; line-height: 1.4; pointer-events: none; }
+  .tip b { display: block; font: 400 .9375rem/1.3 var(--serif); }
+  .tip span { display: block; color: var(--muted); }
+
+  .about { padding-block: 1.75rem 3rem; color: var(--muted); font-size: .875rem; max-width: 46rem; }
+  .about p + p { margin-top: .75rem; }
+  @media (max-width: 40rem) { :root { --name: 8rem; } }
+</style>
+</head>
+<body>
+<header class="hub-header"><!--pre--><a data-pre class="brand" href="/"> Azad Bilik </a><nav data-pre><a href="https://kitabxana.az"><span data-l="az">Kitabxana</span><span data-l="ru">Библиотека</span><span data-l="en">Library</span></a><div class="grp"><span><span data-l="az">Sənət</span><span data-l="ru">Искусство</span><span data-l="en">Art</span></span><div class="menu"><a href="/qalereya/"><span data-l="az">Qalereya</span><span data-l="ru">Галерея</span><span data-l="en">Gallery</span></a><a href="/qalereya/tarix/"><span data-l="az">İncəsənət tarixi</span><span data-l="ru">История искусства</span><span data-l="en">History of art</span></a><a href="/xalca/"><span data-l="az">Xalçalar</span><span data-l="ru">Ковры</span><span data-l="en">Carpets</span></a></div></div><div class="grp"><span><span data-l="az">Xəritələr</span><span data-l="ru">Карты</span><span data-l="en">Maps</span></span><div class="menu"><a href="/xeriteler/"><span data-l="az">Ədəbi xəritələr</span><span data-l="ru">Литературные карты</span><span data-l="en">Literary maps</span></a><a href="/atlas/"><span data-l="az">Atlas</span><span data-l="ru">Атлас</span><span data-l="en">Atlas</span></a><a href="/gezinti/"><span data-l="az">Gəzinti</span><span data-l="ru">Прогулки</span><span data-l="en">Walks</span></a></div></div><a href="/musiqi/"><span data-l="az">Musiqi</span><span data-l="ru">Музыка</span><span data-l="en">Music</span></a><div class="grp"><span><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></span><div class="menu"><a href="/sebeke/"><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></a><a href="/soz/"><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></a><a href="/sexsler/"><span data-l="az">Şəxslər</span><span data-l="ru">Персоналии</span><span data-l="en">People</span></a></div></div><a href="/arxiv/"><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></a><div class="grp"><span><span data-l="az">Alətlər</span><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></span><div class="menu"><a href="/herfler/"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Restore letters</span></a><a href="/orfoqrafiya/"><span data-l="az">Orfoqrafiya lüğəti</span><span data-l="ru">Проверка орфографии</span><span data-l="en">Spell-checker</span></a><a href="/bagisla/"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарить текст</span><span data-l="en">Donate a text</span></a></div></div></nav><span data-pre class="langs"><span>AZ</span><span>RU</span><span>EN</span></span><!--/pre--></header><script src="/shared/header.js"></script>
+
+<main class="wrap">
+  <div class="lead">
+    <a class="crumb" href="/arxiv/" data-keep-lang data-i18n="crumb"></a>
+    <h1 data-i18n="title">Mətbuat zaman xəttində</h1>
+    <p class="lede" data-i18n="lede"></p>
+  </div>
+  <div class="chips" role="group" id="chips"><!--pre--><span data-pre>Hamısı<small>133</small></span><span data-pre>Azərbaycan dili, ərəb əlifbası<small>86</small></span><span data-pre>Azərbaycan dili, latın əlifbası<small>25</small></span><span data-pre>Azərbaycan dili, iki əlifba və ya kiril<small>11</small></span><span data-pre>Rus dili<small>14</small></span><!--/pre--></div>
+  <div class="key" id="key"><!--pre--><span data-pre> Burada oxunur </span><span data-pre> Yalnız üz qabığı (müəllif hüququ bitməyib) </span><!--/pre--></div>
+  <div class="scroll" tabindex="0" role="region" aria-labelledby="chart-h">
+    <h2 id="chart-h" hidden data-i18n="title"><!--pre--><span data-pre>Mətbuat zaman xəttində</span><!--/pre--></h2>
+    <div class="chart" id="chart"><!--pre--><div data-pre class="line events"><div class="track"><span>17 oktyabr manifesti, 1905</span><span>Cümhuriyyət, 1918</span><span class="low">Sovet hakimiyyəti, 1920</span><span class="low2">Latın əlifbası, 1929</span><span>Kiril əlifbası, 1940</span></div></div><div data-pre class="line sum"><b class="name">Həmin il arxivdə olan adların sayı<br>ən çoxu 1928: 14 ad</b></div><div data-pre class="line axis "><div class="track"><span>1845</span><span>1855</span><span>1865</span><span>1875</span><span>1885</span><span>1895</span><span>1905</span><span>1915</span><span>1925</span><span>1935</span><span>1945</span></div></div><div data-pre class="rows"><div class="line row"><b class="name">Qafqaz təqvimi</b></div><div class="line row"><b class="name">Əkinçi</b></div><div class="line row"><b class="name">Ziya</b></div><div class="line row"><b class="name">Каспій</b></div><div class="line row"><b class="name">Ziyayi-Qafqaziyyə</b></div><div class="line row"><b class="name">Kəşkül</b></div><div class="line row"><b class="name">Şərq-Rus</b></div><div class="line row"><b class="name">Həyat</b></div><div class="line row"><b class="name">Dəbistan</b></div><div class="line row"><b class="name">Füyuzat</b></div><div class="line row"><b class="name">İrşad</b></div><div class="line row"><b class="name">Molla Nəsrəddin</b></div><div class="line row"><b class="name">Rəhbər</b></div><div class="line row"><b class="name">Təkamül</b></div><div class="line row"><b class="name">Bəhlul</b></div><div class="line row"><b class="name">Tazə həyat</b></div><div class="line row"><b class="name">Yoldaş</b></div><div class="line row"><b class="name">İttifaq</b></div><div class="line row"><b class="name">Мусульманинъ</b></div><div class="line row"><b class="name">Tərəqqi</b></div><div class="line row"><b class="name">Zənbur</b></div><div class="line row"><b class="name">Günəş</b></div><div class="line row"><b class="name">Hilal</b></div><div class="line row"><b class="name">Səda</b></div><div class="line row"><b class="name">Yeni Füyuzat</b></div><div class="line row"><b class="name">Asari-Həqiqət</b></div><div class="line row"><b class="name">İşıq</b></div><div class="line row"><b class="name">Məktəb</b></div><div class="line row"><b class="name">Sədayi-Vətən</b></div><div class="line row"><b class="name">Bakı həyatı</b></div><div class="line row"><b class="name">İqbal</b></div><div class="line row"><b class="name">Kəlniyyət</b></div><div class="line row"><b class="name">Sədayi-Həqq</b></div><div class="line row"><b class="name">Yeni İrşad</b></div><div class="line row"><b class="name">Şəlalə</b></div><div class="line row"><b class="name">Bəsirət</b></div><div class="line row"><b class="name">Dirilik</b></div><div class="line row"><b class="name">Tuti</b></div><div class="line row"><b class="name">Açıq söz</b></div><div class="line row"><b class="name">Babayi-Əmir</b></div><div class="line row"><b class="name">İqdam</b></div><div class="line row"><b class="name">Məzəli</b></div><div class="line row"><b class="name">Qardaş köməyi</b></div><div class="line row"><b class="name">Sədayi-Qafqaz</b></div><div class="line row"><b class="name">Yeni İqbal</b></div><div class="line row"><b class="name">Sovqat</b></div><div class="line row"><b class="name">Туркестанскій край</b></div><div class="line row"><b class="name">Bürhani-həqiqət</b></div><div class="line row"><b class="name">Hümmət</b></div><div class="line row"><b class="name">Искры</b></div><div class="line row"><b class="name">İttihad</b></div><div class="line row"><b class="name">Мусульманскій міръ</b></div><div class="line row"><b class="name">Al bayraq</b></div><div class="line row"><b class="name">Azərbaycan</b></div><div class="line row"><b class="name">Азербайджанъ</b></div><div class="line row"><b class="name">Əkinçi</b></div><div class="line row"><b class="name">El həyatı</b></div><div class="line row"><b class="name">Gələcək</b></div><div class="line row"><b class="name">Qardaş qayğısı</b></div><div class="line row"><b class="name">Şeypur</b></div><div class="line row"><b class="name">Doğru yol</b></div><div class="line row"><b class="name">Əkinçi və fəhlə</b></div><div class="line row"><b class="name">El</b></div><div class="line row"><b class="name">İstiqlal</b></div><div class="line row"><b class="name">Müdafieyi-millət</b></div><div class="line row"><b class="name">Övraqi-nəfisə</b></div><div class="line row"><b class="name">Xalq sözü</b></div><div class="line row"><b class="name">Zəhmət sədası</b></div><div class="line row"><b class="name">Azərbaycan füqərası</b></div><div class="line row"><b class="name">Azərbaycan Müvəqqəti Hərbi İnqilab Komitəsinin Əxbarı</b></div><div class="line row"><b class="name">Qırmızı Gəncə</b></div><div class="line row"><b class="name">Şərq eli</b></div><div class="line row"><b class="name">Xalqçı</b></div><div class="line row"><b class="name">Azərbaycan xəbərləri</b></div><div class="line row"><b class="name">Бакинский рабочий</b></div><div class="line row"><b class="name">Əkinçi</b></div><div class="line row"><b class="name">Kommunist</b></div><div class="line row"><b class="name">Qırmızı günəş</b></div><div class="line row"><b class="name">Qızıl Şərq</b></div><div class="line row"><b class="name">Yeni yol</b></div><div class="line row"><b class="name">Əqrəb</b></div><div class="line row"><b class="name">İdarəmizin güzgüsü</b></div><div class="line row"><b class="name">Maarif və mədəniyyət</b></div><div class="line row"><b class="name">Şərq qadını</b></div><div class="line row"><b class="name">İşıq yol</b></div><div class="line row"><b class="name">Məktəb ulduzu</b></div><div class="line row"><b class="name">Qızıl qələm</b></div><div class="line row"><b class="name">Qızıl tələbə</b></div><div class="line row"><b class="name">Məktəb</b></div><div class="line row"><b class="name">Правда</b></div><div class="line row"><b class="name">Yeni fikir</b></div><div class="line row"><b class="name">Zəngi</b></div><div class="line row"><b class="name">Bolşevik</b></div><div class="line row"><b class="name">Dan ulduzu</b></div><div class="line row"><b class="name">Azərbaycan SŞC İşçi-Kəndli Hökumətinin qanunlar və əmrlər külliyyatı</b></div><div class="line row"><b class="name">Komsomol</b></div><div class="line row"><b class="name">Maarif işçisi</b></div><div class="line row"><b class="name">Pioner</b></div><div class="line row"><b class="name">Azərbaycan Mərkəzi Statistika İdarəsinin bülleteni</b></div><div class="line row"><b class="name">Azəri türk</b></div><div class="line row"><b class="name">Gənc işçi</b></div><div class="line row"><b class="name">İnqilab və mədəniyyət</b></div><div class="line row"><b class="name">На рубеже Востока</b></div><div class="line row"><b class="name">Qızıl Gəncə</b></div><div class="line row"><b class="name">Вышка</b></div><div class="line row"><b class="name">Dağıstan füqərası</b></div><div class="line row"><b class="name">İqtisadi xəbərlər</b></div><div class="line row"><b class="name">Zəhmət</b></div><div class="line row"><b class="name">Azərbaycan işçi-kəndli müxbiri</b></div><div class="line row"><b class="name">Kommunist tərbiyəsi uğrunda</b></div><div class="line row"><b class="name">Рабочий зритель</b></div><div class="line row"><b class="name">Allahsız</b></div><div class="line row"><b class="name">Qızıl şəfəq</b></div><div class="line row"><b class="name">Zaqafqaziya bolşeviki</b></div><div class="line row"><b class="name">Azərbaycan elmi cəbhəsi</b></div><div class="line row"><b class="name">Hücum</b></div><div class="line row"><b class="name">Aşağı mətbuat</b></div><div class="line row"><b class="name">Qızıl ulduz</b></div><div class="line row"><b class="name">Firqə işçisi</b></div><div class="line row"><b class="name">Ədəbiyyat qəzeti</b></div><div class="line row"><b class="name">Revolyusiya və kultura</b></div><div class="line row"><b class="name">SSRİ Elmlər Akademiyası Azərbaycan Filialının xəbərləri</b></div><div class="line row"><b class="name">Azərbaycan pioneri</b></div><div class="line row"><b class="name">Azərbaycan qadını</b></div><div class="line row"><b class="name">Bolşevik relsində</b></div><div class="line row"><b class="name">Литературный Азербайджан</b></div><div class="line row"><b class="name">Müəllim qəzeti</b></div><div class="line row"><b class="name">Azərbaycan qəzet məqalələri letopisi</b></div><div class="line row"><b class="name">Kirovabad bolşeviki</b></div><div class="line row"><b class="name">Sovet Ermənistanı</b></div><div class="line row"><b class="name">Şərq qapısı</b></div><div class="line row"><b class="name">Azərbaycan</b></div><div class="line row"><b class="name">Vətən yolunda</b></div></div><div data-pre class="line axis foot"><div class="track"><span>1845</span><span>1855</span><span>1865</span><span>1875</span><span>1885</span><span>1895</span><span>1905</span><span>1915</span><span>1925</span><span>1935</span><span>1945</span></div></div><!--/pre--></div>
+  </div>
+  <div class="about">
+    <p data-i18n="about1"></p>
+    <p data-i18n="about2"></p>
+  </div>
+  <!--related--><nav class="related"><div class="related-h"><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></div><ul>
+    <li><a href="/arxiv/"><b><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></b><small><span data-l="az">Plakatlar, xəritələr, əlyazmalar, kitablar</span><span data-l="ru">Плакаты, карты, рукописи, книги</span><span data-l="en">Posters, maps, manuscripts, books</span></small></a></li>
+    <li><a href="/atlas/serhedler/hekaye/"><b><span data-l="az">Sərhədlər necə dəyişdi</span><span data-l="ru">Как менялись границы</span><span data-l="en">How the borders moved</span></b><small><span data-l="az">Hekayə, 1800–1991</span><span data-l="ru">История, 1800–1991</span><span data-l="en">A story, 1800–1991</span></small></a></li>
+    <li><a href="/soz/"><b><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></b><small><span data-l="az">Şair neçə söz işlədir?</span><span data-l="ru">Сколько слов у поэта?</span><span data-l="en">How many words does a poet use?</span></small></a></li>
+  </ul></nav><!--/related-->
+</main>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+(() => {
+const L = ['az', 'ru', 'en'];
+let lang = document.documentElement.lang;
+if (!L.includes(lang)) lang = 'az';
+const T = {
+  az: { doc: 'Mətbuat zaman xəttində: qəzet və jurnallar, 1846–1946 · Azad Bilik', title: 'Mətbuat zaman xəttində', crumb: '← Arxiv', all: 'Hamısı',
+    lede: 'Arxivdəki qəzet və jurnallar il-il. Hər sətir bir addır, hər zolaq isə əldə olan illər. Rəng dili və əlifbanı göstərir. Zolağa toxunun: nəşr açılır.',
+    cats: { arab: 'Azərbaycan dili, ərəb əlifbası', latin: 'Azərbaycan dili, latın əlifbası', mixed: 'Azərbaycan dili, iki əlifba və ya kiril', ru: 'Rus dili' },
+    open: 'Burada oxunur', cover: 'Yalnız üz qabığı (müəllif hüququ bitməyib)', count: 'Həmin il arxivdə olan adların sayı', peak: (y, n) => `ən çoxu ${y}: ${n} ad`,
+    pages: (n) => `${n} səh.`,
+    ev: ['17 oktyabr manifesti, 1905', 'Cümhuriyyət, 1918', 'Sovet hakimiyyəti, 1920', 'Latın əlifbası, 1929', 'Kiril əlifbası, 1940'],
+    about1: 'Zolaqlar nəşrin çıxdığı bütün illəri yox, skanı əldə olan illəri göstərir: Azərbaycan Milli Kitabxanasının saytındakı nömrələr və Internet Archive-dəki «Qafqaz təqvimi». Boşluq o demək deyil ki, nəşr həmin il çıxmayıb.',
+    about2: 'Dolu zolaqlar müəllif hüququ bitmiş nəşrlərdir və arxivdə oxunur. Konturlu zolaqlar Sovet dövrünün nəşrləridir: arxivdə yalnız üz qabığı var, nömrələr Milli Kitabxananın saytındadır.' },
+  ru: { doc: 'Печать на ленте времени: газеты и журналы, 1846–1946 · Azad Bilik', title: 'Печать на ленте времени', crumb: '← Архив', all: 'Все',
+    lede: 'Газеты и журналы архива по годам. Каждая строка — одно название, каждая полоса — годы, которые есть в архиве. Цвет показывает язык и алфавит. Нажмите на полосу: издание откроется.',
+    cats: { arab: 'Азербайджанский, арабское письмо', latin: 'Азербайджанский, латиница', mixed: 'Азербайджанский, два алфавита или кириллица', ru: 'Русский' },
+    open: 'Читается здесь', cover: 'Только обложка (авторское право не истекло)', count: 'Число названий в архиве за год', peak: (y, n) => `больше всего в ${y}: ${n}`,
+    pages: (n) => `${n} с.`,
+    ev: ['Манифест 17 октября, 1905', 'Республика, 1918', 'Советская власть, 1920', 'Латиница, 1929', 'Кириллица, 1940'],
+    about1: 'Полосы показывают не все годы выхода издания, а годы, сканы которых доступны: номера на сайте Национальной библиотеки Азербайджана и «Кавказский календарь» в Internet Archive. Пробел не значит, что издание в этот год не выходило.',
+    about2: 'Сплошные полосы — издания, вышедшие из-под авторского права: они читаются в архиве. Контурные — издания советского времени: в архиве только обложка, номера — на сайте Национальной библиотеки.' },
+  en: { doc: 'The press on a timeline: newspapers and journals, 1846–1946 · Azad Bilik', title: 'The press on a timeline', crumb: '← Archive', all: 'All',
+    lede: 'The archive’s newspapers and journals, year by year. Each row is a title and each bar the years the archive holds. Colour shows language and script. Select a bar to open the publication.',
+    cats: { arab: 'Azerbaijani, Arabic script', latin: 'Azerbaijani, Latin script', mixed: 'Azerbaijani, two scripts or Cyrillic', ru: 'Russian' },
+    open: 'Readable here', cover: 'Cover only (still in copyright)', count: 'Titles the archive holds for the year', peak: (y, n) => `most in ${y}: ${n}`,
+    pages: (n) => `${n} pp.`,
+    ev: ['October Manifesto, 1905', 'Republic, 1918', 'Soviet rule, 1920', 'Latin script, 1929', 'Cyrillic script, 1940'],
+    about1: 'The bars show the years for which scans exist, not every year a title appeared: the issues on the site of the National Library of Azerbaijan, and the Caucasus Calendar on the Internet Archive. A gap does not mean the title was not published that year.',
+    about2: 'Solid bars are publications out of copyright, readable in the archive. Outlined bars are Soviet-era publications: the archive has only a cover, and the issues are on the National Library’s site.' },
+};
+const LANGS = {
+  ru: { az: 'rus', ru: 'русский', en: 'Russian' }, az: { az: 'Azərbaycan', ru: 'азербайджанский', en: 'Azerbaijani' },
+  'az (ərəb əlifbası)': { az: 'Azərbaycan (ərəb əlifbası)', ru: 'азербайджанский (арабское письмо)', en: 'Azerbaijani (Arabic script)' },
+  'az (latın əlifbası)': { az: 'Azərbaycan (latın əlifbası)', ru: 'азербайджанский (латиница)', en: 'Azerbaijani (Latin script)' },
+};
+const EVENTS = [1905.8, 1918.4, 1920.33, 1929, 1940];
+const CATS = ['arab', 'latin', 'mixed', 'ru'];
+const t = (k) => T[lang][k];
+const loc = (v) => v == null ? '' : typeof v === 'string' ? v : (v[lang] ?? v.az ?? '');
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+let items, rows, cat = new URLSearchParams(location.search).get('c');
+if (!CATS.includes(cat)) cat = 'all';
+
+const catOf = (l) => l.startsWith('ru') ? 'ru' : l.startsWith('az (ərəb əlifbası)') ? 'arab' : l.startsWith('az (latın əlifbası)') ? 'latin' : 'mixed';
+const nameOf = (s) => (s.match(/«(.+?)»/) || [, s.replace(/,?\s*(for |на )?\d{4}.*$/, '')])[1];
+const langLine = (it) => (it.lang || '').split(', ').map((x) => LANGS[x] ? LANGS[x][lang] : x).join(', ');
+
+// A title's rows: the items of one name, split where more than twenty years lie between them
+// (the «Əkinçi» of 1875 and of 1918 are two newspapers), and at the items NEW names: a new publication
+// under an old name, as its note in the catalogue says
+const NEW = ['ekinci-1921-1924', 'mekteb-1925'];
+function model(all) {
+  const groups = new Map();
+  for (const it of all.filter((x) => x.c === 'dovri')) {
+    // the years in the id are the years the title names (a Caucasus Calendar "for 1911" was printed in 1910)
+    const m = it.id.match(/-(\d{4})(?:-(\d{4}))?(?:-\d{1,2})*$/);
+    const ys = m ? [m[1], m[2] ?? m[1]].map(Number) : (loc(it.date).match(/\d{4}/g) || []).map(Number);
+    if (!ys.length) continue;
+    it.y0 = Math.min(...ys); it.y1 = Math.max(...ys);
+    // years named in the note ("1928: 4, 1929: 23" or "1912 № 10") are the ones held; otherwise the whole span
+    const held = [...new Set((it.note?.az.match(/\d{4}(?=: \d| №)/g) || []).map(Number))].filter((y) => y >= it.y0 && y <= it.y1);
+    it.years = held.length ? held : Array.from({ length: it.y1 - it.y0 + 1 }, (_, k) => it.y0 + k);
+    it.cat = catOf(it.lang || '');
+    const key = it.id.replace(/(-\d+)+$/, '');
+    (groups.get(key) ?? groups.set(key, []).get(key)).push(it);
+  }
+  const out = [];
+  for (const list of groups.values()) {
+    list.sort((a, b) => a.y0 - b.y0 || a.id.localeCompare(b.id, 'en', { numeric: true }));
+    let cur = null;
+    for (const it of list) {
+      if (!cur || it.y0 - cur.y1 > 20 || NEW.includes(it.id)) out.push(cur = { items: [], y0: it.y0, y1: it.y1 });
+      cur.items.push(it); cur.y1 = Math.max(cur.y1, it.y1);
+    }
+  }
+  for (const r of out) {
+    // several items in one year (the monthly issues of 1945–46) share that year's width
+    const by = new Map();
+    for (const it of r.items) for (const y of it.years) (by.get(y) ?? by.set(y, []).get(y)).push(it);
+    r.segs = []; r.by = by;
+    for (const [y, its] of [...by].sort((a, b) => a[0] - b[0])) its.forEach((it, k) => {
+      const a = y + k / its.length, b = y + (k + 1) / its.length;
+      const last = r.segs[r.segs.length - 1];
+      if (last && last.it === it && Math.abs(last.b - a) < 1e-9) last.b = b; else r.segs.push({ it, a, b });
+    });
+    r.cats = new Set(r.items.map((it) => it.cat));
+  }
+  return out.sort((a, b) => a.y0 - b.y0 || a.items[0].id.localeCompare(b.items[0].id));
+}
+
+function draw() {
+  const shown = rows.filter((r) => cat === 'all' || r.cats.has(cat));
+  const D0 = Math.floor(Math.min(...rows.map((r) => r.y0)) / 5) * 5, D1 = Math.ceil((Math.max(...rows.map((r) => r.y1)) + 4) / 5) * 5;
+  const x = (y) => ((y - D0) / (D1 - D0) * 100).toFixed(3) + '%';
+  const w = (a, b) => ((b - a) / (D1 - D0) * 100).toFixed(3) + '%';
+  const q = lang === 'az' ? '' : `&lang=${lang}`;
+
+  document.getElementById('chips').innerHTML = [['all', t('all'), rows.length]].concat(CATS.map((c) => [c, t('cats')[c], rows.filter((r) => r.cats.has(c)).length]))
+    .map(([id, name, n]) => `<button type="button" data-c="${id}" aria-pressed="${cat === id}">${id === 'all' ? '' : `<i class="c-${id}"></i>`}${esc(name)}<small>${n}</small></button>`).join('');
+  document.getElementById('key').innerHTML = `<span><i></i>${esc(t('open'))}</span><span><i class="cover"></i>${esc(t('cover'))}</span>`;
+
+  // titles held per year, by language and script
+  const per = new Map();
+  for (const r of shown) for (const [y, its] of r.by) { const c = cat === 'all' ? its[0].cat : cat; if (cat !== 'all' && !its.some((i) => i.cat === cat)) continue; const o = per.get(y) ?? per.set(y, {}).get(y); o[c] = (o[c] || 0) + 1; }
+  const tot = (o) => CATS.reduce((s, c) => s + (o[c] || 0), 0);
+  const max = Math.max(1, ...[...per.values()].map(tot));
+  const peak = [...per].sort((a, b) => tot(b[1]) - tot(a[1]) || a[0] - b[0])[0];
+  const cols = [...per].map(([y, o]) => `<span class="col" style="left:${x(y)};width:calc(${w(y, y + 1)} - 1px);height:${(tot(o) / max * 100).toFixed(1)}%">` +
+    CATS.filter((c) => o[c]).map((c) => `<i class="c-${c}" style="flex:${o[c]}"></i>`).join('') + `</span>`).join('');
+
+  const ticks = []; for (let y = D0; y <= D1; y += 10) ticks.push(y);
+  const axis = (cls) => `<div class="line axis ${cls}"><span class="name"></span><div class="track">${ticks.map((y) => `<span style="left:${x(y)}">${y}</span>`).join('')}</div></div>`;
+  const body = shown.map((r) => {
+    const name = nameOf(r.items[0][lang] || r.items[0].az);
+    const span = r.y0 === r.y1 ? r.y0 : `${r.y0}–${r.y1}`;
+    return `<div class="line row"><span class="name" title="${esc(name)}, ${span}">${esc(name)}</span><div class="track">` +
+      r.segs.filter((s) => cat === 'all' || s.it.cat === cat).map((s) =>
+        `<a class="seg c-${s.it.cat}${s.it.rights === 'cover' ? ' cover' : ''}" href="../?i=${s.it.id}${q}" data-id="${s.it.id}" style="left:${x(s.a)};width:${w(s.a, s.b)}" aria-label="${esc(s.it[lang] || s.it.az)}"></a>`).join('') +
+      `</div></div>`;
+  }).join('');
+
+  document.getElementById('chart').innerHTML =
+    `<div class="line events"><span class="name"></span><div class="track">${EVENTS.map((e, i) => `<span${i === 2 ? ' class="low"' : i === 3 ? ' class="low2"' : ''} style="left:${x(e)}">${esc(t('ev')[i])}</span>`).join('')}</div></div>` +
+    `<div class="line sum"><span class="name">${esc(t('count'))}${peak ? `<br>${esc(t('peak')(peak[0], tot(peak[1])))}` : ''}</span><div class="track">${cols}</div></div>` +
+    axis('') + `<div class="rows">${body}</div>` + axis('foot') +
+    `<div class="grid" aria-hidden="true">${ticks.map((y) => `<i style="left:${x(y)}"></i>`).join('')}${EVENTS.map((e) => `<i class="ev" style="left:${x(e)}"></i>`).join('')}</div>`;
+}
+
+// What a bar is, beside the pointer or the focused bar
+const tip = document.getElementById('tip');
+function showTip(a) {
+  const it = items.find((i) => i.id === a.dataset.id); if (!it) return;
+  tip.innerHTML = `<b>${esc(it[lang] || it.az)}</b><span>${esc([loc(it.place), langLine(it), it.total > 1 ? t('pages')(it.total) : ''].filter(Boolean).join(' · '))}</span><span>${esc(t(it.rights === 'cover' ? 'cover' : 'open'))}</span>`;
+  tip.hidden = false;
+  const r = a.getBoundingClientRect(), b = tip.getBoundingClientRect();
+  tip.style.left = Math.max(8, Math.min(innerWidth - b.width - 8, r.left)) + 'px';
+  tip.style.top = (r.top - b.height - 8 < 8 ? r.bottom + 8 : r.top - b.height - 8) + 'px';
+}
+const chart = document.getElementById('chart');
+chart.addEventListener('pointerover', (e) => { const a = e.target.closest('.seg'); if (a) showTip(a); else tip.hidden = true; });
+chart.addEventListener('pointerleave', () => { tip.hidden = true; });
+chart.addEventListener('focusin', (e) => { const a = e.target.closest('.seg'); if (a) showTip(a); });
+chart.addEventListener('focusout', () => { tip.hidden = true; });
+addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t('doc');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('main [data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
+  if (rows) draw();
+}
+document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+  const q = new URLSearchParams(location.search); if (lang === 'az') q.delete('lang'); else q.set('lang', lang); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  applyLang();
+}));
+document.getElementById('chips').onclick = (e) => {
+  const b = e.target.closest('[data-c]'); if (!b) return;
+  cat = b.dataset.c;
+  const q = new URLSearchParams(location.search); if (cat === 'all') q.delete('c'); else q.set('c', cat); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  draw();
+};
+applyLang();
+fetch('../data/items.json').then((r) => r.json()).then((d) => { items = d.items; rows = model(items); draw(); });
+})();
+</script>
+</body>
+</html>

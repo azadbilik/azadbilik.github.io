@@ -9,6 +9,23 @@
 | `scripts/build.mjs` | Reads the kitabxana.az library database and the glossary's dictionary, writes `data/vocab.json` |
 | `og.png` | Share card, a screenshot of the page |
 
+## A word through the centuries: `zaman/`
+
+[azadbilik.org/soz/zaman](https://azadbilik.org/soz/zaman/): type up to four words and see how often the library's Azerbaijani texts use each, per million words, in nine periods (a century each up to the eighteenth, half-centuries after 1800).
+
+| File | What |
+|---|---|
+| `zaman/index.html` | The page (az, ru, en), script inline |
+| `zaman/data/meta.json` | The periods with their words, works and authors; what was left out |
+| `zaman/data/<xx>.txt` | Counts for the forms that begin with two letters (the file is named by their code points): a form, a tab, its count in each period, nothing for none |
+| `scripts/words.mjs` | Builds `zaman/data/` from the library database, as `build.mjs` does: `KITABXANA_REPO=~/irs-az node scripts/words.mjs` |
+
+- **Texts:** every visible work written in Azerbaijani (Latin script) with a body of its own, all genres; translations and folk literature (undated) are left out. Unlike the vocabulary ranking, this includes authors still in copyright: only counts leave the database.
+- **Period:** the work's year when the library has one inside the author's life (an edition's year is not taken), or else the middle of the author's life (born + 35 or died − 20 when one year is known), or else the library's century when it names one of the periods. Works that cannot be placed are left out (`left` in `meta.json`).
+- **Forms:** the same tokens as above, with one key for spellings of one form (`mə’na` = `məna`, `kâr` = `kar`). Forms found fewer than 5 times in all are dropped, which also drops rare old forms.
+- **The page** adds up every form that begins with the word typed (and, for a final q or k, with ğ or y), or the exact form only. Prefix matching catches other words too, so the forms counted are listed. A point with fewer than five uses is drawn hollow.
+- The early periods are small (70–380 thousand words, a handful of authors each): differences there are weak evidence.
+
 ## Rebuilding
 
 ```bash

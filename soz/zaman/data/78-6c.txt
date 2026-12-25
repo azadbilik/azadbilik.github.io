@@ -1,0 +1,5 @@
+xleb	,,,,,,1,1,5
+xlestakov	,,,,,,,7,1
+xlestakovu	,,,,,,1,5,
+xlestakovun	,,,,,,,4,1
+xlor	,,,,,,,,20

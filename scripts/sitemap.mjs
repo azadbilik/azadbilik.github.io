@@ -58,6 +58,6 @@ ${SECTIONS.map((s) => `## ${s[0]}\n\n${urls.filter((u) => inSection(u) === s).ma
 
 ## Layihə
 
-${urls.filter((u) => u !== home && !inSection(u) && !/\/sexsler\/./.test(u.loc)).map(line).join('\n')}
+${urls.filter((u) => u !== home && !inSection(u) && !/\/sexsler\/(?!zaman\/)./.test(u.loc)).map(line).join('\n')}
 `);
 console.log(`sitemap.xml, llms.txt: ${urls.length} pages`);

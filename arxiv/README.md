@@ -34,5 +34,8 @@ Scans live outside the repo, in `~/kitabxana-scans` (`SCANS=` to change). `data/
 
 It writes `img/<id>/<n>.webp` (2000 px) and `t.webp`, and `data/items.json`. After adding items, rebuild the site search with `node scripts/search-index.mjs`.
 
+## Timeline
+`metbuat/` draws the periodicals (`"c": "dovri"`) of `data/items.json` year by year, with no build of its own: rows are grouped by the id without its years, and the years come from the id and, where the note lists them (`1928: 4, 1929: 23`), from the note. A new publication under an old name goes into `NEW` in the page's script.
+
 ## Large items
 The large items are marked `"ia": true` and get only a card here: the Nizami «Khamsa» lithographs (Tehran 1845, 1848), the «Shahnameh» (Tabriz 1858), the «Tazkira» (1594), the 1886 «Свод» and the 1897/1926 census volumes. Their pages go to the Internet Archive, uploaded with the owner's OK for each batch, and the cards will then embed its reader.

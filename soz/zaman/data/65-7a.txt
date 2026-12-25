@@ -1,0 +1,15 @@
+ez	19,,,,,4,1,1,1
+ezam	,,,,,5,,17,20
+ezamiyyə	,,,,,,,2,7
+ezamiyyət	,,,,,1,,7,24
+ezamiyyətdə	,,,,,1,,3,17
+ezamiyyətdən	,,,,,1,,3,21
+ezamiyyəti	,,,,,,,1,4
+ezamiyyətə	,,,,,1,,15,78
+ezaz	6,4,7,,1,,11,2,
+ezazü	1,,12,,,,,,
+ezber	5,,,,,,,,
+ezel	10,,,,,,,,
+ezelde	25,,,,,,,,
+ezelden	15,,,,,,,,
+ezop	,,,,,,,,9

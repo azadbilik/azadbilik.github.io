@@ -1,0 +1,14 @@
+ef	,,,,,,,2,16
+efendi	42,,,,,,,4,1
+efendim	,,,,,,,3,5
+effekt	,,,,,,,1,4
+effekti	,,,,,,,2,13
+effektini	,,,,,,,,5
+effektli	,,,,,,,2,77
+effektlə	,,,,,,,,5
+efir	,,,,,,,1,19
+efirdə	,,,,,,,1,47
+efirdən	,,,,,,,,10
+efirə	,,,,,,,,38
+efkar	4,,,,,,,1,
+efşan	6,,,,,,,,

@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Söz əsrlər boyu: bir söz nə vaxt çox işlənib · Azad Bilik</title>
+<meta name="description" content="Bir söz yazın və onun Azərbaycan ədəbiyyatında XIV əsrdən bu günədək nə qədər işləndiyinə baxın: kitabxana.az mətnlərində 20 milyon söz, doqquz dövr. Type a word and see how often Azerbaijani literature used it, from the 14th century to today: 20 million words of the kitabxana.az library in nine periods.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/soz/zaman/">
+<meta property="og:title" content="Söz əsrlər boyu · Azad Bilik">
+<meta property="og:description" content="Bir söz Azərbaycan ədəbiyyatında nə vaxt çox işlənib: XIV əsrdən bu günədək, 20 milyon söz üzrə.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  :root { color-scheme: light dark; --w0: var(--accent); --w1: var(--second); --w2: var(--third); --w3: var(--fifth); }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: currentColor; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 2.5rem var(--gutter, 1.5rem) 4rem; }
+  .crumb { font-size: .875rem; color: var(--muted); text-decoration: none; }
+  .crumb:hover { color: var(--ink); }
+  h1 { font: 400 clamp(2rem, 5vw, 3rem)/1.08 var(--serif); letter-spacing: -.01em; margin-top: .5rem; text-wrap: balance; }
+  .lede { max-width: 42rem; margin-top: .9rem; font-size: 1.0625rem; color: var(--muted); text-wrap: pretty; }
+  form { margin-top: 2rem; display: grid; gap: .9rem; }
+  .ask { display: flex; gap: .5rem; }
+  .ask input { flex: 1; min-width: 0; padding: .7rem .9rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--raised, transparent); color: var(--ink); font: 400 1.125rem var(--serif); }
+  .ask input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+  .ask button { padding: .7rem 1.25rem; border-radius: 4px; background: var(--ink); color: var(--paper); font-weight: 500; }
+  .hint { font-size: .875rem; color: var(--muted); }
+  .row { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: center; font-size: .875rem; }
+  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; padding: 2px; }
+  .seg button { padding: .35rem .75rem; border-radius: 3px; color: var(--muted); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .tries { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+  .tries span { color: var(--muted); margin-right: .25rem; }
+  .tries button { padding: .3rem .7rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--muted); }
+  .tries button:hover { color: var(--ink); border-color: var(--muted); }
+  .result { margin-top: 2.25rem; }
+  .key { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; font-size: .9375rem; }
+  .key span { display: inline-flex; align-items: center; gap: .45rem; }
+  .key i, td i { width: .7rem; height: .7rem; border-radius: 50%; display: inline-block; flex: none; }
+  .axis-h { margin-top: 1rem; font-size: .8125rem; color: var(--muted); }
+  #chart { margin-top: .35rem; }
+  #chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #chart text { font: 400 12px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+  #chart .grid { stroke: var(--rule); stroke-width: 1; }
+  #chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  #chart .dot { stroke-width: 2; }
+  #chart .dot.few { fill: var(--paper); }
+  #chart .period { fill: var(--ink); }
+  .none { margin-top: 1rem; padding: 1rem 1.25rem; border: 1px solid var(--rule); border-radius: 4px; color: var(--muted); }
+  .tablebox { margin-top: 1.5rem; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: .45rem .6rem; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+  th { font-weight: 500; color: var(--muted); vertical-align: bottom; }
+  th small { display: block; font-weight: 400; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; position: sticky; left: 0; background: var(--paper); }
+  td:first-child { font-weight: 500; }
+  td:first-child i { margin-right: .45rem; }
+  .cap { margin-top: .6rem; font-size: .8125rem; }
+  td small { display: block; color: var(--muted); }
+  tfoot td { color: var(--muted); border-bottom: 0; }
+  .forms { margin-top: 1.5rem; display: grid; gap: .6rem; font-size: .875rem; }
+  .forms p { color: var(--muted); max-width: 52rem; }
+  .forms b { color: var(--ink); font-weight: 500; }
+  .notes { margin-top: 3rem; max-width: 44rem; display: grid; gap: .8rem; font-size: .9375rem; color: var(--muted); }
+  .notes h2 { font: 400 1.375rem var(--serif); color: var(--ink); }
+  @media (max-width: 40rem) { .wrap { padding-top: 1.5rem; } .ask { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="hub-header"><!--pre--><a data-pre class="brand" href="/"> Azad Bilik </a><nav data-pre><a href="https://kitabxana.az"><span data-l="az">Kitabxana</span><span data-l="ru">Библиотека</span><span data-l="en">Library</span></a><div class="grp"><span><span data-l="az">Sənət</span><span data-l="ru">Искусство</span><span data-l="en">Art</span></span><div class="menu"><a href="/qalereya/"><span data-l="az">Qalereya</span><span data-l="ru">Галерея</span><span data-l="en">Gallery</span></a><a href="/qalereya/tarix/"><span data-l="az">İncəsənət tarixi</span><span data-l="ru">История искусства</span><span data-l="en">History of art</span></a><a href="/xalca/"><span data-l="az">Xalçalar</span><span data-l="ru">Ковры</span><span data-l="en">Carpets</span></a></div></div><div class="grp"><span><span data-l="az">Xəritələr</span><span data-l="ru">Карты</span><span data-l="en">Maps</span></span><div class="menu"><a href="/xeriteler/"><span data-l="az">Ədəbi xəritələr</span><span data-l="ru">Литературные карты</span><span data-l="en">Literary maps</span></a><a href="/atlas/"><span data-l="az">Atlas</span><span data-l="ru">Атлас</span><span data-l="en">Atlas</span></a><a href="/gezinti/"><span data-l="az">Gəzinti</span><span data-l="ru">Прогулки</span><span data-l="en">Walks</span></a></div></div><a href="/musiqi/"><span data-l="az">Musiqi</span><span data-l="ru">Музыка</span><span data-l="en">Music</span></a><div class="grp here"><span><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></span><div class="menu"><a href="/sebeke/"><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></a><a href="/soz/"><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></a><a href="/sexsler/"><span data-l="az">Şəxslər</span><span data-l="ru">Персоналии</span><span data-l="en">People</span></a></div></div><a href="/arxiv/"><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></a><div class="grp"><span><span data-l="az">Alətlər</span><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></span><div class="menu"><a href="/herfler/"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Restore letters</span></a><a href="/orfoqrafiya/"><span data-l="az">Orfoqrafiya lüğəti</span><span data-l="ru">Проверка орфографии</span><span data-l="en">Spell-checker</span></a><a href="/bagisla/"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарить текст</span><span data-l="en">Donate a text</span></a></div></div></nav><span data-pre class="langs"><span>AZ</span><span>RU</span><span>EN</span></span><!--/pre--></header>
+<script src="/shared/header.js"></script>
+
+<main class="wrap">
+  <a class="crumb" href="/soz/" data-keep-lang data-i18n="crumb">← Söz ehtiyatı</a>
+  <h1 data-i18n="title">Söz əsrlər boyu</h1>
+  <p class="lede" data-i18n="lede"></p>
+
+  <form id="form">
+    <div class="ask"><input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="hint"><button type="submit" data-i18n="go">Göstər</button></div>
+    <p class="hint" id="hint" data-i18n="hint"><!--pre--><span data-pre>Dördədək söz, vergüllə ayırın. Müqayisə üçün: «eşq, sevgi».</span><!--/pre--></p>
+    <div class="row">
+      <div class="seg" role="group" id="mode"><button type="button" data-m="forms" data-i18n="mForms"></button><button type="button" data-m="exact" data-i18n="mExact"></button></div>
+    </div>
+    <div class="tries" id="tries"><!--pre--><span data-pre> Sınayın: </span><span data-pre>eşq, sevgi, məhəbbət</span><span data-pre>vətən, millət, azadlıq</span><span data-pre>şah, xan, bəy</span><span data-pre>kitab, qəzet, məktəb</span><span data-pre>tanrı, allah, xuda</span><span data-pre>könül, ürək, qəlb</span><!--/pre--></div>
+  </form>
+
+  <section class="result" aria-live="polite">
+    <div class="key" id="key"><!--pre--><span data-pre> eşq </span><span data-pre> sevgi </span><span data-pre> məhəbbət </span><!--/pre--></div>
+    <p class="axis-h" data-i18n="axis"></p>
+    <div id="chart"></div>
+    <div class="tablebox" id="table"><!--pre--><table data-pre><thead><tr><th>Söz</th><th>XIV</th><th>XV</th><th>XVI</th><th>XVII</th><th>XVIII</th><th>1800–49</th><th>1850–99</th><th>1900–49</th><th>1950+</th></tr></thead><tbody><tr><td>eşq</td><td>1 475<small>266</small></td><td>3 810<small>397</small></td><td>3 153<small>1 204</small></td><td>1 855<small>204</small></td><td>1 890<small>135</small></td><td>1 266<small>417</small></td><td>1 212<small>1 031</small></td><td>656<small>4 156</small></td><td>375<small>4 526</small></td></tr><tr><td>sevgi</td><td>55<small>10</small></td><td>259<small>27</small></td><td>63<small>24</small></td><td>146<small>16</small></td><td>112<small>8</small></td><td>121<small>40</small></td><td>73<small>62</small></td><td>452<small>2 865</small></td><td>613<small>7 401</small></td></tr><tr><td>məhəbbət</td><td>44<small>8</small></td><td>211<small>22</small></td><td>406<small>155</small></td><td>364<small>40</small></td><td>294<small>21</small></td><td>401<small>132</small></td><td>435<small>370</small></td><td>512<small>3 246</small></td><td>450<small>5 434</small></td></tr></tbody></table><!--/pre--></div>
+    <p class="hint cap" id="cap"><!--pre--><span data-pre>Yuxarıda: hər milyon sözdə neçə dəfə. Aşağıda: cəmi neçə dəfə rast gəlinir.</span><!--/pre--></p>
+    <div class="forms" id="forms"><!--pre--><p data-pre><b>eşq</b>: 59 forma sayılıb. Ən çox işlənənləri: eşq 3 684 · eşqin 1 645 · eşqi 1 493 · eşqə 823 · eşqinə 804 · eşqində 402 · eşqim 372 · eşqini 305 · eşqilə 273 · eşqdən 251</p><p data-pre><b>sevgi</b>: 94 forma sayılıb. Ən çox işlənənləri: sevgi 3 460 · sevgilim 858 · sevgili 632 · sevgisi 512 · sevginin 509 · sevgidən 340 · sevgiyə 290 · sevgini 273 · sevgidir 243 · sevgim 232</p><p data-pre><b>məhəbbət</b>: 49 forma sayılıb. Ən çox işlənənləri: məhəbbət 3 881 · məhəbbəti 1 263 · məhəbbətin 798 · məhəbbətlə 715 · məhəbbətini 408 · məhəbbətdən 355 · məhəbbətim 316 · məhəbbətə 280 · məhəbbətinə 148 · məhəbbətindən 136</p><p data-pre>İçi boş nöqtə: bu dövrdə beşdən az rast gəlinir.</p><!--/pre--></div>
+  </section>
+
+  <section class="notes" id="notes"><!--pre--><h2 data-pre>Necə sayılıb</h2><p data-pre>Kitabxanadakı Azərbaycan dilində yazılmış bütün əsərlər oxunub: şeir, nəsr, pyes, məqalə, məktub; tərcümələr sayılmır. Cəmi 20 443 471 söz, 42 879 əsər.</p><p data-pre>Əsər yazıldığı ilə görə dövrə düşür; ili məlum deyilsə, müəllifin ömrünün ortasına görə. Müəllifin illəri də məlum deyilsə, kitabxanadakı əsrinə görə. Buna görə dövrlər təxminidir.</p><p data-pre>Rəqəm sözün dövrün hər milyon sözündə neçə dəfə işləndiyini göstərir, çünki dövrlərin mətni çox fərqlidir: XVIII əsrdən 71 min söz var, 1950-ci ildən sonradan 12 milyon. Köhnə dövrlərdə bir neçə müəllif bütün dövrü təmsil edir: orada kiçik fərqlərə etibar etməyin.</p><p data-pre>«Söz və şəkilçili formaları» sözlə başlayan bütün formaları sayır (eşq, eşqi, eşqdən); son q və k üçün ğ və y ilə olanları da (azadlıq, azadlığı). Bu, başqa sözləri də tuta bilər («at» yazsanız, «ata» da sayılar): cədvəlin altındakı siyahıya baxın.</p><p data-pre>Klassik mətnlər müasir əlifbaya köçürülmüş nəşrlərdəndir, yəni yazılış naşirlərindir. Mətnlərin bir hissəsi skanlardan oxunub və səhvləri ola bilər. Bütün kitabxanada beşdən az rast gəlinən formalar saxlanmayıb. Xalq yaradıcılığı tarixi bilinmədiyi üçün sayılmır.</p><!--/pre--></section>
+  <!--related--><nav class="related"><div class="related-h"><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></div><ul>
+    <li><a href="/soz/"><b><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></b><small><span data-l="az">Şair neçə söz işlədir?</span><span data-l="ru">Сколько слов у поэта?</span><span data-l="en">How many words does a poet use?</span></small></a></li>
+    <li><a href="/sexsler/zaman/"><b><span data-l="az">Kim kimin müasiri idi</span><span data-l="ru">Кто чей современник</span><span data-l="en">Who lived when</span></b><small><span data-l="az">Şairlərin, yazıçıların, musiqiçilərin ömürləri zaman xəttində</span><span data-l="ru">Жизни поэтов, писателей и музыкантов на ленте времени</span><span data-l="en">The lifetimes of poets, writers and musicians on a timeline</span></small></a></li>
+    <li><a href="/arxiv/metbuat/"><b><span data-l="az">Mətbuat zaman xəttində</span><span data-l="ru">Печать на ленте времени</span><span data-l="en">The press on a timeline</span></b><small><span data-l="az">Qəzet və jurnallar il-il, dil və əlifba üzrə</span><span data-l="ru">Газеты и журналы по годам, по языку и алфавиту</span><span data-l="en">Newspapers and journals year by year, by language and script</span></small></a></li>
+    <li><a href="/sebeke/qalaktika/"><b><span data-l="az">Ədəbiyyat qalaktikası</span><span data-l="ru">Галактика литературы</span><span data-l="en">The literature galaxy</span></b><small><span data-l="az">Kitabxanadakı hər əsər bir nöqtədir, mətni oxşar olanlar yan-yana</span><span data-l="ru">Каждое произведение библиотеки</span><span data-l="en">Every work in the library as one point, those that read alike side by side, coloured by century, author, genre or language</span></small></a></li>
+  </ul></nav><!--/related-->
+</main>
+
+<script>
+(() => {
+const LANGS = ['az', 'ru', 'en'];
+const params = new URLSearchParams(location.search);
+let lang = (() => { const q = params.get('lang'); if (LANGS.includes(q)) return q; try { const s = localStorage.getItem('lang'); if (LANGS.includes(s)) return s; } catch {} return 'az'; })();
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const MAX = 4, FEW = 5;   // words on one chart; a point under FEW uses is drawn hollow
+const TRIES = ['eşq, sevgi, məhəbbət', 'vətən, millət, azadlıq', 'şah, xan, bəy', 'kitab, qəzet, məktəb', 'tanrı, allah, xuda', 'könül, ürək, qəlb'];
+const P = {   // period labels: short for the axis, long for the table
+  xiv: [['XIV', 'XIV', '14th'], ['XIII–XIV əsrlər', 'XIII–XIV вв.', '13th–14th c.']], xv: [['XV', 'XV', '15th'], ['XV əsr', 'XV в.', '15th c.']],
+  xvi: [['XVI', 'XVI', '16th'], ['XVI əsr', 'XVI в.', '16th c.']], xvii: [['XVII', 'XVII', '17th'], ['XVII əsr', 'XVII в.', '17th c.']],
+  xviii: [['XVIII', 'XVIII', '18th'], ['XVIII əsr', 'XVIII в.', '18th c.']], xix1: [['1800–49', '1800–49', '1800–49'], ['1800–1849', '1800–1849', '1800–1849']],
+  xix2: [['1850–99', '1850–99', '1850–99'], ['1850–1899', '1850–1899', '1850–1899']], xx1: [['1900–49', '1900–49', '1900–49'], ['1900–1949', '1900–1949', '1900–1949']],
+  xx2: [['1950+', '1950+', '1950+'], ['1950-dən sonra', 'после 1950', 'since 1950']],
+};
+const LI = { az: 0, ru: 1, en: 2 };
+const T = {
+  az: { doc: 'Söz əsrlər boyu: bir söz nə vaxt çox işlənib · Azad Bilik', crumb: '← Söz ehtiyatı', title: 'Söz əsrlər boyu',
+    lede: (w) => `Bir söz yazın və onun Azərbaycan ədəbiyyatında nə vaxt çox, nə vaxt az işləndiyinə baxın: kitabxana.az kitabxanasının mətnlərində ${w} milyon söz, XIV əsrdən bu günədək doqquz dövrdə.`,
+    go: 'Göstər', hint: `Dördədək söz, vergüllə ayırın. Müqayisə üçün: «eşq, sevgi».`, mForms: 'Söz və şəkilçili formaları', mExact: 'Yalnız bu forma', tries: 'Sınayın:',
+    axis: 'Hər milyon sözdə neçə dəfə', word: 'Söz', all: 'Dövrün mətni, min söz', cap: 'Yuxarıda: hər milyon sözdə neçə dəfə. Aşağıda: cəmi neçə dəfə rast gəlinir.', mln: 'mln söz', thou: 'min söz', times: 'dəfə',
+    none: (w) => `«${w}» mətnlərdə ən azı beş dəfə rast gəlinmir.`, short: 'Ən azı iki hərf yazın.', loading: 'Yüklənir…', failed: 'Məlumat yüklənmədi. Bir az sonra yenidən cəhd edin.',
+    counted: (w, n) => `<b>${w}</b>: ${n} forma sayılıb. Ən çox işlənənləri:`, shortForms: (w) => `<b>${w}</b>: iki hərfli söz yalnız özü kimi sayılır.`, few: 'İçi boş nöqtə: bu dövrdə beşdən az rast gəlinir.',
+    notesH: 'Necə sayılıb', notes: (m) => [
+      `Kitabxanadakı Azərbaycan dilində yazılmış bütün əsərlər oxunub: şeir, nəsr, pyes, məqalə, məktub; tərcümələr sayılmır. Cəmi ${m.total} söz, ${m.works} əsər.`,
+      `Əsər yazıldığı ilə görə dövrə düşür; ili məlum deyilsə, müəllifin ömrünün ortasına görə. Müəllifin illəri də məlum deyilsə, kitabxanadakı əsrinə görə. Buna görə dövrlər təxminidir.`,
+      `Rəqəm sözün dövrün hər milyon sözündə neçə dəfə işləndiyini göstərir, çünki dövrlərin mətni çox fərqlidir: XVIII əsrdən ${m.small} min söz var, 1950-ci ildən sonradan ${m.big} milyon. Köhnə dövrlərdə bir neçə müəllif bütün dövrü təmsil edir: orada kiçik fərqlərə etibar etməyin.`,
+      `«Söz və şəkilçili formaları» sözlə başlayan bütün formaları sayır (eşq, eşqi, eşqdən); son q və k üçün ğ və y ilə olanları da (azadlıq, azadlığı). Bu, başqa sözləri də tuta bilər («at» yazsanız, «ata» da sayılar): cədvəlin altındakı siyahıya baxın.`,
+      `Klassik mətnlər müasir əlifbaya köçürülmüş nəşrlərdəndir, yəni yazılış naşirlərindir. Mətnlərin bir hissəsi skanlardan oxunub və səhvləri ola bilər. Bütün kitabxanada beşdən az rast gəlinən formalar saxlanmayıb. Xalq yaradıcılığı tarixi bilinmədiyi üçün sayılmır.`] },
+  ru: { doc: 'Слово сквозь века: когда слово было в ходу · Azad Bilik', crumb: '← Словарный запас', title: 'Слово сквозь века',
+    lede: (w) => `Введите слово и посмотрите, когда азербайджанская литература пользовалась им чаще, а когда реже: ${w} миллионов слов в текстах библиотеки kitabxana.az, девять периодов с XIV века до наших дней.`,
+    go: 'Показать', hint: `До четырёх слов через запятую, по-азербайджански. Для сравнения: «eşq, sevgi».`, mForms: 'Слово и его формы с окончаниями', mExact: 'Только эта форма', tries: 'Попробуйте:',
+    axis: 'Сколько раз на миллион слов', word: 'Слово', all: 'Текст периода, тыс. слов', cap: 'Сверху: сколько раз на миллион слов. Снизу: сколько раз встречается всего.', mln: 'млн слов', thou: 'тыс. слов', times: 'раз',
+    none: (w) => `«${w}» не встречается в текстах хотя бы пять раз.`, short: 'Введите хотя бы две буквы.', loading: 'Загрузка…', failed: 'Данные не загрузились. Попробуйте чуть позже.',
+    counted: (w, n) => `<b>${w}</b>: посчитано форм — ${n}. Самые частые:`, shortForms: (w) => `<b>${w}</b>: слово из двух букв считается только как есть.`, few: 'Пустая точка: в этом периоде меньше пяти раз.',
+    notesH: 'Как посчитано', notes: (m) => [
+      `Прочитаны все произведения библиотеки, написанные по-азербайджански: стихи, проза, пьесы, статьи, письма; переводы не считаются. Всего ${m.total} слов, ${m.works} произведений.`,
+      `Произведение попадает в период по году написания; если год неизвестен, по середине жизни автора. Если неизвестны и годы автора, по его веку в библиотеке. Поэтому периоды приблизительны.`,
+      `Число показывает, сколько раз слово встречается на миллион слов периода, потому что объём текста очень разный: от XVIII века есть ${m.small} тыс. слов, после 1950 года — ${m.big} млн. В ранних периодах несколько авторов представляют весь период: небольшим различиям там доверять не стоит.`,
+      `«Слово и его формы» считает все формы, которые начинаются с этого слова (eşq, eşqi, eşqdən), а для конечных q и k — и формы с ğ и y (azadlıq, azadlığı). Так могут попасть и другие слова (на «at» посчитается и «ata»): смотрите список под таблицей.`,
+      `Классические тексты взяты из изданий, переложенных на современный алфавит, то есть написание принадлежит издателям. Часть текстов прочитана со сканов и может содержать ошибки. Формы, которые встречаются во всей библиотеке меньше пяти раз, не сохранены. Фольклор не считается: его нельзя датировать.`] },
+  en: { doc: 'A word through the centuries · Azad Bilik', crumb: '← Poets’ vocabulary', title: 'A word through the centuries',
+    lede: (w) => `Type a word and see when Azerbaijani literature used it more and when less: ${w} million words in the texts of the kitabxana.az library, in nine periods from the 14th century to today.`,
+    go: 'Show', hint: `Up to four words, comma-separated, in Azerbaijani. To compare: «eşq, sevgi».`, mForms: 'The word and its suffixed forms', mExact: 'This form only', tries: 'Try:',
+    axis: 'Uses per million words', word: 'Word', all: 'Text of the period, k words', cap: 'Above: uses per million words. Below: how many times it is found in all.', mln: 'm words', thou: 'k words', times: 'times',
+    none: (w) => `«${w}» is not found in the texts at least five times.`, short: 'Type at least two letters.', loading: 'Loading…', failed: 'The data did not load. Try again in a moment.',
+    counted: (w, n) => `<b>${w}</b>: ${n} forms counted. The most used:`, shortForms: (w) => `<b>${w}</b>: a two-letter word is counted only as it is.`, few: 'A hollow point: fewer than five uses in that period.',
+    notesH: 'How it is counted', notes: (m) => [
+      `Every work in the library written in Azerbaijani was read: verse, prose, plays, essays, letters; translations are not counted. ${m.total} words in all, ${m.works} works.`,
+      `A work falls in a period by the year it was written; when that is unknown, by the middle of its author's life. When the author's years are unknown too, by the century the library gives. So the periods are approximate.`,
+      `The figure is how many times the word occurs in each million words of the period, because the periods differ greatly in size: there are ${m.small} thousand words from the 18th century and ${m.big} million from after 1950. In the early periods a few authors stand for the whole period: do not trust small differences there.`,
+      `«The word and its suffixed forms» counts every form that begins with the word (eşq, eşqi, eşqdən), and for a final q or k the forms with ğ and y as well (azadlıq, azadlığı). This can catch other words too (typing «at» also counts «ata»): see the list under the table.`,
+      `The classical texts come from editions transcribed into the modern alphabet, so the spelling is the editors'. Part of the texts was read from scans and may have slips. Forms found fewer than five times in the whole library were not kept. Folk literature is not counted, as it cannot be dated.`] },
+};
+const t = (k) => T[lang][k];
+const nf = (o) => new Intl.NumberFormat(lang === 'en' ? 'en-GB' : 'ru-RU', o);
+const per = (v) => v === 0 ? '0' : nf({ maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
+
+// The same key as the build: «mə’na» and «məna» are one form
+const key = (w) => w.normalize('NFC').toLocaleLowerCase('az').replace(/[ʼ'`ʻ‘′’]/g, '').replace(/[âä]/g, 'a').replace(/[îï]/g, 'i').replace(/û/g, 'u').replace(/[éèë]/g, 'e').replace(/[^a-zçəğıöşü]/g, '');
+let meta = null, mode = params.get('m') === 'exact' ? 'exact' : 'forms', rows = [], state = '';
+const shards = new Map();
+const shard = (two) => {
+  if (!shards.has(two)) shards.set(two, fetch(`data/${[...two].map((c) => c.codePointAt(0).toString(16)).join('-')}.txt`)
+    .then((r) => r.ok ? r.text() : '').then((text) => text ? text.split('\n').map((l) => { const [w, c] = l.split('\t'); return [w, c.split(',').map(Number)]; }) : []));
+  return shards.get(two);
+};
+async function count(word) {
+  const lines = await shard([...word].slice(0, 2).join(''));
+  const n = meta.periods.length, sum = new Array(n).fill(0);
+  const wide = mode === 'forms' && word.length > 2;
+  // a final q or k softens before a vowel: azadlıq → azadlığı, ürək → ürəyi
+  const soft = wide && /[qk]$/.test(word) ? word.slice(0, -1) + (word.endsWith('q') ? 'ğ' : 'y') : null;
+  const forms = lines.filter(([w]) => wide ? w.startsWith(word) || (soft && w.startsWith(soft)) : w === word);
+  for (const [, c] of forms) for (let i = 0; i < n; i++) sum[i] += c[i] || 0;
+  return { word, wide, sum, forms: forms.map(([w, c]) => [w, c.reduce((a, b) => a + b, 0)]).sort((a, b) => b[1] - a[1]) };
+}
+
+function chart() {
+  const el = document.getElementById('chart');
+  const shown = rows.filter((r) => r.forms.length);
+  if (!shown.length) { el.innerHTML = ''; return; }
+  const W = Math.max(320, el.clientWidth), narrow = W < 560, H = narrow ? 300 : 380;
+  const m = { t: 12, r: 16, b: narrow ? 58 : 46, l: 44 }, n = meta.periods.length;
+  const rate = (r, i) => r.sum[i] / meta.periods[i].words * 1e6;
+  const top = Math.max(...shown.flatMap((r) => r.sum.map((_, i) => rate(r, i))), 1);
+  const step = (() => { const raw = top / 4, p = 10 ** Math.floor(Math.log10(raw)); return [1, 2, 5, 10].map((k) => k * p).find((s) => s >= raw); })();
+  const max = Math.ceil(top / step) * step;
+  const x = (i) => m.l + (W - m.l - m.r) * (i + .5) / n, y = (v) => m.t + (H - m.t - m.b) * (1 - v / max);
+  let s = '';
+  for (let v = 0; v <= max + 1e-9; v += step) s += `<line class="grid" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${per(v)}</text>`;
+  meta.periods.forEach((p, i) => {
+    const lab = P[p.id][0][LI[lang]];
+    s += narrow ? `<text class="period" transform="translate(${x(i) + 4},${H - m.b + 14}) rotate(-45)" text-anchor="end">${lab}</text>` : `<text class="period" x="${x(i)}" y="${H - m.b + 20}" text-anchor="middle">${lab}</text><text x="${x(i)}" y="${H - m.b + 36}" text-anchor="middle">${size(p.words)}</text>`;
+  });
+  shown.forEach((r) => {
+    const c = `var(--w${rows.indexOf(r)})`;
+    s += `<path class="line" stroke="${c}" d="${r.sum.map((_, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(rate(r, i)).toFixed(1)}`).join('')}"/>`;
+    r.sum.forEach((k, i) => { s += `<circle class="dot${k < FEW ? ' few' : ''}" cx="${x(i).toFixed(1)}" cy="${y(rate(r, i)).toFixed(1)}" r="4" stroke="${c}" ${k < FEW ? '' : `fill="${c}"`}><title>${esc(r.word)} · ${P[meta.periods[i].id][1][LI[lang]]}: ${per(rate(r, i))} (${nf().format(k)} ${t('times')})</title></circle>`; });
+  });
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(t('axis'))}: ${esc(shown.map((r) => r.word).join(', '))}">${s}</svg>`;
+}
+const size = (w) => w >= 1e6 ? `${nf({ maximumFractionDigits: 1 }).format(w / 1e6)} ${t('mln')}` : `${nf().format(Math.round(w / 1e3))} ${t('thou')}`;
+function draw() {
+  if (!meta) return;
+  const shown = rows.filter((r) => r.forms.length), missing = rows.filter((r) => !r.forms.length);
+  document.getElementById('key').innerHTML = shown.map((r) => `<span><i style="background:var(--w${rows.indexOf(r)})"></i>${esc(r.word)}</span>`).join('');
+  document.querySelector('.axis-h').hidden = !shown.length;
+  chart();
+  const rate = (r, i) => r.sum[i] / meta.periods[i].words * 1e6;
+  document.getElementById('table').innerHTML = (state ? `<p class="none">${esc(t(state))}</p>` : '') + missing.map((r) => `<p class="none">${esc(t('none')(r.word))}</p>`).join('') + (shown.length ? `<table><thead><tr><th>${t('word')}</th>${meta.periods.map((p) => `<th title="${P[p.id][1][LI[lang]]}">${P[p.id][0][LI[lang]]}</th>`).join('')}</tr></thead><tbody>${shown.map((r) =>
+    `<tr><td><i style="background:var(--w${rows.indexOf(r)})"></i>${esc(r.word)}</td>${r.sum.map((k, i) => `<td>${per(rate(r, i))}<small>${nf().format(k)}</small></td>`).join('')}</tr>`).join('')}</tbody><tfoot><tr><td>${t('all')}</td>${meta.periods.map((p) => `<td>${nf().format(Math.round(p.words / 1e3))}</td>`).join('')}</tr></tfoot></table>` : '');
+  document.getElementById('cap').textContent = shown.length ? t('cap') : '';
+  document.getElementById('forms').innerHTML = shown.length ? shown.map((r) => r.wide ? `<p>${t('counted')(esc(r.word), nf().format(r.forms.length))} ${r.forms.slice(0, 10).map(([w, k]) => `${esc(w)} ${nf().format(k)}`).join(' · ')}</p>` : mode === 'forms' ? `<p>${t('shortForms')(esc(r.word))}</p>` : '').join('') + `<p>${t('few')}</p>` : '';
+}
+async function run(keep) {
+  const words = [...new Set(document.getElementById('q').value.split(/[,;]+/).map(key).filter((w) => w.length > 1))].slice(0, MAX);
+  const q = new URLSearchParams(location.search);
+  if (words.length) q.set('q', words.join(',')); else q.delete('q');
+  if (mode === 'exact') q.set('m', 'exact'); else q.delete('m');
+  if (lang === 'az') q.delete('lang'); else q.set('lang', lang);
+  if (!keep) history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  if (!words.length) { rows = []; state = 'short'; draw(); return; }
+  state = 'loading'; draw();
+  try { rows = await Promise.all(words.map(count)); state = ''; } catch { rows = []; state = 'failed'; }
+  draw();
+}
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t('doc');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('main [data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
+  document.querySelectorAll('#mode button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.m === mode));
+  document.getElementById('tries').innerHTML = `<span>${t('tries')}</span>` + TRIES.map((w) => `<button type="button">${esc(w)}</button>`).join('');
+  if (meta) {
+    const total = meta.periods.reduce((a, p) => a + p.words, 0);
+    document.querySelector('.lede').textContent = t('lede')(Math.round(total / 1e6));
+    document.getElementById('notes').innerHTML = `<h2>${t('notesH')}</h2>` + t('notes')({ total: nf().format(total), works: nf().format(meta.periods.reduce((a, p) => a + p.works, 0)),
+      small: Math.round(meta.periods.find((p) => p.id === 'xviii').words / 1e3), big: Math.round(meta.periods.at(-1).words / 1e6) }).map((p) => `<p>${p}</p>`).join('');
+  }
+  draw();
+}
+document.getElementById('form').onsubmit = (e) => { e.preventDefault(); run(); };
+document.getElementById('mode').onclick = (e) => { const b = e.target.closest('[data-m]'); if (!b) return; mode = b.dataset.m; applyLang(); run(); };
+document.getElementById('tries').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; document.getElementById('q').value = b.textContent; run(); };
+document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+  const q = new URLSearchParams(location.search); if (lang === 'az') q.delete('lang'); else q.set('lang', lang); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  applyLang();
+}));
+let wait; addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(chart, 120); });
+addEventListener('themechange', () => setTimeout(chart));
+
+document.getElementById('q').value = (params.get('q') || TRIES[0]).replace(/,\s*/g, ', ');
+applyLang();
+fetch('data/meta.json').then((r) => r.json()).then((m) => { meta = m; applyLang(); run(true); }).catch(() => { state = 'failed'; meta = { periods: [] }; draw(); });
+})();
+</script>
+</body>
+</html>

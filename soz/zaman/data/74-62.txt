@@ -1,0 +1,6 @@
+tb	,,,,,,,,15
+tbilisi	,,,,,,,17,30
+tbilisidə	,,,,,,,19,10
+tbilisidən	,,,,,,,5,4
+tbilisili	,,,,,,,8,
+tbilisiyə	,,,,,,,20,9

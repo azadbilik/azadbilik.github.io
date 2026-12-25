@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Kim kimin müasiri idi: ömürlər zaman xəttində · Azad Bilik</title>
+<meta name="description" content="Azərbaycan şairləri, yazıçıları, aşıqları, xanəndələri və bəstəkarlarının ömürləri bir zaman xəttində, Qətran Təbrizidən bu günədək: kim kimin müasiri idi. The lifetimes of Azerbaijani poets, writers, ashiks, singers and composers on one timeline: who lived at the same time as whom.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/sexsler/zaman/">
+<meta property="og:title" content="Kim kimin müasiri idi · Azad Bilik">
+<meta property="og:description" content="Şairlərin, yazıçıların, musiqiçilərin ömürləri bir zaman xəttində: XI əsrdən bu günədək.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  :root { color-scheme: light dark; --lane: 1.375rem; --poet: var(--accent); --prose: var(--second); --ashik: var(--third); --voice: var(--fourth); --composer: var(--fifth); --none: var(--muted); }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: currentColor; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+  .wrap { max-width: 80rem; margin: 0 auto; padding: 0 var(--gutter); }
+
+  .lead { padding-block: 2rem 1.25rem; max-width: 46rem; }
+  .crumb { font-size: .875rem; color: var(--muted); }
+  h1 { margin-top: .5rem; font: 400 clamp(2.25rem, 5vw, 3.25rem)/1.05 var(--serif); letter-spacing: -.01em; }
+  .lede { margin-top: .75rem; color: var(--muted); font-size: 1.0625rem; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; padding-block: .5rem .75rem; }
+  .chips button { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .85rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .875rem; color: var(--muted); }
+  .chips button:hover { color: var(--ink); border-color: var(--muted); }
+  .chips button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .chips i { width: .7rem; height: .7rem; border-radius: 2px; background: var(--c); }
+  .chips small { font-size: .75rem; opacity: .7; font-variant-numeric: tabular-nums; }
+  .eras { padding-block: 0 1rem; }
+  .eras span { align-self: center; font-size: .875rem; color: var(--muted); }
+
+  /* The chart is a sheet wider and taller than its window: it pans both ways, the years stay on top */
+  .scroll { position: relative; height: min(78dvh, 46rem); overflow: auto; border: 1px solid var(--rule); border-radius: 4px; background: var(--raised); overscroll-behavior-x: contain; }
+  .sheet { position: relative; }
+  .axis { position: sticky; top: 0; z-index: 3; height: 2rem; background: var(--raised); border-bottom: 1px solid var(--rule); font-size: .8125rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .axis span { position: absolute; top: .4rem; padding-left: .4rem; }
+  .axis b { position: absolute; top: .25rem; z-index: 1; padding: .1rem .5rem; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 400; white-space: nowrap; transform: translateX(-50%); }
+  .grid i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule); }
+  .cursor { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--ink); opacity: .5; pointer-events: none; z-index: 2; }
+  .life { position: absolute; height: calc(var(--lane) - .25rem); border-radius: 2px; background: var(--c); color: var(--on-accent); font-size: .75rem; line-height: calc(var(--lane) - .25rem); white-space: nowrap; text-decoration: none; transition: opacity .2s; }
+  .life span { position: absolute; left: .35rem; top: 0; }
+  .life.out span { left: calc(100% + .3rem); color: var(--ink); }
+  .life.open-end { background: linear-gradient(to right, var(--c) 55%, transparent); }
+  .life.open-start { background: linear-gradient(to left, var(--c) 55%, transparent); }
+  .life.open-end span, .life.open-start span { color: var(--ink); text-shadow: 0 0 2px var(--raised), 0 0 2px var(--raised); }
+  .sheet[data-focus] .life:not([data-on]) { opacity: .16; }
+  .life:hover, .life:focus-visible { z-index: 1; box-shadow: 0 0 0 2px var(--raised), 0 0 0 3px var(--ink); }
+  .c-poet { --c: var(--poet); } .c-prose { --c: var(--prose); } .c-ashik { --c: var(--ashik); } .c-voice { --c: var(--voice); } .c-composer { --c: var(--composer); } .c-none { --c: var(--none); }
+
+  .said { min-height: 3rem; padding-block: .85rem 0; font-size: .9375rem; }
+  .said b { font: 400 1.0625rem/1.3 var(--serif); }
+  .said span { color: var(--muted); }
+  .about { padding-block: 1.25rem 3rem; color: var(--muted); font-size: .875rem; max-width: 46rem; }
+  .about p + p { margin-top: .75rem; }
+  @media (prefers-reduced-motion: reduce) { .life { transition: none; } }
+</style>
+</head>
+<body>
+<header class="hub-header"><!--pre--><a data-pre class="brand" href="/"> Azad Bilik </a><nav data-pre><a href="https://kitabxana.az"><span data-l="az">Kitabxana</span><span data-l="ru">Библиотека</span><span data-l="en">Library</span></a><div class="grp"><span><span data-l="az">Sənət</span><span data-l="ru">Искусство</span><span data-l="en">Art</span></span><div class="menu"><a href="/qalereya/"><span data-l="az">Qalereya</span><span data-l="ru">Галерея</span><span data-l="en">Gallery</span></a><a href="/qalereya/tarix/"><span data-l="az">İncəsənət tarixi</span><span data-l="ru">История искусства</span><span data-l="en">History of art</span></a><a href="/xalca/"><span data-l="az">Xalçalar</span><span data-l="ru">Ковры</span><span data-l="en">Carpets</span></a></div></div><div class="grp"><span><span data-l="az">Xəritələr</span><span data-l="ru">Карты</span><span data-l="en">Maps</span></span><div class="menu"><a href="/xeriteler/"><span data-l="az">Ədəbi xəritələr</span><span data-l="ru">Литературные карты</span><span data-l="en">Literary maps</span></a><a href="/atlas/"><span data-l="az">Atlas</span><span data-l="ru">Атлас</span><span data-l="en">Atlas</span></a><a href="/gezinti/"><span data-l="az">Gəzinti</span><span data-l="ru">Прогулки</span><span data-l="en">Walks</span></a></div></div><a href="/musiqi/"><span data-l="az">Musiqi</span><span data-l="ru">Музыка</span><span data-l="en">Music</span></a><div class="grp here"><span><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></span><div class="menu"><a href="/sebeke/"><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></a><a href="/soz/"><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></a><a href="/sexsler/"><span data-l="az">Şəxslər</span><span data-l="ru">Персоналии</span><span data-l="en">People</span></a></div></div><a href="/arxiv/"><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></a><div class="grp"><span><span data-l="az">Alətlər</span><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></span><div class="menu"><a href="/herfler/"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Restore letters</span></a><a href="/orfoqrafiya/"><span data-l="az">Orfoqrafiya lüğəti</span><span data-l="ru">Проверка орфографии</span><span data-l="en">Spell-checker</span></a><a href="/bagisla/"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарить текст</span><span data-l="en">Donate a text</span></a></div></div></nav><span data-pre class="langs"><span>AZ</span><span>RU</span><span>EN</span></span><!--/pre--></header><script src="/shared/header.js"></script>
+
+<main class="wrap">
+  <div class="lead">
+    <a class="crumb" href="/sexsler/" data-keep-lang data-i18n="crumb"></a>
+    <h1 data-i18n="title">Kim kimin müasiri idi</h1>
+    <p class="lede" data-i18n="lede"></p>
+  </div>
+  <div class="chips" role="group" id="chips"><!--pre--><span data-pre>Hamısı<small>357</small></span><span data-pre>Şairlər<small>177</small></span><span data-pre>Yazıçılar və dramaturqlar<small>69</small></span><span data-pre>Aşıqlar<small>19</small></span><span data-pre>Xanəndələr və ifaçılar<small>53</small></span><span data-pre>Bəstəkarlar<small>35</small></span><!--/pre--></div>
+  <div class="chips eras" role="group" id="eras"><!--pre--><span data-pre> Əsrə keç: </span><span data-pre>XI əsr</span><span data-pre>XII əsr</span><span data-pre>XIII əsr</span><span data-pre>XIV əsr</span><span data-pre>XV əsr</span><span data-pre>XVI əsr</span><span data-pre>XVII əsr</span><span data-pre>XVIII əsr</span><span data-pre>XIX əsr</span><span data-pre>XX əsr</span><span data-pre>XXI əsr</span><!--/pre--></div>
+  <div class="scroll" id="scroll" tabindex="0" role="region" aria-labelledby="chart-h">
+    <h2 id="chart-h" hidden data-i18n="title"><!--pre--><span data-pre>Kim kimin müasiri idi</span><!--/pre--></h2>
+    <div class="sheet" id="sheet"><!--pre--><a data-pre class="life c-poet" href="/sexsler/qatran/"> Qətran Təbrizi </a><a data-pre class="life c-poet" href="/sexsler/mahsati/"> Məhsəti Gəncəvi </a><a data-pre class="life c-poet" href="/sexsler/falaki/"> Fələki Şirvani </a><a data-pre class="life c-poet" href="/sexsler/xaqani/"> Xaqani Şirvani </a><a data-pre class="life c-poet" href="/sexsler/beylaqani/"> Mücirəddin Beyləqani </a><a data-pre class="life c-poet" href="/sexsler/nizami/"> Nizami Gəncəvi </a><a data-pre class="life c-poet" href="/sexsler/hemam/"> Həmam Təbrizi </a><a data-pre class="life c-poet" href="/sexsler/ovhadi/"> Əvhədi Marağalı </a><a data-pre class="life c-poet out" href="/sexsler/sebusteri/"> Şeyx Mahmud Şəbüstəri </a><a data-pre class="life c-poet open-start" href="/sexsler/mustafa-zerir/"> Mustafa Zərir </a><a data-pre class="life c-poet" href="/sexsler/burhaneddin/"> Qazi Bürhanəddin </a><a data-pre class="life c-poet" href="/sexsler/meghribi/"> Şəms Məğribi </a><a data-pre class="life c-poet" href="/sexsler/ebdulqadir-maragayi/"> Əbdülqadir Marağayi </a><a data-pre class="life c-poet" href="/sexsler/qasim-enver/"> Qasım Ənvar </a><a data-pre class="life c-poet" href="/sexsler/nasimi/"> İmadəddin Nəsimi </a><a data-pre class="life c-poet" href="/sexsler/cahansah-heqiqi/"> Cahanşah Həqiqi </a><a data-pre class="life c-poet" href="/sexsler/dede-omer-rovseni/"> Dədə Ömər Rövşəni </a><a data-pre class="life c-poet" href="/sexsler/seyx-ibrahim-gulseni/"> Şeyx İbrahim Gülşəni </a><a data-pre class="life c-poet" href="/sexsler/miskin-abdal/"> Miskin Abdal </a><a data-pre class="life c-poet" href="/sexsler/habibi/"> Həbibi </a><a data-pre class="life c-poet" href="/sexsler/qurbani/"> Aşıq Qurbani </a><a data-pre class="life c-poet" href="/sexsler/xetai/"> Şah İsmayıl Xətai </a><a data-pre class="life c-poet" href="/sexsler/fuzuli/"> Məhəmməd Füzuli </a><a data-pre class="life c-poet" href="/sexsler/sam-mirze/"> Sam Mirzə </a><a data-pre class="life c-poet" href="/sexsler/sadiq-bey-efsar/"> Sadıq bəy Əfşar </a><a data-pre class="life c-poet" href="/sexsler/fezli/"> Fəzli </a><a data-pre class="life c-poet open-start" href="/sexsler/nitqi-sirvani/"> Nitqi Şirvani </a><a data-pre class="life c-poet" href="/sexsler/qovsi/"> Qövsi Təbrizi </a><a data-pre class="life c-poet" href="/sexsler/mesihi/"> Məsihi </a><a data-pre class="life c-poet" href="/sexsler/saib/"> Saib Təbrizi </a><a data-pre class="life c-poet open-end" href="/sexsler/tufarqanli/"> Aşıq Abbas Tufarqanlı </a><a data-pre class="life c-poet" href="/sexsler/sari-asiq/"> Sarı Aşıq </a><a data-pre class="life c-poet" href="/sexsler/asiq-omer/"> Aşıq Ömər </a><a data-pre class="life c-poet open-start" href="/sexsler/meczub/"> Məczub Təbrizi </a><a data-pre class="life c-ashik" href="/sexsler/xeste-qasim/"> Xəstə Qasım </a><a data-pre class="life c-poet" href="/sexsler/nisat-sirvani/"> Nişat Şirvani </a><a data-pre class="life c-poet" href="/sexsler/vidadi/"> Molla Vəli Vidadi </a><a data-pre class="life c-ashik" href="/sexsler/sayat-nova/"> Sayat Nova </a><a data-pre class="life c-poet open-start" href="/sexsler/aga-mesih-sirvani/"> Ağa Məsih Şirvani </a><a data-pre class="life c-poet" href="/sexsler/vaqif/"> Molla Pənah Vaqif </a><a data-pre class="life c-ashik" href="/sexsler/asiq-valeh/"> Aşıq Valeh </a><a data-pre class="life c-poet out open-start" href="/sexsler/mustaq/"> Məhəmmədhüseyn xan Müştaq </a><a data-pre class="life c-ashik" href="/sexsler/qul-qarani/"> Qul Qaranı </a><a data-pre class="life c-ashik" href="/sexsler/ag-asiq-allahverdi/"> Ağ Aşıq Allahverdi </a><a data-pre class="life c-poet" href="/sexsler/sakir/"> Baba bəy Şakir </a><a data-pre class="life c-prose" href="/sexsler/mirze-camal-cavansir/"> Mirzə Camal Cavanşir </a><a data-pre class="life c-poet" href="/sexsler/mir-ebdurrehim-qudsi/"> Vəndli Mir Əbdürrəhim Qüdsi </a><a data-pre class="life c-poet open-start" href="/sexsler/mirze-xurrem/"> Mirzə Xürrəm </a><a data-pre class="life c-poet" href="/sexsler/salik/"> Kazım ağa Salik </a><a data-pre class="life c-poet" href="/sexsler/agabeyim/"> Ağabəyim ağa </a><a data-pre class="life c-poet" href="/sexsler/fazil-xan-seyda/"> Fazil xan Şeyda </a><a data-pre class="life c-poet" href="/sexsler/zakir/"> Qasım bəy Zakir </a><a data-pre class="life c-prose" href="/sexsler/mirze-adigozel-bey/"> Mirzə Adıgözəl bəy </a><a data-pre class="life c-poet" href="/sexsler/mirze-baxis-nadim/"> Mirzə Baxış Nadim </a><a data-pre class="life c-poet" href="/sexsler/arif-sirvani/"> Arif Şirvani </a><a data-pre class="life c-poet" href="/sexsler/nava/"> Cəfərqulu xan Nəva </a><a data-pre class="life c-poet open-end" href="/sexsler/zikri-erdebili/"> Zikri Ərdəbili </a><a data-pre class="life c-poet" href="/sexsler/heyran/"> Heyran xanım </a><a data-pre class="life c-ashik" href="/sexsler/malibeyli-qurban/"> Mələkballı Qurban </a><a data-pre class="life c-prose" href="/sexsler/bakixanov/"> Abbasqulu ağa Bakıxanov </a><a data-pre class="life c-poet" href="/sexsler/vazeh/"> Mirzə Şəfi Vazeh </a><a data-pre class="life c-poet" href="/sexsler/dide/"> Mirzə Nəsrullah bəy Didə </a><a data-pre class="life c-poet" href="/sexsler/xeste-hasan/"> Xəstə Hasan </a><a data-pre class="life c-poet" href="/sexsler/mehemmed-bey-asiq/"> Məhəmməd bəy Aşiq </a><a data-pre class="life c-poet" href="/sexsler/sair-memmedhuseyn/"> Şair Məmmədhüseyn </a><a data-pre class="life c-ashik" href="/sexsler/asiq-ali/"> Aşıq Alı </a><a data-pre class="life c-poet" href="/sexsler/mir-hemze-nigari/"> Mir Həmzə Nigari </a><a data-pre class="life c-prose" href="/sexsler/qutqasinli/"> İsmayıl bəy Qutqaşınlı </a><a data-pre class="life c-poet" href="/sexsler/asiq-peri/"> Aşıq Pəri </a><a data-pre class="life c-poet" href="/sexsler/asiq-huseyn-semkirli/"> Aşıq Hüseyn Şəmkirli </a><a data-pre class="life c-poet" href="/sexsler/ebulqasim-nebati/"> Əbülqasim Nəbati </a><a data-pre class="life c-prose" href="/sexsler/axundzade/"> Mirzə Fətəli Axundzadə </a><a data-pre class="life c-poet" href="/sexsler/qumri/"> Mirzə Məhəmməd Tağı Qumri </a><a data-pre class="life c-prose" href="/sexsler/mir-mehdi-xezani/"> Mir Mehdi Xəzani </a><a data-pre class="life c-ashik" href="/sexsler/elesger/"> Aşıq Ələsgər </a><a data-pre class="life c-poet" href="/sexsler/mirze-sadiq-piran/"> Mirzə Sadıq Piran </a><a data-pre class="life c-poet" href="/sexsler/mirze-huseyn-bey-salar/"> Mirzə Hüseyn bəy Salar </a><a data-pre class="life c-poet open-end" href="/sexsler/qoncebeyim/"> Qönçəbəyim </a><a data-pre class="life c-poet" href="/sexsler/mirze-ismayil-mehzun/"> Mirzə İsmayıl Məhzun </a><a data-pre class="life c-poet open-end" href="/sexsler/mirze-ebulhesen-sehid/"> Mirzə Əbülhəsən Şəhid </a><a data-pre class="life c-poet" href="/sexsler/sukuhi/"> Mirzə Mehdi Şükuhi </a><a data-pre class="life c-poet out" href="/sexsler/yehya-bey-dilqem/"> Yəhya bəy Dilqəm </a><a data-pre class="life c-poet" href="/sexsler/aga-haci-molla-tagizade/"> Ağa Hacı Molla Tağızadə </a><a data-pre class="life c-poet" href="/sexsler/asiq-musa/"> Aşıq Musa </a><a data-pre class="life c-poet" href="/sexsler/ebulhesen-raci/"> Əbülhəsən Raci </a><a data-pre class="life c-poet" href="/sexsler/natavan/"> Xurşidbanu Natəvan </a><a data-pre class="life c-voice" href="/sexsler/nevvab/"> Mir Möhsün Nəvvab </a><a data-pre class="life c-poet" href="/sexsler/bahar-sirvani/"> Bahar Şirvani </a><a data-pre class="life c-prose" href="/sexsler/talibov/"> Əbdürrəhim Talıbov </a><a data-pre class="life c-poet" href="/sexsler/seyid-ezim/"> Seyid Əzim Şirvani </a><a data-pre class="life c-poet" href="/sexsler/fegir-ordubadi/"> Hacı ağa Fəqir Ordubadi </a><a data-pre class="life c-poet" href="/sexsler/asiq-besti/"> Aşıq Bəsti </a><a data-pre class="life c-poet" href="/sexsler/novres/"> Mirzə Ələsgər Növrəs </a><a data-pre class="life c-prose" href="/sexsler/zeynalabdin-maragayi/"> Zeynalabdin Marağayi </a><a data-pre class="life c-poet out" href="/sexsler/abdulla-bey-asi/"> Abdulla bəy Asi </a><a data-pre class="life c-poet" href="/sexsler/haci-abbas-agah/"> Hacı Abbas Agah </a><a data-pre class="life c-poet" href="/sexsler/kemine/"> Fatma xanım Kəminə </a><a data-pre class="life c-poet out" href="/sexsler/mirze-hesen-yuzbasov-qarabagi/"> Mirzə Həsən Yüzbaşov-Qarabaği </a><a data-pre class="life c-poet" href="/sexsler/mirze-rehim-fena/"> Mirzə Rəhim Fəna </a><a data-pre class="life c-poet" href="/sexsler/mirze-eli-leli/"> Mirzə Əli Ləli </a><a data-pre class="life c-prose" href="/sexsler/sahtaxtli/"> Məhəmməd ağa Şahtaxtlı </a><a data-pre class="life c-poet" href="/sexsler/agababa-zuhuri/"> Ağababa Zühuri </a><a data-pre class="life c-poet" href="/sexsler/hasenali-xan-qaradagi/"> Həsənəli xan Qaradaği </a><a data-pre class="life c-poet" href="/sexsler/memo-bey-memai/"> Məmo bəy Məmai </a><a data-pre class="life c-poet" href="/sexsler/agadadas-sureyya/"> Ağadadaş Sürəyya </a><a data-pre class="life c-ashik" href="/sexsler/asiq-camal/"> Aşıq Camal </a><a data-pre class="life c-poet" href="/sexsler/asiq-senlik/"> Aşıq Şenlik </a><a data-pre class="life c-poet" href="/sexsler/mirze-isa-xeyali/"> Mirzə İsa Xəyali </a><a data-pre class="life c-poet" href="/sexsler/ebdulxaliq-yusif/"> Əbdülxalıq Yusif </a><a data-pre class="life c-poet out" href="/sexsler/sedi-sani-qarabagi/"> Sədi Sani Qarabaği </a><a data-pre class="life c-prose" href="/sexsler/sidqi/"> Məhəmməd Tağı Sidqi </a><a data-pre class="life c-poet" href="/sexsler/haci-rza-serraf/"> Hacı Rza Sərraf </a><a data-pre class="life c-prose" href="/sexsler/vezirov/"> Nəcəf bəy Vəzirov </a><a data-pre class="life c-poet" href="/sexsler/mehdiqulu-xan-vefa/"> Mehdiqulu xan Vəfa </a><a data-pre class="life c-prose" href="/sexsler/esger-aga-gorani/"> Əsgər ağa Gorani </a><a data-pre class="life c-poet" href="/sexsler/necefqulu-bey-seyda/"> Nəcəfqulu bəy Şeyda </a><a data-pre class="life c-ashik" href="/sexsler/molla-cume/"> Molla Cümə </a><a data-pre class="life c-poet" href="/sexsler/agdabanli-qurban/"> Ağdabanlı Qurban </a><a data-pre class="life c-voice" href="/sexsler/cabbar-qaryagdioglu/"> Cabbar Qaryağdıoğlu </a><a data-pre class="life c-poet" href="/sexsler/sabir/"> Mirzə Ələkbər Sabir </a><a data-pre class="life c-prose" href="/sexsler/kocerli/"> Firidun bəy Köçərli </a><a data-pre class="life c-poet" href="/sexsler/agadadas-muniri/"> Ağadadaş Müniri </a><a data-pre class="life c-poet" href="/sexsler/asiq-huseyn-bozalqanli/"> Aşıq Hüseyn Bozalqanlı </a><a data-pre class="life c-prose" href="/sexsler/resid-efendiyev/"> Rəşid bəy Əfəndiyev </a><!--/pre--></div>
+  </div>
+  <p class="said" id="said" aria-live="polite"><!--pre--><span data-pre> Zolağın üstünə gəlin və ya Tab ilə keçin. </span><!--/pre--></p>
+  <div class="about">
+    <p data-i18n="about1"></p>
+    <p id="about2"></p>
+  </div>
+</main>
+
+<script>
+(() => {
+const L = ['az', 'ru', 'en'];
+let lang = document.documentElement.lang;
+if (!L.includes(lang)) lang = 'az';
+const NOW = new Date().getFullYear();
+const T = {
+  az: { doc: 'Kim kimin müasiri idi: ömürlər zaman xəttində · Azad Bilik', title: 'Kim kimin müasiri idi', crumb: '← Şəxslər', all: 'Hamısı', jump: 'Əsrə keç:',
+    lede: 'Hər zolaq bir ömürdür: doğum ilindən ölüm ilinədək. Üst-üstə düşən zolaqlar bir vaxtda yaşayanlardır. Zolağın üstünə gəlin: müasirləri qalır, qalanları solur. Toxunsanız, şəxsin səhifəsi açılır.',
+    groups: { poet: 'Şairlər', prose: 'Yazıçılar və dramaturqlar', ashik: 'Aşıqlar', voice: 'Xanəndələr və ifaçılar', composer: 'Bəstəkarlar' },
+    year: (y, n) => `${y}: ${n} nəfər həyatda`, cent: (c) => `${c} əsr`,
+    life: (p) => p.b0 && p.d0 ? `${p.b0}–${p.d0}` : p.b0 ? (p.alive ? `${p.b0}-ci ildə doğulub` : `${p.b0}-ci ildə doğulub, ölüm ili məlum deyil`) : `${p.d0}-ci ildə vəfat edib, doğum ili məlum deyil`,
+    with: (n) => `Bu zaman xəttində ${n} müasiri var.`, hint: 'Zolağın üstünə gəlin və ya Tab ilə keçin.',
+    about1: 'Burada Azad Bilik-in ən azı iki bölməsində rast gəlinən şəxslər var; illər həmin bölmələrin məlumatından gəlir (kitabxana.az, Wikidata). Bir ili məlum olmayanların zolağı o tərəfdə solur və təxmini çəkilib: əlli il. Müasir iki ömrün ən azı bir il üst-üstə düşməsi deməkdir, görüşmələri yox.',
+    about2: (n, m) => `Zaman xəttində ${n} şəxs var. Daha ${m} şəxsin nə doğum, nə ölüm ili məlumdur, onlar burada yoxdur.` },
+  ru: { doc: 'Кто чей современник: жизни на ленте времени · Azad Bilik', title: 'Кто чей современник', crumb: '← Персоналии', all: 'Все', jump: 'К веку:',
+    lede: 'Каждая полоса — одна жизнь: от года рождения до года смерти. Полосы, которые перекрываются, — люди, жившие в одно время. Наведите на полосу: современники останутся, остальные поблёкнут. Нажмите — откроется страница человека.',
+    groups: { poet: 'Поэты', prose: 'Писатели и драматурги', ashik: 'Ашуги', voice: 'Ханенде и исполнители', composer: 'Композиторы' },
+    year: (y, n) => `${y}: в живых ${n}`, cent: (c) => `${c} век`,
+    life: (p) => p.b0 && p.d0 ? `${p.b0}–${p.d0}` : p.b0 ? (p.alive ? `род. в ${p.b0}` : `род. в ${p.b0}, год смерти неизвестен`) : `ум. в ${p.d0}, год рождения неизвестен`,
+    with: (n) => `Современников на этой ленте: ${n}.`, hint: 'Наведите на полосу или переходите клавишей Tab.',
+    about1: 'Здесь люди, которые встречаются хотя бы в двух разделах Azad Bilik; годы взяты из данных этих разделов (kitabxana.az, Wikidata). Если один из годов неизвестен, полоса с этой стороны блёкнет и проведена условно: пятьдесят лет. Современник здесь значит, что две жизни перекрываются хотя бы на год, а не что люди встречались.',
+    about2: (n, m) => `На ленте ${n} человек. Ещё у ${m} неизвестны ни год рождения, ни год смерти, их здесь нет.` },
+  en: { doc: 'Who lived when: lifetimes on a timeline · Azad Bilik', title: 'Who lived when', crumb: '← People', all: 'All', jump: 'Go to century:',
+    lede: 'Each bar is one life, from the year of birth to the year of death. Bars that overlap are people who lived at the same time. Point at a bar: its contemporaries stay and the rest fade. Select it to open the person’s page.',
+    groups: { poet: 'Poets', prose: 'Writers and playwrights', ashik: 'Ashiks', voice: 'Singers and players', composer: 'Composers' },
+    year: (y, n) => `${y}: ${n} alive`, cent: (c) => `${c} c.`,
+    life: (p) => p.b0 && p.d0 ? `${p.b0}–${p.d0}` : p.b0 ? (p.alive ? `born ${p.b0}` : `born ${p.b0}, year of death unknown`) : `died ${p.d0}, year of birth unknown`,
+    with: (n) => `${n} contemporaries on this timeline.`, hint: 'Point at a bar, or move through them with Tab.',
+    about1: 'These are the people who appear in at least two sections of Azad Bilik; the years come from those sections’ data (kitabxana.az, Wikidata). Where one of the years is unknown, the bar fades on that side and is drawn at a nominal fifty years. A contemporary here means two lives overlap by at least a year, not that the two met.',
+    about2: (n, m) => `${n} people are on the timeline. For ${m} more neither year is known, and they are left out.` },
+};
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'];
+const GROUPS = ['poet', 'prose', 'ashik', 'voice', 'composer'];
+const groupOf = (r) => r.includes('ashik') ? 'ashik' : r.includes('composer') ? 'composer' : r.some((x) => ['khanende', 'tar', 'jazz'].includes(x)) ? 'voice' : r.includes('poet') ? 'poet' : r.some((x) => ['writer', 'playwright', 'critic'].includes(x)) ? 'prose' : 'none';
+const t = (k) => T[lang][k];
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const PPY = 3, PAD = 12; // pixels a year; the sheet's side margin
+let people, missing = 0, group = new URLSearchParams(location.search).get('g');
+if (!GROUPS.includes(group)) group = 'all';
+let Y0 = 1000, shown = [];
+
+const scroll = document.getElementById('scroll'), sheet = document.getElementById('sheet'), said = document.getElementById('said');
+const meter = document.createElement('canvas').getContext('2d');
+
+function model(all) {
+  const out = [];
+  for (const p of all) {
+    if (p.born == null && p.died == null) { missing++; continue; }
+    const q = { ...p, b0: p.born, d0: p.died, g: groupOf(p.roles || []) };
+    q.alive = p.died == null && p.born > NOW - 100;
+    q.b = p.born ?? p.died - 50;
+    q.d = p.died ?? (q.alive ? NOW : p.born + 50);
+    out.push(q);
+  }
+  return out.sort((a, b) => a.b - b.b || a.d - b.d);
+}
+
+function draw() {
+  shown = people.filter((p) => group === 'all' || p.g === group);
+  Y0 = Math.floor(Math.min(...shown.map((p) => p.b)) / 100) * 100;
+  const Y1 = Math.ceil((NOW + 1) / 50) * 50;
+  const x = (y) => PAD + (y - Y0) * PPY;
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize), lane = 1.375 * rem;
+  meter.font = `400 ${.75 * rem}px Inter, system-ui, sans-serif`;
+  // Each life goes into the first lane that is free at its birth; a name longer than its bar is written after it and holds the lane that far
+  const ends = [];
+  for (const p of shown) {
+    const name = p[lang] || p.az, w = (p.d - p.b) * PPY, tw = meter.measureText(name).width + .7 * rem;
+    p.out = tw > w;
+    const end = x(p.d) + (p.out ? tw : 0) + 6;
+    let k = ends.findIndex((e) => e <= x(p.b));
+    if (k < 0) k = ends.length;
+    ends[k] = end; p.lane = k;
+  }
+  const W = x(Y1) + PAD + 160, H = 2 * rem + ends.length * lane + rem;
+  const cents = []; for (let y = Y0; y < Y1; y += 100) cents.push(y);
+  const q = lang === 'az' ? '' : `?lang=${lang}`;
+  sheet.style.width = W + 'px'; sheet.style.height = H + 'px';
+  sheet.removeAttribute('data-focus');
+  sheet.innerHTML =
+    `<div class="grid" aria-hidden="true">${cents.map((y) => `<i style="left:${x(y)}px"></i>`).join('')}</div>` +
+    `<div class="axis" aria-hidden="true">${cents.map((y) => `<span style="left:${x(y)}px">${y}</span>`).join('')}<b id="yr" hidden></b></div>` +
+    `<div class="cursor" id="cur" hidden></div>` +
+    shown.map((p, i) => `<a class="life c-${p.g}${p.out ? ' out' : ''}${p.d0 == null && !p.alive ? ' open-end' : ''}${p.b0 == null ? ' open-start' : ''}" href="/sexsler/${p.id}/${q}" data-i="${i}" style="left:${x(p.b)}px;top:${(2 * rem + .35 * rem + p.lane * lane).toFixed(1)}px;width:${Math.max(3, (p.d - p.b) * PPY)}px" aria-label="${esc(p[lang] || p.az)}, ${esc(t('life')(p))}"><span>${esc(p[lang] || p.az)}</span></a>`).join('');
+
+  document.getElementById('chips').innerHTML = [['all', t('all'), people.length]].concat(GROUPS.map((g) => [g, t('groups')[g], people.filter((p) => p.g === g).length]))
+    .map(([id, name, n]) => `<button type="button" data-g="${id}" aria-pressed="${group === id}">${id === 'all' ? '' : `<i class="c-${id}"></i>`}${esc(name)}<small>${n}</small></button>`).join('');
+  const has = cents.filter((c) => shown.some((p) => p.d >= c && p.b < c + 100));
+  document.getElementById('eras').innerHTML = `<span>${esc(t('jump'))}</span>` + has.map((c) => `<button type="button" data-y="${c}">${esc(t('cent')(ROMAN[c / 100 + 1]))}</button>`).join('');
+  scroll.scrollTo(0, 0);
+  document.getElementById('about2').textContent = t('about2')(people.length, missing);
+  said.innerHTML = `<span>${esc(t('hint'))}</span>`;
+}
+
+// A life under the pointer or in focus: those who overlap it stay, the rest fade, and the line under the chart says who it is
+function focusOn(a) {
+  const p = shown[+a.dataset.i]; let n = 0;
+  sheet.querySelectorAll('.life').forEach((el) => { const o = shown[+el.dataset.i]; const on = o.b <= p.d && o.d >= p.b; el.toggleAttribute('data-on', on); if (on && o !== p) n++; });
+  sheet.setAttribute('data-focus', '');
+  said.innerHTML = `<b>${esc(p[lang] || p.az)}</b> <span>${esc(t('life')(p))}. ${esc(t('with')(n))}</span>`;
+}
+function blur() { sheet.removeAttribute('data-focus'); }
+sheet.addEventListener('pointerover', (e) => { const a = e.target.closest('.life'); if (a) focusOn(a); else blur(); });
+sheet.addEventListener('focusin', (e) => { const a = e.target.closest('.life'); if (a) focusOn(a); });
+sheet.addEventListener('focusout', blur);
+// The year under the pointer, and how many of the people shown were alive in it
+sheet.addEventListener('pointermove', (e) => {
+  if (e.pointerType === 'touch') return;
+  const px = e.clientX - sheet.getBoundingClientRect().left, y = Math.floor(Y0 + (px - PAD) / PPY);
+  const cur = document.getElementById('cur'), yr = document.getElementById('yr');
+  if (y < Y0 || y > NOW) { cur.hidden = yr.hidden = true; return; }
+  cur.hidden = yr.hidden = false; cur.style.left = yr.style.left = px + 'px';
+  yr.textContent = t('year')(y, shown.filter((p) => p.b <= y && p.d >= y).length);
+});
+sheet.addEventListener('pointerleave', () => { blur(); document.getElementById('cur').hidden = document.getElementById('yr').hidden = true; });
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t('doc');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('main [data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
+  if (people) draw();
+}
+document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+  const q = new URLSearchParams(location.search); if (lang === 'az') q.delete('lang'); else q.set('lang', lang); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  applyLang();
+}));
+document.getElementById('chips').onclick = (e) => {
+  const b = e.target.closest('[data-g]'); if (!b) return;
+  group = b.dataset.g;
+  const q = new URLSearchParams(location.search); if (group === 'all') q.delete('g'); else q.set('g', group); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  draw();
+};
+// A century chip brings that century to the window's left edge, and the first of its lives into view
+document.getElementById('eras').onclick = (e) => {
+  const b = e.target.closest('[data-y]'); if (!b) return;
+  const c = +b.dataset.y, first = shown.find((p) => p.d >= c && p.b < c + 100);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  scroll.scrollTo({ left: Math.max(0, PAD + (c - Y0) * PPY - 24), top: first ? Math.max(0, first.lane * 1.375 * rem - 3 * rem) : 0, behavior: calm ? 'auto' : 'smooth' });
+};
+applyLang();
+const fonts = document.fonts?.ready ?? Promise.resolve();
+Promise.all([fetch('../data/people.json').then((r) => r.json()), fonts]).then(([d]) => { people = model(d); draw(); });
+})();
+</script>
+</body>
+</html>

@@ -95,7 +95,7 @@ const T = {
 };
 const TT = {
   az: {
-  timeH: 'Ərəb-fars sözləri əsrlər boyu', bCent: 'Əsr', bHalf: 'Yarım əsr',
+  timeH: 'Ərəb-fars sözləri əsrlər boyu', wordLink: 'Bir sözü əsrlər boyu izləyin: «eşq», «vətən», «azadlıq» nə vaxt çox işlənib →', bCent: 'Əsr', bHalf: 'Yarım əsr',
     timeHint: 'Nöqtə bir şairdir; qara xətt həmin dövrün şairlərinin sözlərinin birgə payıdır.',
     timeLede: (n, k) => `Eyni ölçü, indi zamana görə: ən azı ${n} şeir sözü olan ${k} şairin hər birinin nümunəsində lüğətdəki ərəb-fars sözlərinin payı, doğum ilinə görə düzülüb. Şeirlər tarixlənmir, ona görə şairin doğum ili yazdığı zamanı təxminən (bir nəsil qədər xətayla) göstərir. Azərbaycanca şeiri olan ən qədim şair XIV əsrdəndir; XIII əsr bu bazada yoxdur.`,
     tAxis: 'doğum ili →', tY: 'ərəb-fars sözlərinin payı (təxmini) →', tCent: (c) => `${c}-ci əsr`, tCentR: (c) => `${c}`,
@@ -105,7 +105,7 @@ const TT = {
     tNote: 'Nöqtələr: doğum ili bəllidirsə tam, yalnız əsri bəllidirsə solğun və kəsik xəttlə (əsrin ortasında). Qara xətt: nöqtələri yox, bütün sözləri birlikdə sayır. Üç şairdən az olan dövrün işarəsi kəsikdir. Lüğət klassik ədəbiyyat üçündür: köhnə yazılışlı mətnlərdə (Qazi Bürhanəddin, Kişvəri) pay aşağı çıxır. Siyahılar ən azı 5 000 sözü olan şairlərdəndir.',
   },
   ru: {
-  timeH: 'Арабские и персидские слова сквозь века', bCent: 'Век', bHalf: 'Полвека',
+  timeH: 'Арабские и персидские слова сквозь века', wordLink: 'Проследите одно слово сквозь века: когда чаще писали «eşq», «vətən», «azadlıq» →', bCent: 'Век', bHalf: 'Полвека',
     timeHint: 'Точка — поэт; чёрная линия — общая доля слов всех поэтов периода.',
     timeLede: (n, k) => `Та же мера, но по времени: доля арабских и персидских слов из словаря в выборке каждого из ${k} поэтов, у которых не меньше ${n} слов стихов, по году рождения. Стихи не датированы, поэтому год рождения лишь приблизительно (с ошибкой на поколение) указывает время, когда писал поэт. Самый ранний поэт со стихами на азербайджанском родился в XIV веке; XIII века в этой базе нет.`,
     tAxis: 'год рождения →', tY: 'доля арабских и персидских слов (примерно) →', tCent: (c) => `${c} в.`, tCentR: (c) => `${c}`,
@@ -115,7 +115,7 @@ const TT = {
     tNote: 'Точки: яркие, если известен год рождения; бледные с пунктиром, если известен только век (они стоят в середине века). Чёрная линия считает все слова вместе, а не точки. Отметка периода, где меньше трёх поэтов, пунктирная. Словарь составлен для классики: у текстов со старыми написаниями (Гази Бурханеддин, Кишвари) доля занижена. В списках — поэты не менее чем с 5 000 слов.',
   },
   en: {
-  timeH: 'Arabic and Persian words over the centuries', bCent: 'Century', bHalf: 'Half-century',
+  timeH: 'Arabic and Persian words over the centuries', wordLink: 'Follow one word through the centuries: when «eşq», «vətən», «azadlıq» were used most →', bCent: 'Century', bHalf: 'Half-century',
     timeHint: 'A dot is a poet; the black line is the pooled share of all the period’s poets’ words.',
     timeLede: (n, k) => `The same measure, now against time: the share of dictionary words of Arabic and Persian origin in the sample of each of ${k} poets with at least ${n} words of verse, placed by year of birth. Verse is not dated, so the birth year only roughly stands for when the poet wrote (off by about a generation). The earliest poet with Azerbaijani verse here was born in the 14th century; there is no 13th century in this database.`,
     tAxis: 'year of birth →', tY: 'share of Arabic and Persian words (approx.) →', tCent: (c) => `${c}th c.`, tCentR: (c) => `${c}`,

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Kənd adlarının sonluqları: -lı, -kənd, -oba, -abad xəritədə · Azad Bilik</title>
+<meta name="description" content="1886-cı il siyahılarındakı kəndlərin adları nə ilə bitir: -lı, -lar, -kənd, -oba, -qışlaq, -abad, -an. Hər sonluq xəritədə öz yerini göstərir. What the village names of the 1886 lists end in, and where each ending is found: a map of Azerbaijani place-name endings.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/atlas/adlar/">
+<meta property="og:title" content="Kənd adlarının sonluqları · Village-name endings">
+<meta property="og:description" content="-lı, -lar, -kənd, -oba, -qışlaq, -abad: 1886-cı ilin kənd adları nə ilə bitir və harada.">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="/shared/story-map.css">
+<style>
+  .endings h2, .one h3 { padding: 1rem 1.5rem .35rem; font: 500 .75rem var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .grouplist { list-style: none; padding: .25rem 0 .5rem; }
+  .grouplist button { display: grid; grid-template-columns: 1fr auto; gap: .5rem; align-items: baseline; width: 100%; text-align: left; padding: .4rem 1.5rem; font-size: .9375rem; }
+  .grouplist button:hover { background: var(--rule); }
+  .grouplist button[aria-pressed="true"] { background: var(--rule); box-shadow: inset 2px 0 var(--accent); font-weight: 500; }
+  .grouplist small { display: block; margin-top: .2rem; font-size: .8125rem; line-height: 1.45; font-weight: 400; color: var(--muted); }
+  .grouplist .v { font-size: .8125rem; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .one { border-top: 1px solid var(--rule); padding-bottom: .5rem; }
+  .one p { padding: .5rem 1.5rem 0; font-size: .9375rem; }
+  .one p.ex { padding-top: .85rem; color: var(--muted); font-size: .875rem; }
+  .shares { list-style: none; padding: .25rem 1.5rem .5rem; display: grid; gap: .45rem; font-size: .875rem; }
+  .shares li { display: grid; grid-template-columns: 1fr auto; gap: .15rem .75rem; }
+  .shares .v { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .shares i { grid-column: 1 / -1; display: block; height: .3rem; border-radius: 2px; background: var(--rule); overflow: hidden; }
+  .shares i b { display: block; height: 100%; background: var(--accent); }
+  .legend { min-width: 12rem; }
+  .legend div { display: flex; align-items: center; gap: .45rem; grid-template-columns: none; }
+  .legend .dot { width: .65rem; height: .65rem; border-radius: 50%; background: var(--accent); flex: none; }
+  .legend .dot.rest { background: var(--muted); opacity: .55; width: .45rem; height: .45rem; margin-inline: .1rem; }
+  .legend .ring { width: .65rem; height: .65rem; border-radius: 50%; border: 1.5px solid var(--accent); flex: none; }
+  @media (max-width: 48rem) { .endings h2, .one h3, .grouplist button, .one p, .shares { padding-inline: 1rem; } .legend { min-width: 0; } }
+</style>
+</head>
+<body>
+<div id="map" role="region" aria-label="Xəritə"></div>
+
+<aside class="panel">
+  <div class="head">
+    <div class="top"><a class="brand" href="/" data-keep-lang><svg viewBox="0 0 512 512" aria-hidden="true"><g class="star"><rect x="126" y="126" width="260" height="260"/><polygon points="256,72 440,256 256,440 72,256"/></g><polygon class="gem" points="256,196 316,256 256,316 196,256"/></svg>Azad Bilik</a><nav><a href="/atlas/" data-keep-lang>Atlas</a><span class="langs" role="group" aria-label="Dil · Язык · Language"><button type="button" data-lang="az">AZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></span></nav></div>
+    <h1 data-i18n="title">Kənd adlarının sonluqları</h1>
+    <p class="sub" data-i18n="sub">1886-cı ilin kənd adları nə ilə bitir</p>
+  </div>
+  <div class="body" id="body">
+    <div id="side" aria-live="polite"><!--pre--><section data-pre class="endings"><h2>Sonluqlar</h2><ul class="grouplist"><li><span> -lı, -li, -lu, -lü<small>Mənsubluq bildirir: çox vaxt bir tayfanın, nəslin və ya yerin adından düzəlir (Qaradağlı, Muğanlı).</small> <data class="v">862 · 29%</data></span></li><li><span> -lar, -lər <data class="v">130 · 4.4%</data></span></li><li><span> -kənd <data class="v">115 · 3.9%</data></span></li><li><span> -oba <data class="v">43 · 1.5%</data></span></li><li><span> -qışlaq, -yataq, -binə <data class="v">31 · 1.1%</data></span></li><li><span> -bulaq, -dərə, -təpə, -dağ, -çay, -göl, -qala <data class="v">68 · 2.3%</data></span></li><li><span> -abad <data class="v">20 · 0.7%</data></span></li><li><span> -vənd <data class="v">16 · 0.5%</data></span></li><li><span> -an <data class="v">194 · 6.6%</data></span></li><li><span> -ovka, -yevka <data class="v">19 · 0.6%</data></span></li><li><span> -şen, -kert, -vank <data class="v">12 · 0.4%</data></span></li><li><span> -dorf, -feld <data class="v">3 · 0.1%</data></span></li></ul></section><section data-pre class="one"><p class="ex">Məsələn, kitabda yazıldığı kimi: Гюльтапалы, Кичик-Амилы, Назырлу, Даллаклу, Зангишалу, Карамлы.</p><h3>Qəzalar üzrə payı</h3><ul class="shares"><li> Cəbrayıl qəzası <data class="v">54% · 169 kənddən 92</data></li><li> Cavad qəzası <data class="v">48% · 153 kənddən 74</data></li><li> Qazax qəzası <data class="v">48% · 129 kənddən 62</data></li><li> Cavanşir qəzası <data class="v">45% · 214 kənddən 97</data></li><li> Yelizavetpol (Gəncə) qəzası <data class="v">39% · 166 kənddən 64</data></li><li> Şuşa qəzası <data class="v">36% · 250 kənddən 90</data></li><li> Zəngəzur qəzası <data class="v">29% · 326 kənddən 94</data></li><li> Nuxa qəzası <data class="v">28% · 134 kənddən 37</data></li><li> Göyçay qəzası <data class="v">23% · 132 kənddən 31</data></li><li> Şamaxı qəzası <data class="v">23% · 194 kənddən 45</data></li><li> Borçalı qəzası <data class="v">22% · 284 kənddən 62</data></li><li> Ərəş qəzası <data class="v">21% · 131 kənddən 27</data></li><li> Quba qəzası <data class="v">15% · 324 kənddən 48</data></li><li> Lənkəran qəzası <data class="v">12% · 296 kənddən 35</data></li><li> Bakı qəzası <data class="v">8.7% · 46 kənddən 4</data></li></ul></section><!--/pre--></div>
+    <p class="note" id="note"><!--pre--><span data-pre>Adlar «Zaqafqaziya əhalisi haqqında statistik məlumatlar toplusu»ndandır (Tiflis, 1893): 1886-cı il ailə siyahılarındakı 2 948 kənd, Bakı və Yelizavetpol quberniyaları və Borçalı qəzası. Adlar kitabdakı kimi, o dövrün rus yazısı ilə verilir; sonluqlar da bu yazıya görə tapılıb, ona görə səhvlər ola bilər. 1 435 kəndin adı bu sonluqların heç biri ilə bitmir. Halqa ilə çəkilən kəndlərin yeri təxminidir: icmasının ortasında göstərilib. Sonluqların izahı qısa və ümumidir, hər adın öz tarixi var.</span><!--/pre--></p>
+  </div>
+  <!--related--><details class="related"><summary><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></summary><ul>
+    <li><a href="/atlas/1886/"><b><span data-l="az">1886: kəndlər</span><span data-l="ru">1886: селения</span><span data-l="en">Villages, 1886</span></b><small><span data-l="az">1886-cı il ailə siyahıları</span><span data-l="ru">Посемейные списки 1886 г.</span><span data-l="en">The family lists of 1886</span></small></a></li>
+    <li><a href="/atlas/xalqlar/"><b><span data-l="az">Xalqlar və dillər</span><span data-l="ru">Народы и языки</span><span data-l="en">Peoples and languages</span></b><small><span data-l="az">Azərbaycanın xalqları rayonlar üzrə</span><span data-l="ru">Народы Азербайджана по районам</span><span data-l="en">The peoples of Azerbaijan by district</span></small></a></li>
+    <li><a href="/atlas/1897/"><b><span data-l="az">1897: ana dilləri</span><span data-l="ru">1897: родные языки</span><span data-l="en">Native languages, 1897</span></b><small><span data-l="az">Qafqazda ilk siyahıyaalma</span><span data-l="ru">Первая перепись на Кавказе</span><span data-l="en">The first census of the Caucasus</span></small></a></li>
+    <li><a href="/atlas/xanliqlar/"><b><span data-l="az">Xanlıqlar</span><span data-l="ru">Ханства</span><span data-l="en">Khanates</span></b><small><span data-l="az">Azərbaycan xanlıqları təxminən 1800-cü ildə</span><span data-l="ru">Азербайджанские ханства около 1800 г.</span><span data-l="en">The khanates of Azerbaijan around 1800</span></small></a></li>
+  </ul></details><!--/related-->
+</aside>
+
+<div class="legend" id="legend"></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="page.js" data-own></script>
+</body>
+</html>

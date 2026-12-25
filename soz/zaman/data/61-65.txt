@@ -1,0 +1,13 @@
+aerodrom	,,,,,,,3,32
+aerodroma	,,,,,,,2,19
+aerodromda	,,,,,,,1,10
+aerodromdan	,,,,,,,,6
+aerodromun	,,,,,,,,6
+aeroplan	,,,,,,,18,2
+aeroplanı	,,,,,,,6,1
+aeroport	,,,,,,,,15
+aeroporta	,,,,,,,,18
+aeroportda	,,,,,,,,15
+aeroportdan	,,,,,,,,9
+aeroportun	,,,,,,,,10
+aes	,,,,,,,,7

@@ -1,0 +1,4 @@
+vzvod	,,,,,,,4,26
+vzvodlar	,,,,,,,,7
+vzvodların	,,,,,,,,5
+vzyal	,,,,,,,,5

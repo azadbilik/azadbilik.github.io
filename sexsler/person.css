@@ -32,6 +32,7 @@
 
 .person.index section { margin-top: 3rem; }
 .person.index h2 { margin: 0 0 1rem; font: 400 1.5rem/1.2 var(--serif); letter-spacing: -.01em; }
+.person .more { margin: .75rem 0 0; font-size: .9375rem; }
 .person .find { margin: 1.5rem 0 0; max-width: 24rem; }
 .person .find input { width: 100%; }
 .people { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0 1.5rem; }

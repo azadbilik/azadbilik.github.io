@@ -1,0 +1,85 @@
+{
+ "built": "2026-12-24",
+ "min": 5,
+ "periods": [
+  {
+   "id": "xiv",
+   "from": null,
+   "to": 1399,
+   "words": 180369,
+   "works": 1719,
+   "authors": 8
+  },
+  {
+   "id": "xv",
+   "from": 1400,
+   "to": 1499,
+   "words": 104192,
+   "works": 707,
+   "authors": 10
+  },
+  {
+   "id": "xvi",
+   "from": 1500,
+   "to": 1599,
+   "words": 381807,
+   "works": 2016,
+   "authors": 13
+  },
+  {
+   "id": "xvii",
+   "from": 1600,
+   "to": 1699,
+   "words": 109950,
+   "works": 557,
+   "authors": 13
+  },
+  {
+   "id": "xviii",
+   "from": 1700,
+   "to": 1799,
+   "words": 71414,
+   "works": 379,
+   "authors": 17
+  },
+  {
+   "id": "xix1",
+   "from": 1800,
+   "to": 1849,
+   "words": 329313,
+   "works": 1212,
+   "authors": 40
+  },
+  {
+   "id": "xix2",
+   "from": 1850,
+   "to": 1899,
+   "words": 850892,
+   "works": 3067,
+   "authors": 142
+  },
+  {
+   "id": "xx1",
+   "from": 1900,
+   "to": 1949,
+   "words": 6337245,
+   "works": 10732,
+   "authors": 201
+  },
+  {
+   "id": "xx2",
+   "from": 1950,
+   "to": null,
+   "words": 12078289,
+   "works": 22490,
+   "authors": 169
+  }
+ ],
+ "forms": 172743,
+ "left": {
+  "works": 942,
+  "words": 110453,
+  "folk": 2903,
+  "folkWords": 1512400
+ }
+}

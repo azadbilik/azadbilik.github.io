@@ -1,0 +1,17 @@
+aga	,,,,1,,,4,6
+agah	3,16,91,24,44,21,38,128,223
+agahdı	,,,,,,3,,9
+agahdır	,,2,,,2,,1,15
+agahi	,,1,,2,1,2,3,
+agent	,,,,,,1,9,22
+agenti	,,,,,,,17,17
+agentidir	,,,,,,,1,6
+agentlik	,,,,,,,,5
+agentliyi	,,,,,,,,6
+agentliyinin	,,,,,,,6,5
+agentlər	,,,,,,,11,2
+agentləri	,,,,,,,19,6
+agentlərinin	,,,,,,,5,3
+agil	,,,,,,,1,4
+agit	,,,,,,,8,
+agəh	,,7,,,2,6,4,1

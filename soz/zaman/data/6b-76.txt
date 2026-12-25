@@ -1,0 +1,8 @@
+kvadrat	,,,,,,,10,47
+kvadratmetrlik	,,,,,,,1,9
+kvartal	,,,,,2,2,3,3
+kvartalın	,,,,,,,1,5
+kvartet	,,,,,,2,,10
+kvartira	,,,,,,,,5
+kvav	,,,,,,,,7
+kvitansiya	,,,,,,1,5,

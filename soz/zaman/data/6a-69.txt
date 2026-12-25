@@ -1,0 +1,17 @@
+ji	,,,,,,,,14
+jilet	,,,,,,,4,8
+jiletinin	,,,,,,,11,16
+jiloy	,,,,,,,,7
+jinduqt	,,,,,,,18,
+jinduqtla	,,,,,,,5,
+jinduqtu	,,,,,,,7,
+jinduqtun	,,,,,,,5,
+jiquli	,,,,,,,,216
+jirikov	,,,,,,,70,
+jirikova	,,,,,,,7,
+jirikovun	,,,,,,,6,
+jirmunski	,,,,,,,,12
+jivaqo	,,,,,,,,6
+jiyan	,,,1,,,2,10,
+jizn	,,,,,,,3,16
+jizni	,,,,,,,3,7

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Xəzərin səviyyəsi: 1992-ci ildən bu günə, peykdən · Azad Bilik</title>
+<meta name="description" content="Xəzər dənizinin səviyyəsi 1992-ci ildən bu günədək, peyk altimetrlərinin on gündən bir ölçdüyü kimi: 1995-ci ildəki zirvə və ondan sonrakı eniş. The level of the Caspian Sea since 1992 as satellites measure it every ten days: the 1995 peak and the fall since. Уровень Каспийского моря с 1992 года по спутниковым данным.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/atlas/xezer/">
+<meta property="og:title" content="Xəzərin səviyyəsi · Azad Bilik">
+<meta property="og:description" content="Xəzərin səviyyəsi 1992-ci ildən bu günədək, peykdən: 1995-ci ilin zirvəsi və ondan sonrakı eniş.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: currentColor; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+  ::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 2.5rem var(--gutter, 1.5rem) 4rem; }
+  .crumb { font-size: .875rem; color: var(--muted); text-decoration: none; }
+  .crumb:hover { color: var(--ink); }
+  h1 { font: 400 clamp(2rem, 5vw, 3rem)/1.08 var(--serif); letter-spacing: -.01em; margin-top: .5rem; text-wrap: balance; }
+  .lede { max-width: 42rem; margin-top: .9rem; font: 400 var(--t-lg)/1.6 var(--serif); text-wrap: pretty; }
+  .lede b { font-weight: 500; white-space: nowrap; }
+  .figure { margin-top: 2.25rem; }
+  .key { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; font-size: .875rem; color: var(--muted); }
+  .key span { display: inline-flex; align-items: center; gap: .5rem; }
+  .key i { width: 1.5rem; height: 0; border-top: 1.5px solid var(--muted); opacity: .7; }
+  .key i.year { border-top: 2.5px solid var(--accent); opacity: 1; }
+  .said { min-height: 1.5rem; margin-top: .6rem; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+  .said b { font-weight: 500; }
+  #chart { margin-top: .25rem; touch-action: pan-y; }
+  #chart:focus-visible { outline-offset: 4px; }
+  #chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #chart text { font: 400 12px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+  #chart .grid { stroke: var(--rule); }
+  #chart .all { fill: none; stroke: var(--muted); stroke-width: 1; opacity: .7; }
+  #chart .mean { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  #chart .dot { fill: var(--accent); stroke: var(--paper); stroke-width: 1.5; }
+  #chart .note { fill: var(--ink); font-weight: 500; }
+  #chart .cur line { stroke: var(--ink); stroke-width: 1; opacity: .45; }
+  #chart .cur circle { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
+  details { margin-top: 1.75rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  summary { padding: .8rem 0; font-size: .9375rem; font-weight: 500; cursor: pointer; }
+  summary:hover { color: var(--accent); }
+  table { border-collapse: collapse; margin: 0 0 1.25rem; font-size: .875rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: .35rem 1.5rem .35rem 0; text-align: right; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 500; color: var(--muted); }
+  th:first-child, td:first-child { text-align: left; }
+  .years { columns: 3 11rem; column-gap: 2.5rem; }
+  .years table { break-inside: avoid; width: 100%; }
+  .notes { margin-top: 3rem; max-width: 42rem; display: grid; gap: .8rem; font-size: .9375rem; color: var(--muted); }
+  .notes h2 { font: 400 1.375rem var(--serif); color: var(--ink); }
+  .notes a { text-decoration-color: var(--muted); }
+  @media (max-width: 40rem) { .wrap { padding-top: 1.5rem; } }
+</style>
+</head>
+<body>
+<header class="hub-header"><!--pre--><a data-pre class="brand" href="/"> Azad Bilik </a><nav data-pre><a href="https://kitabxana.az"><span data-l="az">Kitabxana</span><span data-l="ru">Библиотека</span><span data-l="en">Library</span></a><div class="grp"><span><span data-l="az">Sənət</span><span data-l="ru">Искусство</span><span data-l="en">Art</span></span><div class="menu"><a href="/qalereya/"><span data-l="az">Qalereya</span><span data-l="ru">Галерея</span><span data-l="en">Gallery</span></a><a href="/qalereya/tarix/"><span data-l="az">İncəsənət tarixi</span><span data-l="ru">История искусства</span><span data-l="en">History of art</span></a><a href="/xalca/"><span data-l="az">Xalçalar</span><span data-l="ru">Ковры</span><span data-l="en">Carpets</span></a></div></div><div class="grp here"><span><span data-l="az">Xəritələr</span><span data-l="ru">Карты</span><span data-l="en">Maps</span></span><div class="menu"><a href="/xeriteler/"><span data-l="az">Ədəbi xəritələr</span><span data-l="ru">Литературные карты</span><span data-l="en">Literary maps</span></a><a href="/atlas/"><span data-l="az">Atlas</span><span data-l="ru">Атлас</span><span data-l="en">Atlas</span></a><a href="/gezinti/"><span data-l="az">Gəzinti</span><span data-l="ru">Прогулки</span><span data-l="en">Walks</span></a></div></div><a href="/musiqi/"><span data-l="az">Musiqi</span><span data-l="ru">Музыка</span><span data-l="en">Music</span></a><div class="grp"><span><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></span><div class="menu"><a href="/sebeke/"><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></a><a href="/soz/"><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></a><a href="/sexsler/"><span data-l="az">Şəxslər</span><span data-l="ru">Персоналии</span><span data-l="en">People</span></a></div></div><a href="/arxiv/"><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></a><div class="grp"><span><span data-l="az">Alətlər</span><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></span><div class="menu"><a href="/herfler/"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Restore letters</span></a><a href="/orfoqrafiya/"><span data-l="az">Orfoqrafiya lüğəti</span><span data-l="ru">Проверка орфографии</span><span data-l="en">Spell-checker</span></a><a href="/bagisla/"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарить текст</span><span data-l="en">Donate a text</span></a></div></div></nav><span data-pre class="langs"><span>AZ</span><span>RU</span><span>EN</span></span><!--/pre--></header>
+<script src="/shared/header.js"></script>
+
+<main class="wrap">
+  <a class="crumb" href="/atlas/" data-keep-lang data-i18n="crumb">← Atlas</a>
+  <h1 data-i18n="title">Xəzərin səviyyəsi</h1>
+  <p class="lede" id="lede"><!--pre--><span data-pre>Xəzərin səthi dünya okeanının səviyyəsindən aşağıdadır və dayanmadan dəyişir. Peyklər onu 1992-ci ildən təxminən on gündən bir ölçür. Ən yüksək ölçü </span><b data-pre>−25,79 m</b><span data-pre> olub (25 iyun 1995); son ölçü </span><b data-pre>−28,76 m</b><span data-pre>-dir (21 dekabr 2026). İllik orta səviyyə 1995 ilə 2026 arasında </span><b data-pre>2,58 m</b><span data-pre> enib; son on ildə eniş ildə orta hesabla 14 sm-dir.</span><!--/pre--></p>
+
+  <section class="figure">
+    <div class="key"><span><i></i><span data-i18n="kAll"></span></span><span><i class="year"></i><span data-i18n="kYear"></span></span></div>
+    <p class="said" id="said" aria-live="polite"><!--pre--><span data-pre>Qrafikin üstünə gəlin və ya ox düymələri ilə gəzin: hər ölçünün tarixi və səviyyəsi burada görünəcək.</span><!--/pre--></p>
+    <div id="chart" tabindex="0" role="img"></div>
+    <details>
+      <summary data-i18n="tableH"></summary>
+      <div class="years" id="years"></div>
+    </details>
+  </section>
+
+  <section class="notes" id="notes"><!--pre--><h2 data-pre>Rəqəmlər haradandır</h2><p data-pre>Mənbə NASA-nın <a href="https://earth.gsfc.nasa.gov/gwm/lake/270">Global Water Monitor (G-REALM)</a> xidmətidir: TOPEX/Poseidon, Jason-1, Jason-2, Jason-3 və Sentinel-6A peyklərinin radar altimetrləri. Hər ölçü dənizi cənubdan şimala kəsən bir peyk izinin boyunca orta səviyyədir. Cəmi 1 317 ölçü, 16 oktyabr 1992 tarixindən; səhifə 24 dekabr 2026 tarixində yenilənib.</p><p data-pre>Hündürlük orta dəniz səviyyəsindən metrlə verilir (EGM2008 geoidi). Xəzəryanı ölkələrin işlətdiyi Baltik sistemi ilə rəqəmlər üst-üstə düşmür: məsələn, Mahaçqala stansiyası 2020-ci il üçün −28,07 m göstərir (<a href="https://doi.org/10.3390/w16121744">Safarov, Safarov, Bayramov, 2024</a>), burada isə həmin ilin ortası −27,59 m-dir. Ona görə mütləq rəqəmləri yox, dəyişməni müqayisə edin.</p><p data-pre>Nazik xəttdəki illik dalğa mövsümdür: səviyyə hər il qalxıb-enir. Qışda dənizin şimalı donur; buz üstündəki ölçülər daha az dəqiqdir. İllik orta yalnız ən azı on ayında ölçü olan illər üçün hesablanıb.</p><p data-pre>Xəzərin səviyyəsi alətlə 1837-ci ildən ölçülür, amma həmin uzun sıra açıq dərc olunmayıb (<a href="https://edmed.seadatanet.org/report/5412/">EDMED kataloqu</a>: yalnız elmi istifadə üçün). Ona görə bu səhifə peyk dövrü ilə, 1992-ci illə başlayır.</p><!--/pre--></section>
+  <!--related--><nav class="related"><div class="related-h"><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></div><ul>
+    <li><a href="/atlas/kulek/"><b><span data-l="az">Bakının küləkləri</span><span data-l="ru">Ветры Баку</span><span data-l="en">The winds of Baku</span></b><small><span data-l="az">«Küləklər şəhəri»ndə külək haradan əsir</span><span data-l="ru">Откуда дует ветер в «городе ветров»</span><span data-l="en">Where the wind blows from in the “city of winds”</span></small></a></li>
+    <li><a href="/atlas/hovze/"><b><span data-l="az">Kür–Araz hövzəsi</span><span data-l="ru">Бассейн Куры и Аракса</span><span data-l="en">The Kura–Araz basin</span></b><small><span data-l="az">Kür, Araz və onların bütün qolları mənbədən mənsəbədək, göllər və su anbarları, adları və uzunluqları ilə</span><span data-l="ru">Кура, Аракс и все их притоки от истока до устья, озёра и водохранилища</span><span data-l="en">The Kura, the Araz and all their tributaries from source to mouth, with the lakes and reservoirs, their names and lengths</span></small></a></li>
+    <li><a href="/atlas/isiqlar/"><b><span data-l="az">Işıqlar</span><span data-l="ru">Огни</span><span data-l="en">Lights</span></b><small><span data-l="az">İki Azərbaycanda insanlar harada yaşayır</span><span data-l="ru">Где живут люди в обоих Азербайджанах</span><span data-l="en">Where people live in both Azerbaijans</span></small></a></li>
+    <li><a href="/atlas/baki/"><b><span data-l="az">Şəhərlər necə böyüdü</span><span data-l="ru">Как росли города</span><span data-l="en">How the cities grew</span></b><small><span data-l="az">Bakı, Gəncə, Şuşa, Lənkəran, Zaqatala, Dərbənd və Təbrizin köhnə planları bugünkü şəhərin üstündə</span><span data-l="ru">Старые планы Баку, Гянджи, Шуши, Ленкорани, Закаталы, Дербента и Тебриза поверх нынешнего города</span><span data-l="en">Old plans of Baku, Ganja, Shusha, Lankaran, Zaqatala, Derbent and Tabriz laid over today's towns</span></small></a></li>
+  </ul></nav><!--/related-->
+</main>
+
+<script>
+(() => {
+const LANGS = ['az', 'ru', 'en'];
+const params = new URLSearchParams(location.search);
+let lang = (() => { const q = params.get('lang'); if (LANGS.includes(q)) return q; try { const s = localStorage.getItem('lang'); if (LANGS.includes(s)) return s; } catch {} return 'az'; })();
+const T = {
+  az: { doc: 'Xəzərin səviyyəsi: 1992-ci ildən bu günə, peykdən · Azad Bilik', crumb: '← Atlas', title: 'Xəzərin səviyyəsi',
+    lede: (d) => `Xəzərin səthi dünya okeanının səviyyəsindən aşağıdadır və dayanmadan dəyişir. Peyklər onu 1992-ci ildən təxminən on gündən bir ölçür. Ən yüksək ölçü <b>${d.top} m</b> olub (${d.topDate}); son ölçü <b>${d.last} m</b>-dir (${d.lastDate}). İllik orta səviyyə ${d.y0} ilə ${d.y1} arasında <b>${d.drop} m</b> enib; son on ildə eniş ildə orta hesabla ${d.rate} sm-dir.`,
+    kAll: 'Hər ölçü (təxminən on gündən bir)', kYear: 'İllik orta', level: 'dəniz səviyyəsindən', mean: (y) => `${y}, illik orta`, hint: 'Qrafikin üstünə gəlin və ya ox düymələri ilə gəzin: hər ölçünün tarixi və səviyyəsi burada görünəcək.',
+    top: 'ən yüksək', now: 'son ölçü', tableH: 'İllik orta səviyyələr, cədvəl', year: 'İl', m: 'm', n: 'ölçü',
+    aria: (d) => `Xəzərin səviyyəsi, ${d.from}–${d.to}: ${d.top} m-dən ${d.last} m-ə`, failed: 'Məlumat yüklənmədi. Bir az sonra yenidən cəhd edin.',
+    notesH: 'Rəqəmlər haradandır', notes: (d) => [
+      `Mənbə NASA-nın <a href="https://earth.gsfc.nasa.gov/gwm/lake/270">Global Water Monitor (G-REALM)</a> xidmətidir: TOPEX/Poseidon, Jason-1, Jason-2, Jason-3 və Sentinel-6A peyklərinin radar altimetrləri. Hər ölçü dənizi cənubdan şimala kəsən bir peyk izinin boyunca orta səviyyədir. Cəmi ${d.n} ölçü, ${d.fromDate} tarixindən; səhifə ${d.fetched} tarixində yenilənib.`,
+      `Hündürlük orta dəniz səviyyəsindən metrlə verilir (EGM2008 geoidi). Xəzəryanı ölkələrin işlətdiyi Baltik sistemi ilə rəqəmlər üst-üstə düşmür: məsələn, Mahaçqala stansiyası 2020-ci il üçün −28,07 m göstərir (<a href="https://doi.org/10.3390/w16121744">Safarov, Safarov, Bayramov, 2024</a>), burada isə həmin ilin ortası ${d.y2020} m-dir. Ona görə mütləq rəqəmləri yox, dəyişməni müqayisə edin.`,
+      `Nazik xəttdəki illik dalğa mövsümdür: səviyyə hər il qalxıb-enir. Qışda dənizin şimalı donur; buz üstündəki ölçülər daha az dəqiqdir. İllik orta yalnız ən azı on ayında ölçü olan illər üçün hesablanıb.`,
+      `Xəzərin səviyyəsi alətlə 1837-ci ildən ölçülür, amma həmin uzun sıra açıq dərc olunmayıb (<a href="https://edmed.seadatanet.org/report/5412/">EDMED kataloqu</a>: yalnız elmi istifadə üçün). Ona görə bu səhifə peyk dövrü ilə, 1992-ci illə başlayır.`] },
+  ru: { doc: 'Уровень Каспия: с 1992 года по сей день, со спутников · Azad Bilik', crumb: '← Атлас', title: 'Уровень Каспия',
+    lede: (d) => `Поверхность Каспия лежит ниже уровня мирового океана и всё время меняется. Спутники измеряют её с 1992 года примерно раз в десять дней. Самое высокое измерение — <b>${d.top} м</b> (${d.topDate}); последнее — <b>${d.last} м</b> (${d.lastDate}). Среднегодовой уровень между ${d.y0} и ${d.y1} годами опустился на <b>${d.drop} м</b>; за последние десять лет он падал в среднем на ${d.rate} см в год.`,
+    kAll: 'Каждое измерение (примерно раз в десять дней)', kYear: 'Среднее за год', level: 'от уровня моря', mean: (y) => `${y}, среднее за год`, hint: 'Наведите на график или двигайтесь стрелками: здесь появятся дата и уровень каждого измерения.',
+    top: 'максимум', now: 'последнее', tableH: 'Среднегодовые уровни, таблица', year: 'Год', m: 'м', n: 'измерений',
+    aria: (d) => `Уровень Каспия, ${d.from}–${d.to}: от ${d.top} м до ${d.last} м`, failed: 'Данные не загрузились. Попробуйте чуть позже.',
+    notesH: 'Откуда цифры', notes: (d) => [
+      `Источник — служба NASA <a href="https://earth.gsfc.nasa.gov/gwm/lake/270">Global Water Monitor (G-REALM)</a>: радиовысотомеры спутников TOPEX/Poseidon, Jason-1, Jason-2, Jason-3 и Sentinel-6A. Каждое измерение — средний уровень вдоль одной спутниковой трассы, пересекающей море с юга на север. Всего ${d.n} измерений, с ${d.fromDate}; страница обновлена ${d.fetched}.`,
+      `Высота дана в метрах над средним уровнем моря (геоид EGM2008). С Балтийской системой высот, принятой в прикаспийских странах, цифры не совпадают: например, пост в Махачкале даёт для 2020 года −28,07 м (<a href="https://doi.org/10.3390/w16121744">Сафаров, Сафаров, Байрамов, 2024</a>), а здесь среднее за тот же год ${d.y2020} м. Поэтому сравнивайте изменение, а не абсолютные значения.`,
+      `Годовая волна на тонкой линии — сезон: каждый год уровень поднимается и опускается. Зимой север моря замерзает; измерения надо льдом менее точны. Среднее за год посчитано только для лет, где измерения есть хотя бы в десяти месяцах.`,
+      `Уровень Каспия измеряют приборами с 1837 года, но этот длинный ряд не опубликован в открытом доступе (<a href="https://edmed.seadatanet.org/report/5412/">каталог EDMED</a>: только для научных целей). Поэтому страница начинается со спутниковой эпохи, с 1992 года.`] },
+  en: { doc: 'The level of the Caspian: 1992 to today, from orbit · Azad Bilik', crumb: '← Atlas', title: 'The level of the Caspian',
+    lede: (d) => `The surface of the Caspian lies below the level of the world ocean and never stops moving. Satellites have measured it about every ten days since 1992. The highest reading was <b>${d.top} m</b> (${d.topDate}); the latest is <b>${d.last} m</b> (${d.lastDate}). Between ${d.y0} and ${d.y1} the yearly mean fell by <b>${d.drop} m</b>; over the last ten years it has fallen by ${d.rate} cm a year on average.`,
+    kAll: 'Every reading (about one in ten days)', kYear: 'Yearly mean', level: 'from sea level', mean: (y) => `${y}, yearly mean`, hint: 'Point at the chart or move with the arrow keys: the date and level of each reading appear here.',
+    top: 'highest', now: 'latest', tableH: 'Yearly mean levels, as a table', year: 'Year', m: 'm', n: 'readings',
+    aria: (d) => `The level of the Caspian, ${d.from}–${d.to}: from ${d.top} m to ${d.last} m`, failed: 'The data did not load. Try again in a moment.',
+    notesH: 'Where the figures come from', notes: (d) => [
+      `The source is NASA's <a href="https://earth.gsfc.nasa.gov/gwm/lake/270">Global Water Monitor (G-REALM)</a>: the radar altimeters of the TOPEX/Poseidon, Jason-1, Jason-2, Jason-3 and Sentinel-6A satellites. Each reading is the mean level along one satellite track that crosses the sea from south to north. ${d.n} readings in all, from ${d.fromDate}; the page was brought up to date on ${d.fetched}.`,
+      `Heights are in metres above mean sea level (the EGM2008 geoid). They do not match the Baltic height system the Caspian states use: the Makhachkala gauge, for one, gives −28.07 m for 2020 (<a href="https://doi.org/10.3390/w16121744">Safarov, Safarov and Bayramov, 2024</a>), while the mean here for that year is ${d.y2020} m. So compare the change, not the absolute figures.`,
+      `The yearly wave in the thin line is the season: the level rises and falls every year. In winter the north of the sea freezes, and readings over ice are less exact. A yearly mean is given only for years with readings in at least ten months.`,
+      `The Caspian's level has been measured by instrument since 1837, but that long series is not openly published (<a href="https://edmed.seadatanet.org/report/5412/">EDMED catalogue</a>: academic use only). That is why this page begins with the satellite era, in 1992.`] },
+};
+const t = (k) => T[lang][k];
+const loc = () => (lang === 'en' ? 'en-GB' : lang);
+const num = (v, d = 2) => new Intl.NumberFormat(lang === 'en' ? 'en-GB' : 'ru-RU', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v).replace('-', '−');
+// Browsers do not all know Azerbaijani month names (Chrome writes «M06»), so they are spelt out here
+const AZ = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avqust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'];
+const day = (d) => (lang === 'az' ? `${+d.slice(8)} ${AZ[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`
+  : new Intl.DateTimeFormat(loc(), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`)));
+const time = (d) => Date.parse(`${d}T00:00:00Z`);
+let data = null, at = null, geo = null;
+
+function facts() {
+  const Y = data.years, a = Y.reduce((p, q) => (q[1] > p[1] ? q : p)), b = Y.at(-1), ten = Y.at(-11);
+  return { top: num(data.top[1]), topDate: day(data.top[0]), last: num(data.points.at(-1)[1]), lastDate: day(data.points.at(-1)[0]),
+    y0: a[0], y1: b[0], drop: num(a[1] - b[1]), rate: num((ten[1] - b[1]) * 10, 0), n: new Intl.NumberFormat(lang === 'en' ? 'en-GB' : 'ru-RU').format(data.points.length),
+    from: data.points[0][0].slice(0, 4), to: data.points.at(-1)[0].slice(0, 4), fromDate: day(data.points[0][0]), fetched: day(data.fetched), y2020: num(Y.find(([y]) => y === 2020)?.[1] ?? NaN) };
+}
+function chart() {
+  const el = document.getElementById('chart');
+  if (!data) return;
+  const W = Math.max(320, el.clientWidth), narrow = W < 560, H = narrow ? 320 : 440, m = { t: 26, r: narrow ? 14 : 24, b: 30, l: 46 };
+  const P = data.points, x0 = Date.UTC(+P[0][0].slice(0, 4), 0, 1), x1 = Date.UTC(+P.at(-1)[0].slice(0, 4) + 1, 0, 1);
+  const lo = Math.floor(data.low[1] * 2) / 2, hi = Math.ceil(data.top[1] * 2) / 2;
+  const x = (ms) => m.l + (W - m.l - m.r) * (ms - x0) / (x1 - x0), y = (v) => m.t + (H - m.t - m.b) * (hi - v) / (hi - lo);
+  geo = { x, W, m, H, y };
+  let s = '';
+  for (let v = lo; v <= hi + 1e-9; v += .5) s += `<line class="grid" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${num(v, 1)}</text>`;
+  for (let yr = Math.ceil(+P[0][0].slice(0, 4) / 5) * 5; yr <= +P.at(-1)[0].slice(0, 4); yr += narrow ? 10 : 5) s += `<text x="${x(Date.UTC(yr, 0, 1))}" y="${H - m.b + 20}" text-anchor="middle">${yr}</text><line class="grid" x1="${x(Date.UTC(yr, 0, 1))}" x2="${x(Date.UTC(yr, 0, 1))}" y1="${H - m.b}" y2="${H - m.b + 5}"/>`;
+  s += `<path class="all" d="${P.map(([d, h], i) => `${i ? 'L' : 'M'}${x(time(d)).toFixed(1)},${y(h).toFixed(1)}`).join('')}"/>`;
+  const mid = (yr) => x(Date.UTC(yr, 6, 2));
+  s += `<path class="mean" d="${data.years.map(([yr, h], i) => `${i ? 'L' : 'M'}${mid(yr).toFixed(1)},${y(h).toFixed(1)}`).join('')}"/>`;
+  s += data.years.map(([yr, h]) => `<circle class="dot" cx="${mid(yr).toFixed(1)}" cy="${y(h).toFixed(1)}" r="${narrow ? 2.5 : 3.5}"/>`).join('');
+  const last = P.at(-1);
+  s += `<text class="note" x="${x(time(data.top[0])) + 8}" y="${y(data.top[1]) - 8}">${num(data.top[1])} ${t('m')} · ${t('top')}</text>`;
+  s += `<text class="note" x="${x(time(last[0])) - 6}" y="${y(last[1]) + 20}" text-anchor="end">${num(last[1])} ${t('m')} · ${t('now')}</text>`;
+  s += `<g class="cur" id="cur" hidden><line y1="${m.t}" y2="${H - m.b}"/><circle r="4.5"/></g>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true">${s}</svg>`;
+  el.setAttribute('aria-label', t('aria')(facts()));
+  mark();
+}
+function mark() {
+  const cur = document.getElementById('cur'), said = document.getElementById('said');
+  if (!cur || !geo) return;
+  if (at == null) { cur.setAttribute('hidden', ''); said.textContent = t('hint'); said.style.color = 'var(--muted)'; return; }
+  const [d, h] = data.points[at], px = geo.x(time(d)), py = geo.y(h);
+  cur.removeAttribute('hidden');
+  cur.querySelector('line').setAttribute('x1', px); cur.querySelector('line').setAttribute('x2', px);
+  cur.querySelector('circle').setAttribute('cx', px); cur.querySelector('circle').setAttribute('cy', py);
+  said.style.color = '';
+  said.innerHTML = `${day(d)}: <b>${num(h)} ${t('m')}</b> ${t('level')}`;
+}
+const chartEl = document.getElementById('chart');
+chartEl.addEventListener('pointermove', (e) => {
+  if (!geo) return;
+  const r = chartEl.getBoundingClientRect(), px = (e.clientX - r.left) * geo.W / r.width;
+  let best = 0, gap = Infinity;
+  data.points.forEach(([d], i) => { const g = Math.abs(geo.x(time(d)) - px); if (g < gap) { gap = g; best = i; } });
+  at = best; mark();
+});
+chartEl.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { at = null; mark(); } });
+chartEl.addEventListener('keydown', (e) => {
+  const step = { ArrowLeft: -1, ArrowRight: 1, PageUp: -36, PageDown: 36, Home: -1e6, End: 1e6 }[e.key];
+  if (!step || !data) return;
+  e.preventDefault();
+  at = Math.max(0, Math.min(data.points.length - 1, (at ?? data.points.length - 1) + step)); mark();
+});
+
+function draw() {
+  if (!data) return;
+  const d = facts();
+  document.getElementById('lede').innerHTML = t('lede')(d);
+  document.getElementById('notes').innerHTML = `<h2>${t('notesH')}</h2>` + t('notes')(d).map((p) => `<p>${p}</p>`).join('');
+  document.getElementById('years').innerHTML = `<table><thead><tr><th>${t('year')}</th><th>${t('m')}</th><th>${t('n')}</th></tr></thead><tbody>${data.years.map(([y, h, n]) => `<tr><td>${y}</td><td>${num(h)}</td><td>${n}</td></tr>`).join('')}</tbody></table>`;
+  chart();
+}
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t('doc');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('main [data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
+  draw();
+}
+document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+  const q = new URLSearchParams(location.search); if (lang === 'az') q.delete('lang'); else q.set('lang', lang); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  applyLang();
+}));
+let wait; addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(chart, 120); });
+addEventListener('themechange', () => setTimeout(chart));
+applyLang();
+fetch('data/level.json').then((r) => r.json()).then((d) => { data = d; draw(); }).catch(() => { document.getElementById('said').textContent = t('failed'); });
+})();
+</script>
+</body>
+</html>

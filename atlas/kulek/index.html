@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/shared/theme.js"></script>
+<title>Bakının küləkləri: külək haradan əsir, otuz ilin hər saatı · Azad Bilik</title>
+<meta name="description" content="Bakıda külək haradan və nə qədər güclü əsir: 1996–2025-ci illərin hər saatı bir külək gülündə, aylar üzrə, və indi əsən külək. Where Baku's wind blows from and how hard: every hour of 1996–2025 on one wind rose, month by month, and the wind right now. Откуда и как сильно дует ветер в Баку: роза ветров за тридцать лет.">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://azadbilik.org/atlas/kulek/">
+<meta property="og:title" content="Bakının küləkləri · Azad Bilik">
+<meta property="og:description" content="Bakıda külək haradan və nə qədər güclü əsir: otuz ilin hər saatı bir külək gülündə.">
+<meta property="og:image" content="https://azadbilik.org/og.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/core.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script>
+  (() => { const L = ['az', 'ru', 'en']; let l = new URLSearchParams(location.search).get('lang'); if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch {} } if (L.includes(l)) document.documentElement.lang = l; })();
+</script>
+<style>
+  :root { color-scheme: light dark; --c0: color-mix(in oklab, var(--accent) 14%, var(--paper)); --c1: color-mix(in oklab, var(--accent) 34%, var(--paper)); --c2: color-mix(in oklab, var(--accent) 58%, var(--paper)); --c3: color-mix(in oklab, var(--accent) 80%, var(--paper)); --c4: var(--accent); }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: currentColor; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+  ::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 2.5rem var(--gutter, 1.5rem) 4rem; }
+  .crumb { font-size: .875rem; color: var(--muted); text-decoration: none; }
+  .crumb:hover { color: var(--ink); }
+  h1 { font: 400 clamp(2rem, 5vw, 3rem)/1.08 var(--serif); letter-spacing: -.01em; margin-top: .5rem; text-wrap: balance; }
+  .lede { max-width: 42rem; margin-top: .9rem; font: 400 var(--t-lg)/1.6 var(--serif); text-wrap: pretty; }
+  .lede b { font-weight: 500; white-space: nowrap; }
+  .now { margin-top: 1.25rem; font-size: .9375rem; font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: .6rem; }
+  .now svg { width: 1.25rem; height: 1.25rem; flex: none; color: var(--accent); }
+  .now b { font-weight: 500; }
+  .now small { color: var(--muted); font-size: inherit; }
+  .stage { margin-top: 2rem; display: grid; grid-template-columns: minmax(0, 30rem) minmax(0, 1fr); gap: 2rem 3rem; align-items: start; }
+  #rose svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #rose text { font: 400 12px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+  #rose .tick { paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+  #rose .card { font-weight: 500; fill: var(--ink); font-size: 13px; }
+  #rose .ring { fill: none; stroke: var(--rule); }
+  #rose .petal { stroke: var(--paper); stroke-width: 1; }
+  #rose .hit { fill: transparent; cursor: default; }
+  #rose .hit:hover + g .petal, #rose g.on .petal { stroke: var(--ink); }
+  #rose .nowmark { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .side h2 { font: 400 1.5rem/1.2 var(--serif); }
+  .said { min-height: 3.2rem; margin-top: .5rem; font-size: .9375rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .said b { font-weight: 500; color: var(--ink); }
+  .legend { margin-top: 1rem; display: grid; gap: .3rem; font-size: .875rem; font-variant-numeric: tabular-nums; }
+  .legend div { display: grid; grid-template-columns: 1.1rem 8.5rem 1fr 3rem; gap: .6rem; align-items: center; }
+  .legend i { width: 1.1rem; height: 1.1rem; border-radius: 2px; background: var(--c); border: 1px solid var(--rule); }
+  .legend span { color: var(--muted); }
+  .legend u { height: .5rem; background: var(--c); border-radius: 1px; text-decoration: none; width: calc(var(--s) * 1%); min-width: 1px; border: 1px solid var(--rule); }
+  .legend b { font-weight: 400; text-align: right; }
+  .months { margin-top: 2rem; display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: .25rem; }
+  .months button { padding: .4rem .1rem .5rem; border-radius: var(--r-2, 6px); text-align: center; font-size: .75rem; color: var(--muted); border: 1px solid transparent; transition: background var(--fast), color var(--fast); }
+  .months button:hover { background: var(--hover); color: var(--ink); }
+  .months button[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); }
+  .months svg { display: block; width: 100%; max-width: 3.5rem; height: auto; margin: 0 auto .2rem; }
+  .months .petal { fill: var(--muted); }
+  .months button[aria-pressed="true"] .petal { fill: var(--accent); }
+  .years { margin-top: 3rem; }
+  .years h2 { font: 400 1.375rem var(--serif); }
+  .years p { margin-top: .3rem; max-width: 42rem; font-size: .9375rem; color: var(--muted); }
+  #bars { margin-top: 1rem; }
+  #bars svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #bars text { font: 400 12px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+  #bars rect { fill: var(--c2); }
+  #bars rect:hover { fill: var(--accent); }
+  #bars .grid { stroke: var(--rule); }
+  .notes { margin-top: 3rem; max-width: 42rem; display: grid; gap: .8rem; font-size: .9375rem; color: var(--muted); }
+  .notes h2 { font: 400 1.375rem var(--serif); color: var(--ink); }
+  .notes a { text-decoration-color: var(--muted); }
+  @media (max-width: 52rem) { .stage { grid-template-columns: 1fr; } .months { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+  @media (max-width: 40rem) { .wrap { padding-top: 1.5rem; } }
+</style>
+</head>
+<body>
+<header class="hub-header"><!--pre--><a data-pre class="brand" href="/"> Azad Bilik </a><nav data-pre><a href="https://kitabxana.az"><span data-l="az">Kitabxana</span><span data-l="ru">Библиотека</span><span data-l="en">Library</span></a><div class="grp"><span><span data-l="az">Sənət</span><span data-l="ru">Искусство</span><span data-l="en">Art</span></span><div class="menu"><a href="/qalereya/"><span data-l="az">Qalereya</span><span data-l="ru">Галерея</span><span data-l="en">Gallery</span></a><a href="/qalereya/tarix/"><span data-l="az">İncəsənət tarixi</span><span data-l="ru">История искусства</span><span data-l="en">History of art</span></a><a href="/xalca/"><span data-l="az">Xalçalar</span><span data-l="ru">Ковры</span><span data-l="en">Carpets</span></a></div></div><div class="grp here"><span><span data-l="az">Xəritələr</span><span data-l="ru">Карты</span><span data-l="en">Maps</span></span><div class="menu"><a href="/xeriteler/"><span data-l="az">Ədəbi xəritələr</span><span data-l="ru">Литературные карты</span><span data-l="en">Literary maps</span></a><a href="/atlas/"><span data-l="az">Atlas</span><span data-l="ru">Атлас</span><span data-l="en">Atlas</span></a><a href="/gezinti/"><span data-l="az">Gəzinti</span><span data-l="ru">Прогулки</span><span data-l="en">Walks</span></a></div></div><a href="/musiqi/"><span data-l="az">Musiqi</span><span data-l="ru">Музыка</span><span data-l="en">Music</span></a><div class="grp"><span><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></span><div class="menu"><a href="/sebeke/"><span data-l="az">Şəbəkələr</span><span data-l="ru">Сети</span><span data-l="en">Networks</span></a><a href="/soz/"><span data-l="az">Söz ehtiyatı</span><span data-l="ru">Словарь поэтов</span><span data-l="en">Poets’ vocabulary</span></a><a href="/sexsler/"><span data-l="az">Şəxslər</span><span data-l="ru">Персоналии</span><span data-l="en">People</span></a></div></div><a href="/arxiv/"><span data-l="az">Arxiv</span><span data-l="ru">Архив</span><span data-l="en">Archive</span></a><div class="grp"><span><span data-l="az">Alətlər</span><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></span><div class="menu"><a href="/herfler/"><span data-l="az">Hərfləri qaytar</span><span data-l="ru">Вернуть буквы</span><span data-l="en">Restore letters</span></a><a href="/orfoqrafiya/"><span data-l="az">Orfoqrafiya lüğəti</span><span data-l="ru">Проверка орфографии</span><span data-l="en">Spell-checker</span></a><a href="/bagisla/"><span data-l="az">Mətn bağışla</span><span data-l="ru">Подарить текст</span><span data-l="en">Donate a text</span></a></div></div></nav><span data-pre class="langs"><span>AZ</span><span>RU</span><span>EN</span></span><!--/pre--></header>
+<script src="/shared/header.js"></script>
+
+<main class="wrap">
+  <a class="crumb" href="/atlas/" data-keep-lang data-i18n="crumb">← Atlas</a>
+  <h1 data-i18n="title">Bakının küləkləri</h1>
+  <p class="lede" id="lede"><!--pre--><span data-pre>Bakını «küləklər şəhəri» adlandırırlar. 1996–2025-ci illərin 262 992 saatının hər birində küləyin haradan əsdiyini saydıq. Saatların </span><b data-pre>46%</b><span data-pre>-ində külək şimaldan gəlir: xəzri buradan əsir. </span><b data-pre>27%</b><span data-pre>-ində cənubdan: gilavarın tərəfi. Qalan bütün istiqamətlərə cəmi 27% düşür. Saatların 7%-i güclü küləklidir (11 m/s və daha çox).</span><!--/pre--></p>
+  <p class="now" id="now" hidden><!--pre--><span data-pre> <b>İndi:</b> cənubdan 5,7 m/s, şiddətlənəndə 9,3 m/s <small>(05:30, hava modelinin hesabı)</small> </span><!--/pre--></p>
+
+  <section class="stage">
+    <div id="rose"></div>
+    <div class="side">
+      <h2 id="period"><!--pre--><span data-pre>Bütün il, 1996–2025</span><!--/pre--></h2>
+      <p class="said" id="said" aria-live="polite"><!--pre--><span data-pre>Ləçəyin uzunluğu küləyin o tərəfdən əsdiyi saatların payıdır; rəng nə qədər tünddürsə, külək o qədər güclüdür. Ləçəyin üstünə gəlin.</span><!--/pre--></p>
+      <div class="legend" id="legend"></div>
+    </div>
+  </section>
+  <div class="months" id="months" role="group"><!--pre--><span data-pre>İl</span><span data-pre>Yan</span><span data-pre>Fev</span><span data-pre>Mar</span><span data-pre>Apr</span><span data-pre>May</span><span data-pre>İyn</span><span data-pre>İyl</span><span data-pre>Avq</span><span data-pre>Sen</span><span data-pre>Okt</span><span data-pre>Noy</span><span data-pre>Dek</span><!--/pre--></div>
+
+  <section class="years">
+    <h2 data-i18n="yearsH"></h2>
+    <p id="yearsP"><!--pre--><span data-pre>Ən azı bir saatı 11 m/s və ya daha güclü küləklə keçən günlərin sayı. Otuz ilin ortası ildə 71 gündür; ən çoxu 2001-ci ildə (88), ən azı 2003-ci ildə (57). Aydın bir artım və ya azalma görünmür.</span><!--/pre--></p>
+    <div id="bars"></div>
+  </section>
+
+  <section class="notes" id="notes"><!--pre--><h2 data-pre>Rəqəmlər haradandır</h2><p data-pre>Mənbə <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a> xidmətinin verdiyi ERA5 reanalizidir (ECMWF / Copernicus, CC BY 4.0). Bu, meteostansiyanın qeydi deyil: hava modeli keçmiş havanı bütün ölçmələr əsasında təxminən 25 km-lik tor üzrə yenidən hesablayır. Bakıya ən yaxın tor nöqtəsi götürülüb (40,50° Şm, 49,75° Şq), yəni Abşeronun bir parçasının ortalaması.</p><p data-pre>Külək yerdən on metr hündürlükdə, saatlıq orta sürətlə verilir. Qısa şiddətlənmələr və binalar arasındakı küləklər burada görünmür, ona görə şəhərdə hiss olunan külək bundan güclü ola bilər. «Şimaldan» dedikdə şimal-şimal-qərb, şimal və şimal-şimal-şərq, «cənubdan» dedikdə cənub-cənub-şərq, cənub və cənub-cənub-qərb birlikdə sayılıb.</p><p data-pre>Xəzri şimal, gilavar cənub küləyinin xalq arasındakı adıdır; burada onları yalnız istiqamətə görə ayırırıq, havanın soyuq və ya isti olmasına baxmırıq.</p><p data-pre>«İndi» sətri səhifə açılanda Open-Meteo-nun proqnoz xidmətindən alınır; bunun üçün brauzeriniz həmin xidmətə müraciət edir. Alınmasa, sətir göstərilmir.</p><!--/pre--></section>
+  <!--related--><nav class="related"><div class="related-h"><span data-l="az">Bununla əlaqəli</span><span data-l="ru">По теме</span><span data-l="en">See also</span></div><ul>
+    <li><a href="/atlas/xezer/"><b><span data-l="az">Xəzərin səviyyəsi</span><span data-l="ru">Уровень Каспия</span><span data-l="en">The level of the Caspian</span></b><small><span data-l="az">Xəzərin səviyyəsi 1992-ci ildən bu günədək, peyklərin on gündən bir ölçdüyü kimi</span><span data-l="ru">Уровень Каспия с 1992 года по сей день, как его раз в десять дней измеряют спутники</span><span data-l="en">The level of the Caspian from 1992 to today, as satellites measure it every ten days</span></small></a></li>
+    <li><a href="/atlas/baki/"><b><span data-l="az">Şəhərlər necə böyüdü</span><span data-l="ru">Как росли города</span><span data-l="en">How the cities grew</span></b><small><span data-l="az">Bakı, Gəncə, Şuşa, Lənkəran, Zaqatala, Dərbənd və Təbrizin köhnə planları bugünkü şəhərin üstündə</span><span data-l="ru">Старые планы Баку, Гянджи, Шуши, Ленкорани, Закаталы, Дербента и Тебриза поверх нынешнего города</span><span data-l="en">Old plans of Baku, Ganja, Shusha, Lankaran, Zaqatala, Derbent and Tabriz laid over today's towns</span></small></a></li>
+    <li><a href="/atlas/hovze/"><b><span data-l="az">Kür–Araz hövzəsi</span><span data-l="ru">Бассейн Куры и Аракса</span><span data-l="en">The Kura–Araz basin</span></b><small><span data-l="az">Kür, Araz və onların bütün qolları mənbədən mənsəbədək, göllər və su anbarları, adları və uzunluqları ilə</span><span data-l="ru">Кура, Аракс и все их притоки от истока до устья, озёра и водохранилища</span><span data-l="en">The Kura, the Araz and all their tributaries from source to mouth, with the lakes and reservoirs, their names and lengths</span></small></a></li>
+    <li><a href="/gezinti/icerisheher/"><b><span data-l="az">İçərişəhər</span><span data-l="ru">Ичеришехер</span><span data-l="en">İçərişəhər, the Old City</span></b><small><span data-l="az">Qala qapıları, Qız qalası, Şirvanşahlar sarayı, məscidlər, hamamlar, karvansaralar və muzeylər</span><span data-l="ru">Крепостные ворота, Девичья башня, дворец Ширваншахов, мечети, бани, караван-сараи и музеи</span><span data-l="en">The gates, the Maiden Tower, the Shirvanshahs' palace, mosques, bathhouses, caravanserais and museums</span></small></a></li>
+  </ul></nav><!--/related-->
+</main>
+
+<script>
+(() => {
+const LANGS = ['az', 'ru', 'en'];
+const params = new URLSearchParams(location.search);
+let lang = (() => { const q = params.get('lang'); if (LANGS.includes(q)) return q; try { const s = localStorage.getItem('lang'); if (LANGS.includes(s)) return s; } catch {} return 'az'; })();
+let month = (() => { const m = +params.get('m'); return m >= 1 && m <= 12 ? m - 1 : -1; })();   // −1: the whole year
+const T = {
+  az: { doc: 'Bakının küləkləri: külək haradan əsir, otuz ilin hər saatı · Azad Bilik', crumb: '← Atlas', title: 'Bakının küləkləri',
+    lede: (d) => `Bakını «küləklər şəhəri» adlandırırlar. ${d.from}–${d.to}-ci illərin ${d.hours} saatının hər birində küləyin haradan əsdiyini saydıq. Saatların <b>${d.north}%</b>-ində külək şimaldan gəlir: xəzri buradan əsir. <b>${d.south}%</b>-ində cənubdan: gilavarın tərəfi. Qalan bütün istiqamətlərə cəmi ${d.rest}% düşür. Saatların ${d.strong}%-i güclü küləklidir (11 m/s və daha çox).`,
+    card: ['Şm', 'Şq', 'C', 'Qb'], dir: ['şimaldan', 'şimal-şimal-şərqdən', 'şimal-şərqdən', 'şərq-şimal-şərqdən', 'şərqdən', 'şərq-cənub-şərqdən', 'cənub-şərqdən', 'cənub-cənub-şərqdən', 'cənubdan', 'cənub-cənub-qərbdən', 'cənub-qərbdən', 'qərb-cənub-qərbdən', 'qərbdən', 'qərb-şimal-qərbdən', 'şimal-qərbdən', 'şimal-şimal-qərbdən'],
+    months: ['Yan', 'Fev', 'Mar', 'Apr', 'May', 'İyn', 'İyl', 'Avq', 'Sen', 'Okt', 'Noy', 'Dek'], monthsFull: ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'İyun', 'İyul', 'Avqust', 'Sentyabr', 'Oktyabr', 'Noyabr', 'Dekabr'],
+    all: 'İl', allFull: 'Bütün il', ms: 'm/s', under: (a) => `${a} m/s-dən az`, over: (a) => `${a} m/s və çox`, between: (a, b) => `${a}–${b} m/s`,
+    hint: 'Ləçəyin uzunluğu küləyin o tərəfdən əsdiyi saatların payıdır; rəng nə qədər tünddürsə, külək o qədər güclüdür. Ləçəyin üstünə gəlin.',
+    petal: (d) => `<b>${d.dir}</b>: saatların <b>${d.share}%</b>-i. Onların ${d.strong}%-i güclü küləkdir (11 m/s və çox).`,
+    now: (d) => `<span><b>İndi:</b> ${d.dir} ${d.v} m/s, şiddətlənəndə ${d.g} m/s <small>(${d.t}, hava modelinin hesabı)</small></span>`,
+    yearsH: 'Küləkli günlər, ilbəil', yearsP: (d) => `Ən azı bir saatı 11 m/s və ya daha güclü küləklə keçən günlərin sayı. Otuz ilin ortası ildə ${d.mean} gündür; ən çoxu ${d.maxY}-ci ildə (${d.max}), ən azı ${d.minY}-ci ildə (${d.min}). Aydın bir artım və ya azalma görünmür.`,
+    days: (y, n) => `${y}: ${n} gün`, aria: 'Bakıda küləyin istiqamətləri üzrə külək gülü', failed: 'Məlumat yüklənmədi. Bir az sonra yenidən cəhd edin.',
+    notesH: 'Rəqəmlər haradandır', notes: (d) => [
+      `Mənbə <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a> xidmətinin verdiyi ERA5 reanalizidir (ECMWF / Copernicus, CC BY 4.0). Bu, meteostansiyanın qeydi deyil: hava modeli keçmiş havanı bütün ölçmələr əsasında təxminən 25 km-lik tor üzrə yenidən hesablayır. Bakıya ən yaxın tor nöqtəsi götürülüb (${d.cell}), yəni Abşeronun bir parçasının ortalaması.`,
+      `Külək yerdən on metr hündürlükdə, saatlıq orta sürətlə verilir. Qısa şiddətlənmələr və binalar arasındakı küləklər burada görünmür, ona görə şəhərdə hiss olunan külək bundan güclü ola bilər. «Şimaldan» dedikdə şimal-şimal-qərb, şimal və şimal-şimal-şərq, «cənubdan» dedikdə cənub-cənub-şərq, cənub və cənub-cənub-qərb birlikdə sayılıb.`,
+      `Xəzri şimal, gilavar cənub küləyinin xalq arasındakı adıdır; burada onları yalnız istiqamətə görə ayırırıq, havanın soyuq və ya isti olmasına baxmırıq.`,
+      `«İndi» sətri səhifə açılanda Open-Meteo-nun proqnoz xidmətindən alınır; bunun üçün brauzeriniz həmin xidmətə müraciət edir. Alınmasa, sətir göstərilmir.`] },
+  ru: { doc: 'Ветры Баку: откуда дует ветер, каждый час за тридцать лет · Azad Bilik', crumb: '← Атлас', title: 'Ветры Баку',
+    lede: (d) => `Баку называют «городом ветров». Мы посчитали, откуда дул ветер в каждый из ${d.hours} часов ${d.from}–${d.to} годов. В <b>${d.north}%</b> часов ветер приходит с севера: отсюда дует хазри. В <b>${d.south}%</b> — с юга: это сторона гилавара. На все остальные направления приходится только ${d.rest}%. В ${d.strong}% часов ветер сильный (11 м/с и больше).`,
+    card: ['С', 'В', 'Ю', 'З'], dir: ['с севера', 'с северо-северо-востока', 'с северо-востока', 'с востоко-северо-востока', 'с востока', 'с востоко-юго-востока', 'с юго-востока', 'с юго-юго-востока', 'с юга', 'с юго-юго-запада', 'с юго-запада', 'с западо-юго-запада', 'с запада', 'с западо-северо-запада', 'с северо-запада', 'с северо-северо-запада'],
+    months: ['Янв', 'Фев', 'Мар', 'Апр', 'Май', 'Июн', 'Июл', 'Авг', 'Сен', 'Окт', 'Ноя', 'Дек'], monthsFull: ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'],
+    all: 'Год', allFull: 'Весь год', ms: 'м/с', under: (a) => `меньше ${a} м/с`, over: (a) => `${a} м/с и больше`, between: (a, b) => `${a}–${b} м/с`,
+    hint: 'Длина лепестка — доля часов, когда ветер дул с этой стороны; чем темнее цвет, тем сильнее ветер. Наведите на лепесток.',
+    petal: (d) => `<b>${d.dir}</b>: <b>${d.share}%</b> часов. Из них ${d.strong}% — сильный ветер (11 м/с и больше).`,
+    now: (d) => `<span><b>Сейчас:</b> ${d.dir}, ${d.v} м/с, порывы до ${d.g} м/с <small>(${d.t}, расчёт погодной модели)</small></span>`,
+    yearsH: 'Ветреные дни по годам', yearsP: (d) => `Число дней, в которых хотя бы один час прошёл с ветром 11 м/с и сильнее. В среднем за тридцать лет — ${d.mean} в год; больше всего в ${d.maxY} году (${d.max}), меньше всего в ${d.minY} (${d.min}). Явного роста или спада не видно.`,
+    days: (y, n) => `${y}: ${n} дн.`, aria: 'Роза ветров Баку по направлениям', failed: 'Данные не загрузились. Попробуйте чуть позже.',
+    notesH: 'Откуда цифры', notes: (d) => [
+      `Источник — реанализ ERA5 (ECMWF / Copernicus, CC BY 4.0), который отдаёт служба <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a>. Это не запись метеостанции: погодная модель заново рассчитывает прошлую погоду по всем наблюдениям на сетке с шагом около 25 км. Взят ближайший к Баку узел сетки (${d.cell}), то есть среднее по куску Апшерона.`,
+      `Ветер дан на высоте десяти метров, средней скоростью за час. Короткие порывы и ветер между домами здесь не видны, поэтому в городе ветер может ощущаться сильнее. «С севера» — это северо-северо-запад, север и северо-северо-восток вместе; «с юга» — юго-юго-восток, юг и юго-юго-запад.`,
+      `Хазри и гилавар — народные названия северного и южного ветра; здесь они разделены только по направлению, без учёта того, холодный воздух или тёплый.`,
+      `Строка «Сейчас» берётся при открытии страницы из службы прогноза Open-Meteo: для этого ваш браузер обращается к ней. Если не получилось, строка не показывается.`] },
+  en: { doc: 'The winds of Baku: where the wind blows from, every hour of thirty years · Azad Bilik', crumb: '← Atlas', title: 'The winds of Baku',
+    lede: (d) => `Baku is called the “city of winds”. We counted where the wind came from in each of the ${d.hours} hours of ${d.from}–${d.to}. In <b>${d.north}%</b> of them it comes from the north, where the khazri blows from. In <b>${d.south}%</b> it comes from the south, the gilavar's side. Every other direction together gets only ${d.rest}%. In ${d.strong}% of hours the wind is strong (11 m/s or more).`,
+    card: ['N', 'E', 'S', 'W'], dir: ['from the north', 'from the north-north-east', 'from the north-east', 'from the east-north-east', 'from the east', 'from the east-south-east', 'from the south-east', 'from the south-south-east', 'from the south', 'from the south-south-west', 'from the south-west', 'from the west-south-west', 'from the west', 'from the west-north-west', 'from the north-west', 'from the north-north-west'],
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], monthsFull: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    all: 'Year', allFull: 'The whole year', ms: 'm/s', under: (a) => `under ${a} m/s`, over: (a) => `${a} m/s and over`, between: (a, b) => `${a}–${b} m/s`,
+    hint: 'A petal’s length is the share of hours the wind came from that side; the darker the colour, the stronger the wind. Point at a petal.',
+    petal: (d) => `<b>${d.dir}</b>: <b>${d.share}%</b> of hours. Of those, ${d.strong}% are strong wind (11 m/s and over).`,
+    now: (d) => `<span><b>Now:</b> ${d.dir} at ${d.v} m/s, gusting to ${d.g} m/s <small>(${d.t}, a weather model's estimate)</small></span>`,
+    yearsH: 'Windy days, year by year', yearsP: (d) => `The number of days with at least one hour of wind at 11 m/s or more. The thirty-year mean is ${d.mean} a year; the most came in ${d.maxY} (${d.max}), the fewest in ${d.minY} (${d.min}). No clear rise or fall shows.`,
+    days: (y, n) => `${y}: ${n} days`, aria: 'Wind rose of Baku by direction', failed: 'The data did not load. Try again in a moment.',
+    notesH: 'Where the figures come from', notes: (d) => [
+      `The source is the ERA5 reanalysis (ECMWF / Copernicus, CC BY 4.0) as served by <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a>. It is not a weather station's record: a weather model recomputes past weather from all observations on a grid about 25 km wide. The grid point nearest Baku is used (${d.cell}), so the figures are an average over a piece of Absheron.`,
+      `Wind is given ten metres above the ground, as the mean speed over an hour. Short gusts and the wind between buildings do not show here, so the wind felt in the city can be stronger. “From the north” counts north-north-west, north and north-north-east together; “from the south” counts south-south-east, south and south-south-west.`,
+      `Khazri and gilavar are the popular names of the north and the south wind; here they are told apart by direction alone, not by whether the air is cold or warm.`,
+      `The “Now” line is fetched from Open-Meteo's forecast service when the page opens, which means your browser contacts that service. If that fails, the line is not shown.`] },
+};
+const t = (k) => T[lang][k];
+const num = (v, d = 0) => new Intl.NumberFormat(lang === 'en' ? 'en-GB' : 'ru-RU', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
+let data = null, current = null, on = null;
+const NORTH = [15, 0, 1], SOUTH = [7, 8, 9];
+const sum = (a) => a.reduce((p, q) => p + q, 0);
+// counts[dir][class] for one month or for the whole year
+const counts = (m) => (m < 0 ? Array.from({ length: 16 }, (_, d) => data.months[0][d].map((_, c) => sum(data.months.map((mo) => mo[d][c])))) : data.months[m]);
+const polar = (r, deg) => { const a = (deg - 90) * Math.PI / 180; return [r * Math.cos(a), r * Math.sin(a)]; };
+const wedge = (r0, r1, a0, a1) => { const p = (r, a) => polar(r, a).map((v) => v.toFixed(2)).join(','); return `M${p(r0, a0)}L${p(r1, a0)}A${r1},${r1} 0 0 1 ${p(r1, a1)}L${p(r0, a1)}A${r0},${r0} 0 0 0 ${p(r0, a0)}Z`; };
+const dir8 = (deg) => t('dir')[(Math.round(deg / 45) % 8) * 2];
+
+function rose() {
+  const C = counts(month), total = sum(C.map(sum)), shares = C.map((c) => sum(c) / total);
+  const top = Math.max(.1, Math.ceil(Math.max(...shares) * 20) / 20), R = 200, hole = 14, step = top > .2 ? .1 : .05;
+  const rad = (s) => hole + (R - hole) * s / top;
+  let s = '';
+  for (let v = step; v <= top + 1e-9; v += step) { const [lx, ly] = polar(rad(v), 101.25); s += `<circle class="ring" r="${rad(v)}"/><text class="tick" x="${lx}" y="${ly + 4}" text-anchor="middle">${num(v * 100)}%</text>`; }
+  t('card').forEach((c, i) => { const [x, y] = polar(R + 18, i * 90); s += `<text class="card" x="${x}" y="${y + 4}" text-anchor="middle">${c}</text>`; });
+  C.forEach((c, d) => {
+    let acc = 0, g = '';
+    c.forEach((n, k) => { if (!n) return; const a = acc / total, b = (acc += n) / total; g += `<path class="petal" fill="var(--c${k})" d="${wedge(rad(a), rad(b), d * 22.5 - 9.5, d * 22.5 + 9.5)}"/>`; });
+    s += `<path class="hit" data-d="${d}" d="${wedge(hole, R, d * 22.5 - 11.25, d * 22.5 + 11.25)}"/><g class="${on === d ? 'on' : ''}" pointer-events="none">${g}</g>`;
+  });
+  if (current) { const [x0, y0] = polar(R + 6, current.dir), [x1, y1] = polar(R - 16, current.dir), [xa, ya] = polar(R - 4, current.dir - 4), [xb, yb] = polar(R - 4, current.dir + 4); s += `<path class="nowmark" d="M${x0},${y0}L${x1},${y1}M${xa},${ya}L${x1},${y1}L${xb},${yb}"/>`; }
+  const el = document.getElementById('rose');
+  el.innerHTML = `<svg viewBox="-235 -235 470 470" role="img" aria-label="${t('aria')}">${s}</svg>`;
+  el.querySelectorAll('.hit').forEach((h) => {
+    const d = +h.dataset.d;
+    const show = () => { on = d; said(C, total); el.querySelectorAll('g').forEach((g, i) => g.classList.toggle('on', i === d)); };
+    h.addEventListener('pointerenter', show); h.addEventListener('click', show);
+  });
+  el.querySelector('svg').addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { on = null; said(C, total); el.querySelectorAll('g.on').forEach((g) => g.classList.remove('on')); } });
+  document.getElementById('period').textContent = month < 0 ? `${t('allFull')}, ${data.from}–${data.to}` : `${t('monthsFull')[month]}, ${data.from}–${data.to}`;
+  const E = data.edges, byClass = C[0].map((_, k) => sum(C.map((c) => c[k])) / total);
+  document.getElementById('legend').innerHTML = byClass.map((sh, k) => `<div style="--c:var(--c${k});--s:${(sh * 100 / Math.max(...byClass)).toFixed(1)}"><i></i><span>${k === 0 ? t('under')(E[0]) : k === E.length ? t('over')(E[k - 1]) : t('between')(E[k - 1], E[k])}</span><u></u><b>${num(sh * 100)}%</b></div>`).join('');
+  said(C, total);
+}
+function said(C, total) {
+  const el = document.getElementById('said');
+  if (on == null) { el.textContent = t('hint'); return; }
+  const n = sum(C[on]);
+  el.innerHTML = t('petal')({ dir: sixteen(on), share: num(100 * n / total, 1), strong: num(n ? 100 * C[on][4] / n : 0) });
+}
+const sixteen = (d) => { const n = t('dir')[d]; return n[0].toUpperCase() + n.slice(1); };
+function monthsRow() {
+  const el = document.getElementById('months');
+  const mini = (m) => { const C = counts(m), total = sum(C.map(sum)), top = .4; return `<svg viewBox="-20 -20 40 40" aria-hidden="true">${C.map((c, d) => `<path class="petal" d="${wedge(1, 1 + 19 * Math.min(1, sum(c) / total / top), d * 22.5 - 9, d * 22.5 + 9)}"/>`).join('')}</svg>`; };
+  el.innerHTML = [-1, ...Array(12).keys()].map((m) => `<button type="button" data-m="${m}" aria-pressed="${m === month}" title="${m < 0 ? t('allFull') : t('monthsFull')[m]}">${mini(m)}${m < 0 ? t('all') : t('months')[m]}</button>`).join('');
+  el.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+    month = +b.dataset.m; on = null;
+    const q = new URLSearchParams(location.search); if (month < 0) q.delete('m'); else q.set('m', month + 1); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+    el.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    rose();
+  }));
+}
+function bars() {
+  const Y = data.years, W = Math.max(320, document.getElementById('bars').clientWidth), H = 190, m = { t: 12, r: 4, b: 24, l: 30 };
+  const top = Math.ceil(Math.max(...Y.map((y) => y[2])) / 20) * 20, bw = (W - m.l - m.r) / Y.length, y = (v) => m.t + (H - m.t - m.b) * (1 - v / top);
+  let s = '';
+  for (let v = 0; v <= top; v += 20) s += `<line class="grid" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  Y.forEach(([yr, , n], i) => { s += `<rect x="${(m.l + i * bw + 1).toFixed(1)}" y="${y(n).toFixed(1)}" width="${Math.max(1, bw - 2).toFixed(1)}" height="${(y(0) - y(n)).toFixed(1)}"><title>${t('days')(yr, n)}</title></rect>`; if (yr % 5 === 0) s += `<text x="${(m.l + (i + .5) * bw).toFixed(1)}" y="${H - 6}" text-anchor="middle">${yr}</text>`; });
+  document.getElementById('bars').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${t('yearsH')}">${s}</svg>`;
+  const hi = Y.reduce((a, b) => (b[2] > a[2] ? b : a)), lo = Y.reduce((a, b) => (b[2] < a[2] ? b : a));
+  document.getElementById('yearsP').textContent = t('yearsP')({ mean: num(sum(Y.map((v) => v[2])) / Y.length), maxY: hi[0], max: hi[2], minY: lo[0], min: lo[2] });
+}
+function nowLine() {
+  const el = document.getElementById('now');
+  if (!current) { el.hidden = true; return; }
+  el.hidden = false;
+  el.innerHTML = `<svg viewBox="-12 -12 24 24" aria-hidden="true"><g transform="rotate(${current.dir + 180})"><path d="M0,9V-9M-5,-3L0,-9L5,-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>` + t('now')({ dir: dir8(current.dir), v: num(current.v, 1), g: num(current.g, 1), t: current.t });
+}
+function draw() {
+  if (!data) return;
+  const all = counts(-1), total = sum(all.map(sum)), share = (ix) => 100 * sum(ix.map((i) => sum(all[i]))) / total;
+  const n = Math.round(share(NORTH)), s = Math.round(share(SOUTH));
+  document.getElementById('lede').innerHTML = t('lede')({ from: data.from, to: data.to, hours: new Intl.NumberFormat(lang === 'en' ? 'en-GB' : 'ru-RU').format(data.hours), north: n, south: s, rest: 100 - n - s, strong: num(100 * sum(all.map((c) => c[4])) / total) });
+  document.getElementById('notes').innerHTML = `<h2>${t('notesH')}</h2>` + t('notes')({ cell: `${num(data.cell[0], 2)}° ${t('card')[0]}, ${num(data.cell[1], 2)}° ${t('card')[1]}` }).map((p) => `<p>${p}</p>`).join('');
+  monthsRow(); rose(); bars(); nowLine();
+}
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t('doc');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('main [data-keep-lang]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.href); if (lang === 'az') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); a.href = u.pathname + u.search; });
+  draw();
+}
+document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+  const q = new URLSearchParams(location.search); if (lang === 'az') q.delete('lang'); else q.set('lang', lang); history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+  applyLang();
+}));
+let wait; addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(() => data && bars(), 120); });
+applyLang();
+fetch('data/wind.json').then((r) => r.json()).then((d) => {
+  data = d; draw();
+  // The wind right now, from the same service's forecast model; the page is whole without it
+  fetch(`https://api.open-meteo.com/v1/forecast?latitude=${d.asked[0]}&longitude=${d.asked[1]}&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m&wind_speed_unit=ms&timezone=Asia%2FBaku`)
+    .then((r) => (r.ok ? r.json() : null)).then((w) => {
+      const c = w?.current; if (!c || c.wind_speed_10m == null) return;
+      current = { v: c.wind_speed_10m, dir: c.wind_direction_10m, g: c.wind_gusts_10m ?? c.wind_speed_10m, t: String(c.time).slice(11, 16) };
+      nowLine(); rose();
+    }).catch(() => {});
+}).catch(() => { document.getElementById('said').textContent = t('failed'); });
+})();
+</script>
+</body>
+</html>

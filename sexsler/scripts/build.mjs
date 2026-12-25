@@ -337,6 +337,7 @@ function index() {
     `Saytın ən azı iki bölməsində rast gəlinən ${paged.length} şəxs. Hər səhifə həmin şəxs haqqında saytda olanları bir yerə yığır və mənbə səhifəsinə aparır.`,
     `${paged.length} человек, которые встречаются хотя бы в двух разделах сайта. Каждая страница собирает то, что есть о человеке на сайте, и ведёт к исходной странице.`,
     `${paged.length} people who appear in at least two sections of the site. Each page gathers what the site holds about one person and links to where it comes from.`)}</p>
+  <p class="more"><a href="/sexsler/zaman/" data-keep-lang>${L3('Kim kimin müasiri idi: ömürlər zaman xəttində →', 'Кто чей современник: жизни на ленте времени →', 'Who lived when: lifetimes on a timeline →')}</a></p>
   <p class="find"><input type="search" id="find" class="ui-input" autocomplete="off" aria-label="Axtar · Поиск · Search"></p>
 ${sections.join('\n')}
 </main>
@@ -346,7 +347,7 @@ ${sections.join('\n')}
 const out = new URL('sexsler/', here);
 const keep = new Set(paged.map((p) => p.id));
 for (const d of await readdir(out, { withFileTypes: true })) {
-  if (d.isDirectory() && !['scripts', 'data'].includes(d.name) && !keep.has(d.name) && existsSync(new URL(`${d.name}/index.html`, out))) await rm(new URL(`${d.name}/`, out), { recursive: true });
+  if (d.isDirectory() && !['scripts', 'data', 'zaman'].includes(d.name) && !keep.has(d.name) && existsSync(new URL(`${d.name}/index.html`, out))) await rm(new URL(`${d.name}/`, out), { recursive: true });
 }
 for (const p of paged) { await mkdir(new URL(`${p.id}/`, out), { recursive: true }); await writeFile(new URL(`${p.id}/index.html`, out), page(p)); }
 await writeFile(new URL('index.html', out), index());

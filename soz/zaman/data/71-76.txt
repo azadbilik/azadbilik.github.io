@@ -1,0 +1,3 @@
+qvardiya	,,,,,1,1,15,38
+qvardiyası	,,,,,,,2,5
+qvardiyaçı	,,,,,,,7,5

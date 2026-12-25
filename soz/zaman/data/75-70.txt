@@ -1,0 +1,8 @@
+uprava	,,,,,,,9,1
+upravdom	,,,,,,,,15
+upravdoma	,,,,,,,,6
+upravdomun	,,,,,,,,7
+upravleniye	,,,,,,,,7
+upravlyayuşi	,,,,,,,3,3
+upravlyayuşşi	,,,,,,8,2,
+upuzun	,,,,,,,1,11
