@@ -96,6 +96,8 @@ for (const [path, musts] of [
   ['/qalereya/', ['data/gallery.json', 'id="viewer"']],
   ['/qalereya/emalatxana/', ['maplibre-gl', '../data/manuscripts.json']],
   ['/qalereya/rassamlar/', ['href="/shared/graph.css"', '../data/network.json']],
+  ['/qalereya/reng/', ['id="views"', 'id="card"', 'page.min.js', '/shared/header.js']],
+  ['/qalereya/yaxindan/mekteb/', ['folio-1200.webp', 'page.min.js', '/shared/header.js']],
   ['/xeriteler/iskender/', ['maplibre-gl', '/shared/story-map.js', '/shared/viewer.js']],
   ['/xeriteler/xosrov-sirin/', ['maplibre-gl', '/shared/story-map.js', '/shared/viewer.js']],
   ['/xeriteler/yeddi-gozel/', ['maplibre-gl', '/shared/story-map.js', '/shared/viewer.js']],
