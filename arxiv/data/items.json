@@ -1882,6 +1882,56 @@
    "ratio": 0.706
   },
   {
+   "id": "seda-1910",
+   "c": "dovri",
+   "ia": "azadbilik-seda-1910",
+   "total": 322,
+   "az": "«Səda», 1910 (79 nömrə)",
+   "ru": "«Седа», 1910 (79 номеров)",
+   "en": "«Səda», 1910 (79 issues)",
+   "date": "1910",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 79 nömrə, kitabxananın tarix sırası ilə bir yerdə, 322 səhifə.",
+    "ru": "Газета, выходившая в Баку; издатель и редактор Гашим-бек Везиров. 79 номеров из фонда библиотеки, по порядку дат библиотеки, 322 стр.",
+    "en": "A newspaper published in Baku; publisher and editor Hashim bey Vazirov. The 79 issues the library holds, in the library's order of date, 322 pages."
+   },
+   "n": 0,
+   "ratio": 0.677
+  },
+  {
+   "id": "seda-1911",
+   "c": "dovri",
+   "ia": "azadbilik-seda-1911",
+   "total": 542,
+   "az": "«Səda», 1911 (124 nömrə)",
+   "ru": "«Седа», 1911 (124 номера)",
+   "en": "«Səda», 1911 (124 issues)",
+   "date": "1911",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 124 nömrə, kitabxananın tarix sırası ilə bir yerdə, 542 səhifə.",
+    "ru": "Газета, выходившая в Баку; издатель и редактор Гашим-бек Везиров. 124 номера из фонда библиотеки, по порядку дат библиотеки, 542 стр.",
+    "en": "A newspaper published in Baku; publisher and editor Hashim bey Vazirov. The 124 issues the library holds, in the library's order of date, 542 pages."
+   },
+   "n": 0,
+   "ratio": 0.659
+  },
+  {
    "id": "hilal-1910-1911",
    "c": "dovri",
    "ia": "azadbilik-hilal-1910-1911",
@@ -2032,6 +2082,32 @@
    "ratio": 0.728
   },
   {
+   "id": "sedayi-heqq-1912",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-sedayi-heqq-1912",
+   "total": 915,
+   "az": "«Sədayi-Həqq», 1912 (230 nömrə)",
+   "ru": "«Седаи-Хагг», 1912 (230 номеров)",
+   "en": "«Sədayi-Həqq», 1912 (230 issues)",
+   "date": "1912",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; naşiri və redaktoru Haşım bəy Vəzirov. Kitabxanada saxlanılan 230 nömrə, kitabxananın tarix sırası ilə bir yerdə, 915 səhifə.",
+    "ru": "Газета, выходившая в Баку; издатель и редактор Гашим-бек Везиров. 230 номеров из фонда библиотеки, по порядку дат библиотеки, 915 стр.",
+    "en": "A newspaper published in Baku; publisher and editor Hashim bey Vazirov. The 230 issues the library holds, in the library's order of date, 915 pages."
+   },
+   "n": 0,
+   "ratio": 0.6
+  },
+  {
    "id": "sedayi-heqq-1913",
    "c": "dovri",
    "ia": "azadbilik-sedayi-heqq-1913",
@@ -2057,6 +2133,57 @@
    "ratio": 0.608
   },
   {
+   "id": "iqbal-1913",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-iqbal-1913",
+   "total": 1143,
+   "az": "«İqbal», 1913 (282 nömrə)",
+   "ru": "«Игбал», 1913 (282 номера)",
+   "en": "«İqbal», 1913 (282 issues)",
+   "date": "1913",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 282 nömrə, kitabxananın tarix sırası ilə bir yerdə, 1143 səhifə.",
+    "ru": "Газета, выходившая в Баку. 282 номера из фонда библиотеки, по порядку дат библиотеки, 1143 стр.",
+    "en": "A newspaper published in Baku. The 282 issues the library holds, in the library's order of date, 1143 pages."
+   },
+   "n": 0,
+   "ratio": 0.723
+  },
+  {
+   "id": "iqbal-1914-1915",
+   "c": "dovri",
+   "ia": "azadbilik-iqbal-1914-1915",
+   "total": 1095,
+   "az": "«İqbal», 1914–1915 (273 nömrə)",
+   "ru": "«Игбал», 1914–1915 (273 номера)",
+   "en": "«İqbal», 1914–1915 (273 issues)",
+   "date": "1914–1915",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 273 nömrə (1914-dən 271, 1915-dən 2), kitabxananın tarix sırası ilə bir yerdə, 1095 səhifə.",
+    "ru": "Газета, выходившая в Баку. 273 номера из фонда библиотеки (271 за 1914 г., 2 за 1915 г.), по порядку дат библиотеки, 1095 стр.",
+    "en": "A newspaper published in Baku. The 273 issues the library holds (271 of 1914, 2 of 1915), in the library's order of date, 1095 pages."
+   },
+   "n": 0,
+   "ratio": 0.67
+  },
+  {
    "id": "kel-niyyet-1913",
    "c": "dovri",
    "ia": "azadbilik-kel-niyyet-1913",
@@ -2080,6 +2207,31 @@
    },
    "n": 0,
    "ratio": 0.699
+  },
+  {
+   "id": "besiret-1914-1917",
+   "c": "dovri",
+   "ia": "azadbilik-besiret-1914-1917",
+   "total": 650,
+   "az": "«Bəsirət», 1914–1917 (163 nömrə)",
+   "ru": "«Бесирет», 1914–1917 (163 номера)",
+   "en": "«Bəsirət», 1914–1917 (163 issues)",
+   "date": "1914–1917",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 163 nömrə (1914-dən 35, 1915-dən 37, 1916-dan 57, 1917-dən 34), kitabxananın tarix sırası ilə bir yerdə, 650 səhifə.",
+    "ru": "Газета, выходившая в Баку. 163 номера из фонда библиотеки (35 за 1914 г., 37 за 1915 г., 57 за 1916 г., 34 за 1917 г.), по порядку дат библиотеки, 650 стр.",
+    "en": "A newspaper published in Baku. The 163 issues the library holds (35 of 1914, 37 of 1915, 57 of 1916, 34 of 1917), in the library's order of date, 650 pages."
+   },
+   "n": 0,
+   "ratio": 0.656
   },
   {
    "id": "iqdam-1915",
@@ -2132,6 +2284,31 @@
    "ratio": 0.611
   },
   {
+   "id": "yeni-iqbal-1915-1916",
+   "c": "dovri",
+   "ia": "azadbilik-yeni-iqbal-1915-1916",
+   "total": 568,
+   "az": "«Yeni İqbal», 1915–1916 (142 nömrə)",
+   "ru": "«Йени Игбал», 1915–1916 (142 номера)",
+   "en": "«Yeni İqbal», 1915–1916 (142 issues)",
+   "date": "1915–1916",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet. Kitabxanada saxlanılan 142 nömrə (1915-dən 25, 1916-dan 117), kitabxananın tarix sırası ilə bir yerdə, 568 səhifə.",
+    "ru": "Газета, выходившая в Баку. 142 номера из фонда библиотеки (25 за 1915 г., 117 за 1916 г.), по порядку дат библиотеки, 568 стр.",
+    "en": "A newspaper published in Baku. The 142 issues the library holds (25 of 1915, 117 of 1916), in the library's order of date, 568 pages."
+   },
+   "n": 0,
+   "ratio": 0.688
+  },
+  {
    "id": "aciq-soz-1915",
    "c": "dovri",
    "ia": "azadbilik-aciq-soz-1915",
@@ -2155,6 +2332,32 @@
    },
    "n": 0,
    "ratio": 0.681
+  },
+  {
+   "id": "aciq-soz-1916",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-aciq-soz-1916",
+   "total": 715,
+   "az": "«Açıq söz», 1916 (180 nömrə)",
+   "ru": "«Ачыг сёз», 1916 (180 номеров)",
+   "en": "«Açıq söz», 1916 (180 issues)",
+   "date": "1916",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda çıxan qəzet; redaktoru Məhəmməd Əmin Rəsulzadə. Kitabxanada saxlanılan 180 nömrə, kitabxananın tarix sırası ilə bir yerdə, 715 səhifə.",
+    "ru": "Газета, выходившая в Баку; редактор Мамед Эмин Расулзаде. 180 номеров из фонда библиотеки, по порядку дат библиотеки, 715 стр.",
+    "en": "A newspaper published in Baku; editor Mahammad Amin Rasulzade. The 180 issues the library holds, in the library's order of date, 715 pages."
+   },
+   "n": 0,
+   "ratio": 0.637
   },
   {
    "id": "aciq-soz-1917",
@@ -2307,6 +2510,31 @@
    "ratio": 0.703
   },
   {
+   "id": "turkestanskiy-kray-1916",
+   "c": "dovri",
+   "ia": "azadbilik-turkestanskiy-kray-1916",
+   "total": 165,
+   "az": "«Туркестанскій край», 1916 (57 nömrə)",
+   "ru": "«Туркестанскій край», 1916 (57 номеров)",
+   "en": "«Туркестанскій край», 1916 (57 issues)",
+   "date": "1916",
+   "place": {
+    "az": "Kokand",
+    "ru": "Коканд",
+    "en": "Kokand"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Kokandda rus dilində çıxan qəzet. Kitabxanada saxlanılan 57 nömrə, kitabxananın tarix sırası ilə bir yerdə, 165 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Коканде. 57 номеров из фонда библиотеки, по порядку дат библиотеки, 165 стр.",
+    "en": "A Russian-language newspaper published in Kokand. The 57 issues the library holds, in the library's order of date, 165 pages."
+   },
+   "n": 0,
+   "ratio": 0.689
+  },
+  {
    "id": "iskry-1917",
    "c": "dovri",
    "ia": "azadbilik-iskry-1917",
@@ -2355,6 +2583,56 @@
    },
    "n": 0,
    "ratio": 0.658
+  },
+  {
+   "id": "azerbaycan-1919",
+   "c": "dovri",
+   "ia": "azadbilik-azerbaycan-1919",
+   "total": 700,
+   "az": "«Azərbaycan», 1919 (174 nömrə)",
+   "ru": "«Азербайджан», 1919 (174 номера)",
+   "en": "«Azərbaycan», 1919 (174 issues)",
+   "date": "1919",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Gəncədə, sonra Bakıda çıxan qəzet; Azərbaycan Xalq Cümhuriyyəti hökumətinin rəsmi qəzeti. Kitabxanada saxlanılan 174 nömrə, kitabxananın tarix sırası ilə bir yerdə, 700 səhifə.",
+    "ru": "Газета, выходившая в Гяндже, затем в Баку; официальная газета правительства Азербайджанской Демократической Республики. 174 номера из фонда библиотеки, по порядку дат библиотеки, 700 стр.",
+    "en": "A newspaper published in Ganja, then in Baku; the official newspaper of the government of the Azerbaijan Democratic Republic. The 174 issues the library holds, in the library's order of date, 700 pages."
+   },
+   "n": 0,
+   "ratio": 0.597
+  },
+  {
+   "id": "azerbaycan-1920",
+   "c": "dovri",
+   "ia": "azadbilik-azerbaycan-1920",
+   "total": 328,
+   "az": "«Azərbaycan», 1920 (83 nömrə)",
+   "ru": "«Азербайджан», 1920 (83 номера)",
+   "en": "«Azərbaycan», 1920 (83 issues)",
+   "date": "1920",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "az (ərəb əlifbası)",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Gəncədə, sonra Bakıda çıxan qəzet; Azərbaycan Xalq Cümhuriyyəti hökumətinin rəsmi qəzeti. Kitabxanada saxlanılan 83 nömrə, kitabxananın tarix sırası ilə bir yerdə, 328 səhifə.",
+    "ru": "Газета, выходившая в Гяндже, затем в Баку; официальная газета правительства Азербайджанской Демократической Республики. 83 номера из фонда библиотеки, по порядку дат библиотеки, 328 стр.",
+    "en": "A newspaper published in Ganja, then in Baku; the official newspaper of the government of the Azerbaijan Democratic Republic. The 83 issues the library holds, in the library's order of date, 328 pages."
+   },
+   "n": 0,
+   "ratio": 0.681
   },
   {
    "id": "al-bayraq-1918-1919",
@@ -2657,6 +2935,31 @@
    "ratio": 0.739
   },
   {
+   "id": "azerbaydzhan-rus-1918-1920",
+   "c": "dovri",
+   "ia": "azadbilik-azerbaydzhan-rus-1918-1920",
+   "total": 370,
+   "az": "«Азербайджанъ», 1918–1920 (90 nömrə)",
+   "ru": "«Азербайджанъ», 1918–1920 (90 номеров)",
+   "en": "«Азербайджанъ», 1918–1920 (90 issues)",
+   "date": "1918–1920",
+   "place": {
+    "az": "Gəncə, Bakı",
+    "ru": "Гянджа, Баку",
+    "en": "Ganja, Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Gəncədə, sonra Bakıda rus dilində çıxan qəzet; Azərbaycan Xalq Cümhuriyyəti hökumətinin rəsmi qəzeti. Kitabxanada saxlanılan 90 nömrə (1918-dən 33, 1919-dan 43, 1920-dən 14), kitabxananın tarix sırası ilə bir yerdə, 370 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Гяндже, затем в Баку; официальная газета правительства Азербайджанской Демократической Республики. 90 номеров из фонда библиотеки (33 за 1918 г., 43 за 1919 г., 14 за 1920 г.), по порядку дат библиотеки, 370 стр.",
+    "en": "A Russian-language newspaper published in Ganja, then in Baku; the official newspaper of the government of the Azerbaijan Democratic Republic. The 90 issues the library holds (33 of 1918, 43 of 1919, 14 of 1920), in the library's order of date, 370 pages."
+   },
+   "n": 0,
+   "ratio": 0.65
+  },
+  {
    "id": "azerbaycan-fuqerasi-1920",
    "c": "dovri",
    "ia": "azadbilik-azerbaycan-fuqerasi-1920",
@@ -2732,6 +3035,134 @@
    "ratio": 0.675
   },
   {
+   "id": "kaspiy-1882",
+   "c": "dovri",
+   "ia": "azadbilik-kaspiy-1882",
+   "total": 442,
+   "az": "«Каспій», 1882 (137 nömrə)",
+   "ru": "«Каспій», 1882 (137 номеров)",
+   "en": "«Каспій», 1882 (137 issues)",
+   "date": "1882",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 137 nömrə, kitabxananın tarix sırası ilə bir yerdə, 442 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 137 номеров из фонда библиотеки, по порядку дат библиотеки, 442 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 137 issues the library holds, in the library's order of date, 442 pages."
+   },
+   "n": 0,
+   "ratio": 0.662
+  },
+  {
+   "id": "kaspiy-1883",
+   "c": "dovri",
+   "ia": "azadbilik-kaspiy-1883",
+   "total": 504,
+   "az": "«Каспій», 1883 (146 nömrə)",
+   "ru": "«Каспій», 1883 (146 номеров)",
+   "en": "«Каспій», 1883 (146 issues)",
+   "date": "1883",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 146 nömrə, kitabxananın tarix sırası ilə bir yerdə, 504 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 146 номеров из фонда библиотеки, по порядку дат библиотеки, 504 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 146 issues the library holds, in the library's order of date, 504 pages."
+   },
+   "n": 0,
+   "ratio": 0.625
+  },
+  {
+   "id": "kaspiy-1884",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-kaspiy-1884",
+   "total": 864,
+   "az": "«Каспій», 1884 (283 nömrə)",
+   "ru": "«Каспій», 1884 (283 номера)",
+   "en": "«Каспій», 1884 (283 issues)",
+   "date": "1884",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 283 nömrə, kitabxananın tarix sırası ilə bir yerdə, 864 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 283 номера из фонда библиотеки, по порядку дат библиотеки, 864 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 283 issues the library holds, in the library's order of date, 864 pages."
+   },
+   "n": 0,
+   "ratio": 0.658
+  },
+  {
+   "id": "kaspiy-1885",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-kaspiy-1885",
+   "total": 896,
+   "az": "«Каспій», 1885 (285 nömrə)",
+   "ru": "«Каспій», 1885 (285 номеров)",
+   "en": "«Каспій», 1885 (285 issues)",
+   "date": "1885",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 285 nömrə, kitabxananın tarix sırası ilə bir yerdə, 896 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 285 номеров из фонда библиотеки, по порядку дат библиотеки, 896 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 285 issues the library holds, in the library's order of date, 896 pages."
+   },
+   "n": 0,
+   "ratio": 0.614
+  },
+  {
+   "id": "kaspiy-1886",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-kaspiy-1886",
+   "total": 877,
+   "az": "«Каспій», 1886 (278 nömrə)",
+   "ru": "«Каспій», 1886 (278 номеров)",
+   "en": "«Каспій», 1886 (278 issues)",
+   "date": "1886",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 278 nömrə, kitabxananın tarix sırası ilə bir yerdə, 877 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 278 номеров из фонда библиотеки, по порядку дат библиотеки, 877 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 278 issues the library holds, in the library's order of date, 877 pages."
+   },
+   "n": 0,
+   "ratio": 0.627
+  },
+  {
    "id": "kaspiy-1887",
    "c": "dovri",
    "ia": "azadbilik-kaspiy-1887",
@@ -2805,6 +3236,108 @@
    },
    "n": 0,
    "ratio": 1.404
+  },
+  {
+   "id": "kaspiy-1905",
+   "c": "dovri",
+   "ia": "azadbilik-kaspiy-1905",
+   "total": 107,
+   "az": "«Каспій», 1905 (34 nömrə)",
+   "ru": "«Каспій», 1905 (34 номера)",
+   "en": "«Каспій», 1905 (34 issues)",
+   "date": "1905",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 34 nömrə, kitabxananın tarix sırası ilə bir yerdə, 107 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 34 номера из фонда библиотеки, по порядку дат библиотеки, 107 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 34 issues the library holds, in the library's order of date, 107 pages."
+   },
+   "n": 0,
+   "ratio": 1.548
+  },
+  {
+   "id": "kaspiy-1906",
+   "c": "dovri",
+   "ia": "azadbilik-kaspiy-1906",
+   "total": 227,
+   "az": "«Каспій», 1906 (72 nömrə)",
+   "ru": "«Каспій», 1906 (72 номера)",
+   "en": "«Каспій», 1906 (72 issues)",
+   "date": "1906",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 72 nömrə, kitabxananın tarix sırası ilə bir yerdə, 227 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 72 номера из фонда библиотеки, по порядку дат библиотеки, 227 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 72 issues the library holds, in the library's order of date, 227 pages."
+   },
+   "n": 0,
+   "ratio": 0.741
+  },
+  {
+   "id": "kaspiy-1908",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-kaspiy-1908",
+   "total": 271,
+   "az": "«Каспій», 1908 (74 nömrə)",
+   "ru": "«Каспій», 1908 (74 номера)",
+   "en": "«Каспій», 1908 (74 issues)",
+   "date": "1908",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 74 nömrə, kitabxananın tarix sırası ilə bir yerdə, 271 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 74 номера из фонда библиотеки, по порядку дат библиотеки, 271 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 74 issues the library holds, in the library's order of date, 271 pages."
+   },
+   "n": 0,
+   "ratio": 0.751
+  },
+  {
+   "id": "kaspiy-1909",
+   "c": "dovri",
+   "ia": true,
+   "iaId": "azadbilik-kaspiy-1909",
+   "total": 247,
+   "az": "«Каспій», 1909 (69 nömrə)",
+   "ru": "«Каспій», 1909 (69 номеров)",
+   "en": "«Каспій», 1909 (69 issues)",
+   "date": "1909",
+   "place": {
+    "az": "Bakı",
+    "ru": "Баку",
+    "en": "Baku"
+   },
+   "lang": "ru",
+   "holder": "anl",
+   "url": "https://www.millikitabxana.az/newspapers",
+   "note": {
+    "az": "Bakıda 1881–1919-cu illərdə rus dilində çıxan qəzet. Kitabxanada saxlanılan 69 nömrə, kitabxananın tarix sırası ilə bir yerdə, 247 səhifə.",
+    "ru": "Газета на русском языке, выходившая в Баку в 1881–1919 гг. 69 номеров из фонда библиотеки, по порядку дат библиотеки, 247 стр.",
+    "en": "A Russian-language newspaper published in Baku in 1881–1919. The 69 issues the library holds, in the library's order of date, 247 pages."
+   },
+   "n": 0,
+   "ratio": 1.595
   },
   {
    "id": "rehber-1906",
