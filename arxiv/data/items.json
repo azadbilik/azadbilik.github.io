@@ -3710,10 +3710,10 @@
    "id": "debistan-1906-1908",
    "c": "dovri",
    "ia": "azadbilik-debistan-1906-1908",
-   "total": 257,
-   "az": "«Dəbistan», 1906–1908 (28 nömrə)",
-   "ru": "«Дебистан», 1906–1908 (28 номеров)",
-   "en": "«Dəbistan», 1906–1908 (28 issues)",
+   "total": 248,
+   "az": "«Dəbistan», 1906–1908 (27 nömrə)",
+   "ru": "«Дебистан», 1906–1908 (27 номеров)",
+   "en": "«Dəbistan», 1906–1908 (27 issues)",
    "date": "1906–1908",
    "place": {
     "az": "Bakı",
@@ -3724,9 +3724,9 @@
    "holder": "anl",
    "url": "https://www.millikitabxana.az/journals/search?name=D%C9%99bistan",
    "note": {
-    "az": "Uşaqlar və müəllimlər üçün jurnal; Bakıda 1906–1908-ci illərdə çıxıb. Kitabxanada saxlanılan 28 nömrə (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), nömrə sırası ilə bir yerdə, 257 səhifə.",
-    "ru": "Журнал для детей и учителей; выходил в Баку в 1906–1908 гг. 28 номеров из фонда библиотеки (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), по порядку, 257 стр.",
-    "en": "A magazine for children and teachers, published in Baku in 1906–1908. The 28 issues the library holds (1906 № 1–17; 1907 № 1–9, 18; 1908 № 9), in order, 257 pages."
+    "az": "Uşaqlar və müəllimlər üçün jurnal; Bakıda 1906–1908-ci illərdə çıxıb. Kitabxanada saxlanılan 27 nömrə (1906 № 1–17; 1907 № 1–8, 18; 1908 № 9), nömrə sırası ilə bir yerdə, 248 səhifə. Kitabxananın «1907, № 9» kimi verdiyi fayl 1908-ci il 10 mart tarixli 9-cu nömrənin eynisidir, ona görə bir dəfə daxil edilib.",
+    "ru": "Журнал для детей и учителей; выходил в Баку в 1906–1908 гг. 27 номеров из фонда библиотеки (1906 № 1–17; 1907 № 1–8, 18; 1908 № 9), по порядку, 248 стр. Файл, который библиотека даёт как «1907, № 9», — тот же № 9 от 10 марта 1908 г., поэтому он включён один раз.",
+    "en": "A magazine for children and teachers, published in Baku in 1906–1908. The 27 issues the library holds (1906 № 1–17; 1907 № 1–8, 18; 1908 № 9), in order, 248 pages. The file the library lists as 1907 № 9 is the same № 9 of 10 March 1908, so it is included once."
    },
    "n": 0,
    "ratio": 0.686
