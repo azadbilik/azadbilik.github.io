@@ -90,7 +90,7 @@ const stats = {
   inForceAll: [...acts.values()].filter((a) => inForce(a)).length,
 };
 const out = {
-  built: new Date().toISOString().slice(0, 10), fetched: '2026-11-26', stats, cats: CATS,
+  built: new Date().toISOString().slice(0, 10), fetched: process.env.FETCHED || '2026-12-25', stats, cats: CATS,
   types: tnames.map((t) => [t, CATS.indexOf(catOf(t))]), nodes, edges: E.flat(), y0: Y0, y1: Y1,
   newByYear: series(newByYear), amendByYear: series(amendByYear),
   rank: { mostAmended, inOneYear, mostImplemented },

@@ -44,7 +44,7 @@ az: {
   capNew: 'Yeni aktlar', capAm: 'Dəyişikliklər (dəyişdirilən aktın növünə görə)',
   methodH: 'Metod və məhdudiyyətlər',
   method: (s) => `<ul>
-<li>Mənbə: Azərbaycan Respublikası Ədliyyə Nazirliyi, Hüquqi Aktların Dövlət Reyestri (<a href="https://e-qanun.az/">e-qanun.az</a>), 26 noyabr 2026-da götürülüb. Hər akta səhifədən e-qanun.az-dakı rəsmi mətninə keçid verilir; mətnlər burada saxlanmır, başlıqlar rəsmi şəkildə, Azərbaycan dilində verilir.</li>
+<li>Mənbə: Azərbaycan Respublikası Ədliyyə Nazirliyi, Hüquqi Aktların Dövlət Reyestri (<a href="https://e-qanun.az/">e-qanun.az</a>), 25 dekabr 2026-da götürülüb. Hər akta səhifədən e-qanun.az-dakı rəsmi mətninə keçid verilir; mətnlər burada saxlanmır, başlıqlar rəsmi şəkildə, Azərbaycan dilində verilir.</li>
 <li>Əlaqələr reyestrin “Əlaqəli sənədlər” bölməsindəndir: “Dəyişdirilib”, “İcra edilib”, “Tətbiq edilib”, “Təsdiq edilib”, “Ləğv edilib” və əks tərəfdəki oxşar qeydlər. İki tərəfdəki qeydlər birləşdirilib və təkrarlar silinib. Ədliyyə Nazirliyi bunu rəsmi hüquqi qiymətləndirmə kimi təqdim etmir; bu, saytın göstərdiyi əlaqələrin təsviridir.</li>
 <li>Əhatə: ${nf(s.relCrawled)} aktın əlaqə siyahısı oxunub (${nf(s.relCrawledWithLinks)}-də ən azı bir əlaqə var). Hələ oxunmamış aktların əlaqələri yalnız digər tərəfdən görünə bilər, ona görə say və xronologiya yaxınlaşmadır; bu xüsusilə sərəncamlara aiddir.</li>
 <li>Dəyişiklik sayı: aktı dəyişdirən müxtəlif aktların sayı. Bir akt eyni aktı bir dəfə sayılır, maddə sayı yox.</li>
@@ -53,7 +53,7 @@ az: {
 <li>Reyestrdə “dəyişdirilib” əlaqələri 2008-dən başlayır: bundan əvvəlki dəyişikliklər əlaqə kimi göstərilmir, ona görə qrafiklərdə və reytinqlərdə 2008-dən əvvəl dəyişiklik yoxdur. Bu, dəyişikliyin olmaması demək deyil.</li>
 <li>e-qanun.az-da robots.txt və yayımlanmış istifadə şərtləri yoxdur. Məlumat saytın ictimai API-sindən (api.e-qanun.az) oxunub; səhifə hər aktı mənbəyinə yönləndirir.</li>
 <li>Bu səhifə hüquqi məsləhət deyil və rəsmi reyestri əvəz etmir; qüvvədə olan redaksiya üçün e-qanun.az-a baxın.</li></ul>`,
-  foot: (b) => `Mənbə: Azərbaycan Respublikası Ədliyyə Nazirliyi, <a href="https://e-qanun.az/">Hüquqi Aktların Dövlət Reyestri (e-qanun.az)</a>, 2026-11-26-da götürülüb, ${b} tarixində işlənib; şəbəkə: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Aktların başlıqları rəsmidir. Hub kodu və yığma skripti açıqdır.`,
+  foot: (b) => `Mənbə: Azərbaycan Respublikası Ədliyyə Nazirliyi, <a href="https://e-qanun.az/">Hüquqi Aktların Dövlət Reyestri (e-qanun.az)</a>, 2026-12-25-da götürülüb, ${b} tarixində işlənib; şəbəkə: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Aktların başlıqları rəsmidir. Hub kodu və yığma skripti açıqdır.`,
 },
 ru: {
   title: 'Сеть правовых актов', sub: 'Правовые акты Азербайджана: какой акт изменяет, исполняет или отменяет какой',
@@ -81,7 +81,7 @@ ru: {
   capNew: 'Новые акты', capAm: 'Изменения (по виду изменяемого акта)',
   methodH: 'Метод и ограничения',
   method: (s) => `<ul>
-<li>Источник: Министерство юстиции Азербайджанской Республики, Государственный реестр правовых актов (<a href="https://e-qanun.az/">e-qanun.az</a>), выгрузка 26 ноября 2026 года. Каждый акт ведёт на официальный текст на e-qanun.az; тексты здесь не хранятся, названия даны официальные, на азербайджанском.</li>
+<li>Источник: Министерство юстиции Азербайджанской Республики, Государственный реестр правовых актов (<a href="https://e-qanun.az/">e-qanun.az</a>), выгрузка 25 декабря 2026 года. Каждый акт ведёт на официальный текст на e-qanun.az; тексты здесь не хранятся, названия даны официальные, на азербайджанском.</li>
 <li>Связи взяты из раздела «Связанные документы» реестра: «Изменён», «Исполнен», «Применён», «Утверждён», «Отменён» и обратные записи на другой стороне. Записи с обеих сторон объединены, повторы убраны. Министерство юстиции не выдаёт это за официальную правовую оценку; это описание связей, показанных на сайте.</li>
 <li>Охват: прочитаны списки связей ${nf(s.relCrawled)} актов (у ${nf(s.relCrawledWithLinks)} есть хотя бы одна связь). Связи ещё не прочитанных актов могут быть видны только с другой стороны, поэтому счёт и хронология приблизительны; особенно это касается распоряжений.</li>
 <li>Число изменений: количество разных актов, изменивших данный. Один акт считается один раз, статьи не считаются.</li>
@@ -90,7 +90,7 @@ ru: {
 <li>Связи «изменён» в реестре начинаются с 2008 года: более ранние изменения связями не показаны, поэтому до 2008 года на графиках и в рейтингах изменений нет. Это не значит, что изменений не было.</li>
 <li>У e-qanun.az нет robots.txt и опубликованных условий использования. Данные прочитаны из публичного API сайта (api.e-qanun.az); каждый акт ведёт к источнику.</li>
 <li>Страница не является юридической консультацией и не заменяет официальный реестр; действующую редакцию смотрите на e-qanun.az.</li></ul>`,
-  foot: (b) => `Источник: Министерство юстиции Азербайджанской Республики, <a href="https://e-qanun.az/">Государственный реестр правовых актов (e-qanun.az)</a>, выгрузка 2026-11-26, обработка ${b}; сеть: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Названия актов официальные. Код хаба и скрипт сборки открыты.`,
+  foot: (b) => `Источник: Министерство юстиции Азербайджанской Республики, <a href="https://e-qanun.az/">Государственный реестр правовых актов (e-qanun.az)</a>, выгрузка 2026-12-25, обработка ${b}; сеть: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Названия актов официальные. Код хаба и скрипт сборки открыты.`,
 },
 en: {
   title: 'Network of legal acts', sub: "Azerbaijan's legal acts: which act amends, implements or repeals which",
@@ -118,7 +118,7 @@ en: {
   capNew: 'New acts', capAm: 'Amendments (by type of the amended act)',
   methodH: 'Method and limits',
   method: (s) => `<ul>
-<li>Source: Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts (<a href="https://e-qanun.az/">e-qanun.az</a>), fetched 26 November 2026. Every act links to its official text on e-qanun.az; texts are not stored here, and titles are the official ones, in Azerbaijani.</li>
+<li>Source: Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts (<a href="https://e-qanun.az/">e-qanun.az</a>), fetched 25 December 2026. Every act links to its official text on e-qanun.az; texts are not stored here, and titles are the official ones, in Azerbaijani.</li>
 <li>Ties come from the register’s “Related documents” section: “Amended”, “Implemented”, “Applied”, “Approved”, “Repealed” and the matching entries on the other act. Entries from both sides are merged and duplicates dropped. The Ministry does not present this as an official legal assessment; it describes the ties the site shows.</li>
 <li>Coverage: the relation lists of ${nf(s.relCrawled)} acts were read (${nf(s.relCrawledWithLinks)} have at least one tie). Ties of acts not yet read can only show from the other side, so counts and timelines are approximate; this matters most for presidential orders.</li>
 <li>Amendment count: the number of distinct acts that amended an act. One act counts once, articles are not counted.</li>
@@ -127,7 +127,7 @@ en: {
 <li>The register’s “amended” ties begin in 2008: earlier amendments are not shown as ties, so charts and rankings have no amendments before 2008. That does not mean there were none.</li>
 <li>e-qanun.az has no robots.txt and no published terms of use. The data was read from the site’s public API (api.e-qanun.az); every act links back to the source.</li>
 <li>This page is not legal advice and does not replace the official register; for the redaction in force, see e-qanun.az.</li></ul>`,
-  foot: (b) => `Source: Ministry of Justice of the Republic of Azerbaijan, <a href="https://e-qanun.az/">State Register of Legal Acts (e-qanun.az)</a>, fetched 2026-11-26, processed ${b}; network: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Act titles are official. The hub's code and build script are open.`,
+  foot: (b) => `Source: Ministry of Justice of the Republic of Azerbaijan, <a href="https://e-qanun.az/">State Register of Legal Acts (e-qanun.az)</a>, fetched 2026-12-25, processed ${b}; network: <a href="https://www.sigmajs.org">sigma.js</a>, <a href="https://graphology.github.io">graphology</a> (MIT). Act titles are official. The hub's code and build script are open.`,
 },
 };
 const t = (k) => T[lang][k];

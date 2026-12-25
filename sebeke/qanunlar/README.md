@@ -17,7 +17,7 @@
 
 ## Source
 
-Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts ([e-qanun.az](https://e-qanun.az/)), through the public API `api.e-qanun.az`, fetched 2026-11-26, refreshed 2026-12-25. e-qanun.az publishes no `robots.txt` and no terms of use (checked at fetch time); the page stores no act texts and links every act to `https://e-qanun.az/framework/<id>`. Act titles are the register's.
+Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts ([e-qanun.az](https://e-qanun.az/)), through the public API `api.e-qanun.az`, fetched 2026-11-26, refreshed 2026-12-25 (set `FETCHED=<date>` for `build.mjs` after a refresh). e-qanun.az publishes no `robots.txt` and no terms of use (checked at fetch time); the page stores no act texts and links every act to `https://e-qanun.az/framework/<id>`. Act titles are the register's.
 
 - `acts.ndjson`: one act per line, 60,150 distinct ids (type, number, title, status, acceptance date).
 - `rel.ndjson`: per act, the list of related acts with the relation label. Crawled act by act; presidential orders (sərəncam) were not crawled on their own side and appear through the other side.
