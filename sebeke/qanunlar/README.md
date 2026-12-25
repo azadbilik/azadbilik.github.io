@@ -7,18 +7,19 @@
 | `index.html` | The page (network, search, rankings, charts; plain JS) |
 | `data/qanunlar.json` | Nodes (columnar), ties, rankings, yearly series (~1 MB), built by `scripts/build.mjs` |
 | `data/titles.json` | Titles and numbers of the linked acts (~9 MB, loaded lazily for search and cards) |
-| `data/pos.bin` | The network's positions, Int16 x, y per act (132 KB), by `scripts/layout.mjs` |
+| `data/pos.bin` | The network's positions, Int16 x, y per act (162 KB), by `scripts/layout.mjs` |
 | `data/labels.json` | Short titles of the 3,000 most amended / implemented acts: the graph's labels until `titles.json` is in |
 | `data/raw/` | The register dumps `acts.ndjson`, `rel.ndjson` (git-ignored) |
+| `scripts/crawl-receiver.mjs` | Local receiver for a refresh: a crawl loop run in a browser tab on `api.e-qanun.az` POSTs batches to it on 127.0.0.1:8766 and asks it (`GET /todo`) which acts still lack relations |
 | `scripts/build.mjs` | `data/raw/` to the two JSON files |
 | `scripts/layout.mjs` | ForceAtlas2 at build time (run by `build.mjs`): `pos.bin`, `labels.json` |
 | `og.png` | Share card |
 
 ## Source
 
-Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts ([e-qanun.az](https://e-qanun.az/)), through the public API `api.e-qanun.az`, fetched 2026-11-26. e-qanun.az publishes no `robots.txt` and no terms of use (checked at fetch time); the page stores no act texts and links every act to `https://e-qanun.az/framework/<id>`. Act titles are the register's.
+Ministry of Justice of the Republic of Azerbaijan, State Register of Legal Acts ([e-qanun.az](https://e-qanun.az/)), through the public API `api.e-qanun.az`, fetched 2026-11-26, refreshed 2026-12-25. e-qanun.az publishes no `robots.txt` and no terms of use (checked at fetch time); the page stores no act texts and links every act to `https://e-qanun.az/framework/<id>`. Act titles are the register's.
 
-- `acts.ndjson`: one act per line, 59,979 distinct ids (type, number, title, status, acceptance date).
+- `acts.ndjson`: one act per line, 60,150 distinct ids (type, number, title, status, acceptance date).
 - `rel.ndjson`: per act, the list of related acts with the relation label. Crawled act by act; presidential orders (sərəncam) were not crawled on their own side and appear through the other side.
 
 ## Rebuilding
@@ -34,7 +35,7 @@ The build is deterministic and safe to re-run as the relation crawl grows.
 
 ## Rendering
 
-The network is drawn by [shared/graph.js](../../shared/graph.js) (sigma.js 3 on WebGL over graphology) in its large-graph mode: the 33,015 acts and 52,242 ties are laid out at build time (`scripts/layout.mjs`, ForceAtlas2, ~8 min), the page reads the positions (`pos.bin`) and shows the settled picture at once. The ties are drawn on the GPU, faint; a hovered or clicked act's ties are drawn curved, with arrows, in their kind's colour on top. Labels go to the most amended acts first (short titles from `labels.json`, the full ones once `titles.json` is in), more as you zoom, never overlapping. A click opens the act card in a side panel (a bottom sheet on a phone); the graph's search box finds an act by title. Every filter (scope, status, kind, years) only hides and shows. The acts tied to no act of the main network (1,417 small groups, 3,996 acts) are packed, largest group first, in rows into a block beside it, behind a "Show small groups" switch that is off at first; searching an act in a hidden group switches it on and flies there. The main network is turned so its long side lies across; on a phone it is framed in the stage's own shape. Measured in headless Chromium on an M4 Pro laptop: pan and zoom at 60 fps (median 16.7 ms per frame) with all 33,015 acts on show; sweeping the pointer across acts costs nothing extra; resting on one fades the rest after 160 ms at the cost of one frame of about 60–110 ms (every node and tie is re-coloured).
+The network is drawn by [shared/graph.js](../../shared/graph.js) (sigma.js 3 on WebGL over graphology) in its large-graph mode: the 33,123 acts and 52,484 ties are laid out at build time (`scripts/layout.mjs`, ForceAtlas2, ~8 min), the page reads the positions (`pos.bin`) and shows the settled picture at once. The ties are drawn on the GPU, faint; a hovered or clicked act's ties are drawn curved, with arrows, in their kind's colour on top. Labels go to the most amended acts first (short titles from `labels.json`, the full ones once `titles.json` is in), more as you zoom, never overlapping. A click opens the act card in a side panel (a bottom sheet on a phone); the graph's search box finds an act by title. Every filter (scope, status, kind, years) only hides and shows. The acts tied to no act of the main network (1,418 small groups, 4,005 acts) are packed, largest group first, in rows into a block beside it, behind a "Show small groups" switch that is off at first; searching an act in a hidden group switches it on and flies there. The main network is turned so its long side lies across; on a phone it is framed in the stage's own shape. Measured in headless Chromium on an M4 Pro laptop: pan and zoom at 60 fps (median 16.7 ms per frame) with all 33,123 acts on show; sweeping the pointer across acts costs nothing extra; resting on one fades the rest after 160 ms at the cost of one frame of about 60–110 ms (every node and tie is re-coloured).
 
 ## Method
 
