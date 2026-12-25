@@ -36,15 +36,15 @@ YEAR = {0: "1898", 1: "1905", 2: "1890", 4: "1860-cı illər|1860-е|1860s", 5: 
  23: "1925", 24: "1924", 25: "1920-ci illər|1920-е|1920s", 26: "1920-ci illər|1920-е|1920s", 27: "1899", 28: "1898", 29: "1898", 30: "1911", 31: "1916", 32: "1914", 33: "1900", 34: "1906", 35: "1890–1891", 36: "1890",
  37: "1910", 38: "1918", 39: "1905", 40: "1918–1920", 41: "1905", 42: "1912", 43: "≈1910", 44: "1920-ci illər|1920-е|1920s", 45: "1920-ci illər|1920-е|1920s", 46: "1915", 47: "1920-ci illər|1920-е|1920s", 48: "1915", 49: "1910",
  50: "1913", 51: "1914", 52: "1919", 53: "1910", 54: "1880-ci illər|1880-е|1880s", 55: "1927", 56: "1903",
- 57: "1920-ci illər|1920-е|1920s", 58: "1918–1920", 60: "1920", 61: "1918", 63: "1918–1920", 65: "1918"}
-DROP = {3, 36, 43, 59, 62, 64}   # 36 is the same photograph as 35, 43 as 42, 62 as 61, 64 as 65; 59 is nearly 60;   # «Baku in 1870»: a postcard with tram lines, so not 1870
+ 57: "1920-ci illər|1920-е|1920s", 58: "1918–1920", 60: "1920", 61: "1918", 63: "1918–1920", 65: "1918", 66: "1905", 68: "1905"}
+DROP = {3, 36, 43, 59, 62, 64, 67, 69, 70}   # 36 is the same photograph as 35, 43 as 42, 62 as 61, 64 as 65, 67 as 66; 59 is nearly 60; 69 is a whole newspaper page around 68; 70 shows a body in an open coffin;   # «Baku in 1870»: a postcard with tram lines, so not 1870
 def short(d):
     d = re.sub(r"\s*This is a photo of a monument in Azerbaijan identified by the ID.*", "", d).strip()
     if len(d) <= 200: return d
     cut = d[:200]; end = max(cut.rfind(". "), cut.rfind("! "))
     return cut[:end + 1] if end > 60 else cut[:cut.rfind(" ")] + "…"
 MOVE = {37: "Building on Aziz Aliyev Street 11"}   # filed on Commons under this house; the picture shows it, not the City Duma
-clean = lambda a: re.sub(r"(Unknown author){2}", "", a).strip()
+clean = lambda a: re.sub(r"^\s*\((.*)\)$", r"\1", re.sub(r"(Unknown author){2}|(Unknown){2}", "", a).strip())
 os.makedirs(f"{OUT}/img", exist_ok=True); os.makedirs(f"{OUT}/data", exist_ok=True)
 places, missing = {}, []
 for s in S:
@@ -58,6 +58,7 @@ for s in S:
     w, h = [int(x) for x in re.findall(r": (\d+)", wh)]
     if w > 960: h = round(h * 960 / w); w = 960
     by = clean(s["artist"])
+    by = re.sub(r"^Published by ", "", by)
     if re.search(r"умер|Not named|^\[1\]|^Unknown$", by): by = ""
     k = MOVE.get(n, s["place"]); pl = places.setdefault(k, dict(n=NAMES[k], c=[P[k]["coord"][1], P[k]["coord"][0]], q=P[k]["qid"], p=[]))
     pl["p"].append(dict(f=name, w=w, h=h, y=YEAR[n], by=by, lic=s["lic"], t=short(s["desc"]), u=s["page"]))

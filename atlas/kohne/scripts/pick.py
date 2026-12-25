@@ -31,6 +31,9 @@ SEL = [  # (start of the file's title, place)
  ("2 march days 1918", "İsmailiyye palace"), ("Interior view of the building of the Ismailiyya Palace", "İsmailiyye palace"), ("İsmailiyyə sarayı mart soyqırımından sonra", "İsmailiyye palace"),
  ("İsmailiyyə sarayının Şərq fasadı", "İsmailiyye palace"), ("The eastern side of the Shah Mosque Minaret 1918", "Palace of the Shirvanshahs"), ("Şah məscidi 1918-ci il", "Palace of the Shirvanshahs"),
  ("Damaged minarets of the Taza Pir", "Taza Pir Mosque"), ("March days Islamiyyeh caravanserai", "Islamiyya Caravanserai"), ("The ruins of the Islamie Hotel", "Islamiyya Caravanserai"),
+ # the photographs of 1905, added on the owner's decision (2026-12-25): only those whose place is known
+ ("After Baku clashes - 1905", "Fountains Square, Baku"), ("Парапет 1905", "Fountains Square, Baku"), ("Fire oil field Baku Bibi-eibat 1905", "Bibiheybət"),
+ ("1905 Fire Oil Field Baku Bibi-eibat", "Bibiheybət"), ("After Baku clashes, funeral of a victim", "Upland cemetery in Baku"),
 ]
 m = json.load(open("meta.json")); os.makedirs("img", exist_ok=True)
 out = []
