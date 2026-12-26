@@ -17,10 +17,19 @@ let warnings = 0;
 const warn = (msg) => { warnings++; console.log(`  WARN  ${msg}`); };
 const soft = (cond, msg) => (cond ? ok(msg) : warn(msg));
 
+// A page just published can be a 404 at GitHub's edge for a moment: asked again after 10 s and 20 s.
+// All pages share one minute of waiting, so a site that is really broken still fails in time
+let patience = 60;
 async function get(url, as = 'text') {
   for (let attempt = 0; ; attempt++) {
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow' });
+      if (res.status === 404 && url.startsWith(BASE) && attempt < 2 && patience > 0) {
+        const wait = 10 * (attempt + 1);
+        patience -= wait;
+        await new Promise((r) => setTimeout(r, wait * 1000));
+        continue;
+      }
       if (res.status >= 500 && attempt < 2) throw new Error(`HTTP ${res.status}`);
       return { status: res.status, type: res.headers.get('content-type') ?? '', body: as === 'json' && res.ok ? await res.json() : as === 'none' ? null : await res.text() };
     } catch (e) {
