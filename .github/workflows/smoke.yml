@@ -1,20 +1,29 @@
 # Daily check that the hub's pages, data and links to kitabxana.az still work (scripts/smoke.mjs).
-# A failed run emails the repository's watchers.
+# A failed run emails the repository's watchers. After a push it waits for Publish to finish: started
+# beside it, it asked for new pages before they were out (404s, twice on 2026-12-25) and otherwise
+# checked the version before.
 name: Smoke test
 on:
   schedule:
     - cron: '17 5 * * *'
   workflow_dispatch:
-  push:
+  workflow_run:
+    workflows: [Publish]
+    types: [completed]
     branches: [main]
 permissions:
   contents: read
 jobs:
   smoke:
+    # Nothing new to check when Publish failed (that run sends its own email)
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The commit just published; empty on the daily and manual runs, which take main
+          ref: ${{ github.event.workflow_run.head_sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
