@@ -9,6 +9,7 @@ Build with `node gezinti/scripts/build.mjs naxcivan`; how the data is made is in
 - **Atabəylər Cümə məscidi:** demolished in the 20th century. It is on the map as a site, and its text says it no longer exists.
 - **Naxçıvan xan sarayı:** Wikidata's point is wrong: it is the history museum's, 900 m north. Ours is OpenStreetMap's «Xan Sarayı» (node 2981269731), near Möminə Xatun, and is set by hand in `places.json`.
 - **Came məscidi:** sources date it either to the 18th century (with a restoration in 1894) or to 1894 (its construction). The text gives both.
+- **Routes:** `city.json` sets three things for the builder. `walkTrunk`: the main streets (Heydər Əliyev prospekti, Cəlil Məmmədquluzadə, İslam Səfərli) are tagged as trunk roads. `joinGap` (25 m): the garden paths round Möminə Xatun's tomb are not joined to the street outside on OpenStreetMap, 13 m away. `snap` (60 m): the lane nearest to Came məscidi ends 20 m short of the footpath that leads on. Without them four legs were straight lines and «Köhnəqala» came out as 1,720 m, not 2,430 m. One leg is still a straight line: Cümə məscidi → Came məscidi (210 m); OpenStreetMap has no way between the garden and the mosque's lane.
 - **Left out:**
   - the history museum (Q12843155): its point is rounded to 39.2, 45.4;
   - the Kazım Qarabəkir Paşa mosque: 1.3 km east, with no photo;

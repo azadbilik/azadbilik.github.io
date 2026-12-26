@@ -1,5 +1,8 @@
 {
   "bbox": "39.1920,45.4000,39.2200,45.4180",
   "outlineWay": null,
+  "walkTrunk": true,
+  "joinGap": 25,
+  "snap": 60,
   "note": "the old town from Noah's tomb and Yezidabad up to Hüseyn Cavid's mausoleum; no walls survive"
 }

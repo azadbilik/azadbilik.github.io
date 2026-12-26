@@ -46,7 +46,7 @@ async function fetchJSON(url, opts = {}) {
 const overpass = (q) => fetchJSON('https://overpass-api.de/api/interpreter', { method: 'POST', body: new URLSearchParams({ data: q }) });
 
 await mkdir(RAW, { recursive: true });
-const { bbox: BBOX, outlineWay: OUTLINE_WAY, walkTrunk: WALK_TRUNK } = await json(ROOT + 'data/city.json');
+const { bbox: BBOX, outlineWay: OUTLINE_WAY, walkTrunk: WALK_TRUNK, joinGap: JOIN_GAP, snap: SNAP } = await json(ROOT + 'data/city.json');
 const places = await json(ROOT + 'data/places.json');
 const walks = await json(ROOT + 'data/walks.json');
 // our own short texts (by hand, from the articles), for the walks' stops first; where a place has
@@ -151,6 +151,38 @@ for (const e of osm.elements) {
     (nodes.get(kb) ?? nodes.set(kb, { p: b, edges: [] }).get(kb)).edges.push([ka, m]);
   }
 }
+// OSM sometimes draws a park's paths without joining them to the street outside (Naxçıvan: the
+// garden round Möminə Xatun's tomb, 13 m from the street), and no walk can leave them. city.json
+// "joinGap" (metres): a group of ways cut off from the rest is joined to the nearest point of
+// another group when the gap is no wider than that.
+if (JOIN_GAP) {
+  const comp = new Map();
+  let n = 0;
+  for (const k of nodes.keys()) {
+    if (comp.has(k)) continue;
+    n++;
+    const todo = [k];
+    comp.set(k, n);
+    while (todo.length) for (const [v] of nodes.get(todo.pop()).edges) if (!comp.has(v)) { comp.set(v, n); todo.push(v); }
+  }
+  const size = new Map();
+  for (const c of comp.values()) size.set(c, (size.get(c) ?? 0) + 1);
+  const main = [...size].sort((a, b) => b[1] - a[1])[0][0];
+  const joined = [];
+  for (const [c] of [...size].sort((a, b) => b[1] - a[1])) {
+    if (c === main) continue;
+    let best = null, bm = Infinity;
+    for (const [ka, na] of nodes) {
+      if (comp.get(ka) !== c) continue;
+      for (const [kb, nb] of nodes) { if (comp.get(kb) === c) continue; const m = dist(na.p, nb.p); if (m < bm) { bm = m; best = [ka, kb]; } }
+    }
+    if (bm > JOIN_GAP) continue;
+    nodes.get(best[0]).edges.push([best[1], bm]);
+    nodes.get(best[1]).edges.push([best[0], bm]);
+    joined.push(`${size.get(c)} points over ${Math.round(bm)} m`);
+  }
+  if (joined.length) console.log(`joined cut-off ways: ${joined.join(', ')}`);
+}
 const nearest = (p) => {
   let best = null, bm = Infinity;
   for (const [k, n] of nodes) { const m = dist(p, n.p); if (m < bm) { bm = m; best = k; } }
@@ -177,6 +209,37 @@ function route(a, b) {
   if (!d.has(kb)) return [a, b];
   const path = [];
   for (let k = kb; k; k = prev.get(k)) path.unshift(nodes.get(k).p);
+  return [a, ...path, b];
+}
+
+// The street nearest to a stop is not always the one that leads on: a lane ends in a yard 20 m
+// from a footpath OSM doesn't join it to (Naxçıvan: Came məscidi). city.json "snap" (metres): when
+// the way from the nearest points comes out as a long way round, any street point within that
+// distance of each stop may start or end the leg, counting the steps to and from it.
+function routeNear(a, b, r) {
+  const d = new Map(), prev = new Map(), done = new Set(), open = new Set(), end = new Map();
+  for (const [k, n] of nodes) {
+    const ma = dist(a, n.p), mb = dist(b, n.p);
+    if (ma <= r) { d.set(k, ma); open.add(k); }
+    if (mb <= r) end.set(k, mb);
+  }
+  let best = null, bm = Infinity;
+  while (open.size) {
+    let k = null, km = Infinity;
+    for (const o of open) if (d.get(o) < km) { km = d.get(o); k = o; }
+    open.delete(k);
+    if (km >= bm) break;
+    done.add(k);
+    if (end.has(k) && km + end.get(k) < bm) { bm = km + end.get(k); best = k; }
+    for (const [n, m] of nodes.get(k).edges) {
+      if (done.has(n)) continue;
+      const nd = km + m;
+      if (nd < (d.get(n) ?? Infinity)) { d.set(n, nd); prev.set(n, k); open.add(n); }
+    }
+  }
+  if (!best) return [a, b];
+  const path = [];
+  for (let k = best; k; k = prev.get(k)) path.unshift(nodes.get(k).p);
   return [a, ...path, b];
 }
 
@@ -214,7 +277,10 @@ const walksOut = walks.map((w) => {
     let seg = w.direct ? [a, b] : route(a, b);
     // OSM sometimes lacks the lane between two neighbours, and the shortest street way goes round
     // the block and back: past two and a half times the straight line, take the straight line instead
-    const len = seg.slice(1).reduce((s, p, i) => s + dist(seg[i], p), 0);
+    const lenOf = (g) => g.slice(1).reduce((s, p, i) => s + dist(g[i], p), 0);
+    const long = (g) => g.length === 2 || (lenOf(g) > 2.5 * dist(a, b) && dist(a, b) < 400);
+    if (SNAP && !w.direct && long(seg)) seg = routeNear(a, b, SNAP);
+    const len = lenOf(seg);
     if (len > 2.5 * dist(a, b) && dist(a, b) < 400) seg = [a, b];
     path.push(...(i === 1 ? seg : seg.slice(1)));
   }
