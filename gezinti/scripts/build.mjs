@@ -274,6 +274,17 @@ const walksOut = walks.map((w) => {
   for (let i = 1; i < w.stops.length; i++) {
     // "direct": a walk inside one complex (the palace courts) whose paths OSM doesn't hold; stop to stop
     const a = byId[w.stops[i - 1]].at, b = byId[w.stops[i]].at;
+    // "via": points set by hand for a leg OSM has no way for, keyed "from>to" (Naxçıvan: out of the
+    // garden and along the avenue to Came məscidi). The way to the first point follows the streets,
+    // the rest is drawn as given, point to point.
+    const via = w.via?.[`${w.stops[i - 1]}>${w.stops[i]}`];
+    if (via) {
+      let first = route(a, via[0]);
+      if (first.slice(1).reduce((s, p, j) => s + dist(first[j], p), 0) > 2.5 * dist(a, via[0])) first = [a, via[0]];
+      const seg = [...first, ...via.slice(1), b];
+      path.push(...(i === 1 ? seg : seg.slice(1)));
+      continue;
+    }
     let seg = w.direct ? [a, b] : route(a, b);
     // OSM sometimes lacks the lane between two neighbours, and the shortest street way goes round
     // the block and back: past two and a half times the straight line, take the straight line instead
@@ -285,7 +296,8 @@ const walksOut = walks.map((w) => {
     path.push(...(i === 1 ? seg : seg.slice(1)));
   }
   const m = path.slice(1).reduce((s, p, i) => s + dist(path[i], p), 0);
-  return { ...w, path: path.map((p) => p.map((v) => +v.toFixed(6))), m: Math.round(m / 10) * 10 };
+  const { via: _via, ...rest } = w;
+  return { ...rest, path: path.map((p) => p.map((v) => +v.toFixed(6))), m: Math.round(m / 10) * 10 };
 });
 
 await writeFile(ROOT + 'data/site.json', JSON.stringify({ outline, places: out, walks: walksOut }));

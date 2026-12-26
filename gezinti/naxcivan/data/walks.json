@@ -23,7 +23,10 @@
       "behruz-kengerli-muzeyi",
       "cavid-ev-muzeyi",
       "cavid-meqberesi"
-    ]
+    ],
+    "via": {
+      "cume-mescidi>came-mescidi": [[45.407742, 39.206178], [45.40719, 39.20794]]
+    }
   },
   {
     "id": "kohneqala",
