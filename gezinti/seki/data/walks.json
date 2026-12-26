@@ -3,9 +3,9 @@
     "id": "bazar",
     "color": "accent",
     "name": {
-      "az": "Bazardan Xan sarayına",
-      "ru": "От базара к Ханскому дворцу",
-      "en": "From the bazaar to the Khan's Palace"
+      "az": "Karvansaralardan Xan sarayına",
+      "ru": "От караван-сараев к Ханскому дворцу",
+      "en": "From the caravanserais to the Khan's Palace"
     },
     "text": {
       "az": "Çayın yanındakı karvansaralardan yuxarı qalxırıq, qala qapısından içəri giririk, Xan sarayına, qoca çinarların yanına çıxırıq.",
