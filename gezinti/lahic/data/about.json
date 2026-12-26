@@ -16,32 +16,32 @@
   },
   "lil-korpusu": {
     "az": "Gəzintiyə buradan başlayırıq. Körpü Lahıcın qərb tərəfindədir.",
-    "ru": "Мост на западном краю посёлка. Статьи в Википедии о нём пока нет.",
-    "en": "A bridge at the west end of the village. Wikipedia has no article on it yet."
+    "ru": "Мост на западном краю посёлка.",
+    "en": "A bridge at the west end of the village."
   },
   "zavaro-bulagi": {
     "az": "Zəvəro məhəlləsinin bulağı. Məscid iki addımlıqdadır.",
-    "ru": "Родник квартала Заваро, рядом с мечетью. Статьи в Википедии о нём пока нет.",
-    "en": "The Zəvəro quarter's spring, near its mosque. Wikipedia has no article on it yet."
+    "ru": "Родник квартала Заваро, рядом с мечетью.",
+    "en": "The Zəvəro quarter's spring, near its mosque."
   },
   "sultanov-evi": {
     "az": "Lahıcın köhnə evlərindən biri. Divarlarına baxın: daşın arasından ağac tirlər keçir.",
-    "ru": "Жилой дом Гаджи Ага Султанова, один из исторических домов Лагича. Статьи в Википедии о нём пока нет.",
-    "en": "The house of Haji Agha Sultanov, one of Lahıc's historic houses. Wikipedia has no article on it yet."
+    "ru": "Жилой дом Гаджи Ага Султанова, один из исторических домов Лагича.",
+    "en": "The house of Haji Agha Sultanov, one of Lahıc's historic houses."
   },
   "sirinov-evi": {
     "az": "Bu da köhnə Lahıc evidir, küçəyə taxta eyvanı baxır.",
-    "ru": "Жилой дом Гаджи Самеда Ширинова, один из исторических домов Лагича. Статьи в Википедии о нём пока нет.",
-    "en": "The house of Haji Samad Shirinov, one of Lahıc's historic houses. Wikipedia has no article on it yet."
+    "ru": "Жилой дом Гаджи Самеда Ширинова, один из исторических домов Лагича.",
+    "en": "The house of Haji Samad Shirinov, one of Lahıc's historic houses."
   },
   "molla-huseyn-hamami": {
     "az": "Lahıcın köhnə hamamı, Ərəkitə gedən yolun üstündə.",
-    "ru": "Баня Гаджи Моллы Гусейна на восточной стороне посёлка, по дороге к Арагиту. Статьи в Википедии о ней пока нет.",
-    "en": "Haji Molla Huseyn's bathhouse, on the east side of the village on the way to Ərəkit. Wikipedia has no article on it yet."
+    "ru": "Баня Гаджи Моллы Гусейна на восточной стороне посёлка, по дороге к Арагиту.",
+    "en": "Haji Molla Huseyn's bathhouse, on the east side of the village on the way to Ərəkit."
   },
   "asagi-aragit-mescidi": {
     "az": "Gəzinti burada, Ərəkitdə bitir.",
-    "ru": "Нижняя мечеть в Арагите (Ərəkit). Статьи в Википедии о ней пока нет.",
-    "en": "The lower mosque in Ərəkit (Aragit). Wikipedia has no article on it yet."
+    "ru": "Нижняя мечеть в Арагите (Ərəkit).",
+    "en": "The lower mosque in Ərəkit (Aragit)."
   }
 }
