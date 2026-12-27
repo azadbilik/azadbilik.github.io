@@ -345,7 +345,30 @@ ${sections.join('\n')}
 }
 
 const out = new URL('sexsler/', here);
+// Old addresses: the library changed a person's slug (two entries of one poet merged), so their page
+// here moved. The old address keeps a small page that sends the reader on; it is out of the sitemap (noindex).
+const MOVED = { 'mirze-sadiq-piran': 'mirze-sadiq-imanxan-oglu' };
 const keep = new Set(paged.map((p) => p.id));
+for (const [from, to] of Object.entries(MOVED)) {
+  const t = paged.find((p) => p.id === to);
+  if (!t || keep.has(from)) throw new Error(`moved page ${from} → ${to}: no such page, or the old address is in use again`);
+  keep.add(from);
+  await mkdir(new URL(`${from}/`, out), { recursive: true });
+  await writeFile(new URL(`${from}/index.html`, out), `<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(t.n.az)} · Azad Bilik</title>
+<link rel="canonical" href="https://azadbilik.org/sexsler/${to}/">
+<meta name="robots" content="noindex">
+<script>location.replace('/sexsler/${to}/' + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=/sexsler/${to}/">
+</head>
+<body><p><a href="/sexsler/${to}/">${esc(t.n.az)} →</a></p></body>
+</html>
+`);
+}
 for (const d of await readdir(out, { withFileTypes: true })) {
   if (d.isDirectory() && !['scripts', 'data', 'zaman'].includes(d.name) && !keep.has(d.name) && existsSync(new URL(`${d.name}/index.html`, out))) await rm(new URL(`${d.name}/`, out), { recursive: true });
 }
