@@ -262,7 +262,7 @@
 {"id":"mirze-muxtar","qid":"Q12842081","az":"Mirzə Muxtar","ru":"Мирза Мухтар Мамедов","en":"Mirza Mukhtar","died":1929,"roles":["khanende"],"places":["listen","lin"]},
 {"id":"dide","qid":"Q8010054","slug":"dide","az":"Mirzə Nəsrullah bəy Didə","ru":"Мирза Насруллах-бек Курбанбеков (Диде)","en":"Mirza Nasrullah bey Dide","born":1797,"died":1870,"roles":["poet"],"places":["kx","map"]},
 {"id":"mirze-rehim-fena","qid":"Q8011215","slug":"mirze-rehim-fena","az":"Mirzə Rəhim Fəna","ru":"Мирза Рагим Фена","en":"Mirza Rahim Fana","born":1844,"died":1931,"roles":["poet"],"places":["kx","map"]},
-{"id":"mirze-sadiq-piran","qid":"Q16370282","slug":"mirze-sadiq-piran","az":"Mirzə Sadıq Piran","ru":"Мирза Садиг Пиран","en":"Mirza Sadig Piran","born":1822,"died":1893,"roles":["poet"],"places":["kx","map"]},
+{"id":"mirze-sadiq-imanxan-oglu","qid":"Q16370282","slug":"mirze-sadiq-imanxan-oglu","az":"Mirzə Sadıq İmanxan oğlu Piran","ru":"Мирза Садыг Иманхан оглы Пиран","en":"Mirza Sadig Imankhan oghlu Piran","born":1812,"died":1893,"roles":["poet"],"places":["kx","map"]},
 {"id":"mirze-saleh-tebrizi","qid":"Q16370288","slug":"mirze-saleh-tebrizi","az":"Mirzə Saleh Təbrizi","ru":"Мирза Салех Тебризи","en":"Mirza Saleh Tabrizi","roles":["poet"],"places":["kx","map"]},
 {"id":"vazeh","qid":"Q973869","slug":"vazeh","az":"Mirzə Şəfi Vazeh","ru":"Мирза Шафи Вазех","en":"Mirza Shafi Vazeh","born":1794,"died":1852,"roles":["poet"],"places":["kx","map","nez"]},
 {"id":"miskin-abdal","qid":"Q6585163","slug":"miskin-abdal","az":"Miskin Abdal","ru":"Мискин Абдал","en":"Miskin Abdal","born":1430,"died":1535,"roles":["poet"],"places":["kx","map"]},
