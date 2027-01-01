@@ -63,6 +63,17 @@ if args.eval:
     sys.exit()
 
 xy = project(args.nn, args.md)
+# A small island that UMAP throws far from everything else (Ağaoğlu's Turkish articles in the 2027-01-01 build)
+# would shrink the rest of the map to a corner: it is moved in, shape kept, to just outside the main mass
+for ax in (0, 1):
+    l2, h2 = np.percentile(xy[:, ax], [0.5, 99.5]); far = 0.12 * (h2 - l2)
+    m = xy[:, ax] < l2 - far
+    if m.any(): xy[m, ax] += (l2 - far) - xy[m, ax].max()
+    m = xy[:, ax] > h2 + far
+    if m.any(): xy[m, ax] -= xy[m, ax].min() - (h2 + far)
+# UMAP may also come out turned: the long side of the map lies across the screen
+_s = np.percentile(xy, 99.5, axis=0) - np.percentile(xy, 0.5, axis=0)
+if _s[1] > _s[0]: xy = xy[:, ::-1].copy()
 # UMAP may come out mirrored from one build to the next: Persian stays on the left
 lang = np.array([r['l'] for r in rows])
 if np.median(xy[lang == 'FA', 0]) > np.median(xy[lang == 'AZ_LATIN', 0]): xy[:, 0] *= -1
